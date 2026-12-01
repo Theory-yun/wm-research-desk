@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-01T11:02:59.259Z",
+  "updatedAt": "2026-12-01T23:45:29.329Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -121,6 +121,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "국민연금, 대체투자 여력 확보…프로젝트펀드 비중 산정 제외",
+      "desc": "국민연금의 대체투자 여력 확보와 프로젝트펀드 비중 산정 제외 소식이 대체투자 시장 동향에 영향을 미칩니다.",
+      "org": "뉴시스",
+      "date": "2026.12.01",
+      "ts": 1796116021000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNbGlKa3BmVFU3dzM2dXQ3SU9La1FaX0Zza2NxS0V6TGRTbjJOZmRXZEk2OE45d1MwRGxQNE42NUpYYnQ3MHo3dVpFdWx4MXhVemRVWUI5UEVSa0tQR0dfatIBeEFVX3lxTE1hMGFnb2c1R0EydmFjZl9STndZUmFST3dQSDdBSmlPRmMzclRRYzNIRDBqNFZVdElLb1FUdEhJRDY2NnFDNlBHLUdEQ2NmazJrclZnd3g1NHY4WHBlTEQ1MTJIUjJBdGNJaGU4T3VLQUhQcHJraFBEZA?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "승계·세무·신탁",
       "title": "'주가누르기 방지법' 통과 … 低PBR기업 상속세 크게 늘듯",
       "desc": "저PBR 기업의 상속세 부담 증가가 예상됨에 따라 관련 가업승계 및 주가 관리 전략 점검이 필요합니다.",
@@ -129,6 +142,19 @@
       "ts": 1796036831000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNTGdTOHkxekM2NTlvZ1RHNDA3WlZndmdVZ2x2VU00dlBFT0pweGE0enN6V1F3WWZKUmpndVQyMHNPZDZRYXBVUlk3MG84ZHhXb2c?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "승계·세무·신탁",
+      "title": "'주가 누르기' 과세 2028년으로...상속·증여 주식 평가 바꾼다",
+      "desc": "주가 누르기 과세가 2028년으로 미뤄지며 상속 및 증여 주식 평가 방식에 변화가 생깁니다.",
+      "org": "뉴스핌",
+      "date": "2026.11.30",
+      "ts": 1796034480000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2TEdOamFaaTlSNGJBU1pWcWNmdnJBdlliMjVkREFSYWdaMFIyLWpHaWFYTkkyUzBmNWpYQTh3aWdUOW9JTW80TWMydTk2UTJCZmhvZVlrQXZ2ak5N?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -871,32 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNE1URE9EdHlrajFkeVBMYWJ4NkVFTkJfM0hPR1V3LVJGUnVybE9YYm96UDhEamprSHQycXhtblEyZTZrbGRtTnV1RUhoS3Q2S0ZHczlVYnJwbWZKeVRPc0ZEeGJ3R1lZQlVLcnhTSXdMYldTc0JmUVVyVUtmdkZoNmlqb1Q2c0tDUF92dktrZGE3eFZMQzdCa1RDRDgzRHpfX0kzM25lbmYyV1lQb3NYRFU0ekJzYzZkVlV2STlJZEFnc0cxdUwtcjhNS05BQkkwRlZn?oc=5",
       "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "승계·세무·신탁",
-      "title": "신제품 대박나면 상속공제 탈락?…中企 “가업승계 개편 재검토해야”",
-      "desc": "가업승계 세제 개편안의 한계와 중소·중견기업 오너들의 애로사항을 파악하여 세무 상담에 반영할 수 있습니다.",
-      "org": "중소기업뉴스",
-      "date": "2026.11.09",
-      "ts": 1794189967000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VejJOazBaMTRRUU11dXF2VjFuWEZsdTdNQS0xaGwwYmY5eFk3ZHhQZkdNOUpHTnptNFM4blZJbGJ3dFliSVhQWUtqRzlWN0xuS1BZUHhsdXdlVWw0OXN0OF91OTFaTzdBZDZzTNIBcEFVX3lxTE9pTmYtNTcwUE1ZOW1QLU51bHBwRlFacVNiazFzZHNpd1FybzJDMWNvdTYyLUM2ektmbXhmYTVtRFllcEZmWGxlUS1iNmxXX3ZzdGtKeWJIVzhjNnlia1VZRTJvdHl5c200N0J3RGtCaXo?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "승계·세무·신탁",
-      "title": "의약품 유통은 단순 도매가 아니다…가업승계 세제 개편에 업계 반발",
-      "desc": "가업승계 세제 개편에 따른 업계의 반응과 세법 변화 이슈를 파악하여 가업승계 상담 시 리스크로 안내할 수 있습니다.",
-      "org": "의학신문",
-      "date": "2026.11.09",
-      "ts": 1794171600000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMlp4Rl9kcHpRV3B1bXFFQVVNYVcwZzdHNmU3VndMU2RFdlRtNTBkNkpsUFZmd2hJN2laZFlmZlRlYXZhUzFPMmw3UGM1ajdQU3dfd3d3TFlrbHRSb0NQU0llbTFZSG1wckE?oc=5",
-      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
