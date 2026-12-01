@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-11-30T23:13:07.254Z",
+  "updatedAt": "2026-12-01T11:02:59.259Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,45 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "'주가누르기 방지법' 통과 … 低PBR기업 상속세 크게 늘듯",
+      "desc": "저PBR 기업의 상속세 부담 증가가 예상됨에 따라 관련 가업승계 및 주가 관리 전략 점검이 필요합니다.",
+      "org": "매일경제 마켓",
+      "date": "2026.11.30",
+      "ts": 1796036831000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNTGdTOHkxekM2NTlvZ1RHNDA3WlZndmdVZ2x2VU00dlBFT0pweGE0enN6V1F3WWZKUmpndVQyMHNPZDZRYXBVUlk3MG84ZHhXb2c?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "재경위 조세소위, '주가 누르기 방지법' 등 의결",
+      "desc": "주가 누르기 방지법 관련 세법 제도 변화가 상속 및 증여 설계에 미치는 영향을 점검해야 합니다.",
+      "org": "MBC 뉴스",
+      "date": "2026.11.30",
+      "ts": 1796015636000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UdGE0SEM4TXphbkdWcVlzQ1NJZ0RYdzNuemUyYmpPeVl6UVVMb2hSY0VpVnFDd01XaktqNWkxek5kS2JzWFVuYXphTzBVaTBzcXZKWWpoRzdfRGVMNWpXelJVbnI1MEYySExaVmdlajg5SkJ1SEpTQtIBeEFVX3lxTE42QTlQNGFlMnEtTU1Xbk1VU3FJLTZHYUxBR0VXeFZJZ25RdWJtRU5QaUhCZXN0d1JtQnFMVTJEZTZGd3FlTDM0SV9jbkZFbThVTG1yX2pKZGZDVWlYOUxUR1FTNWNBY3hEQkZfQ1A2T19yNUdJYndCTg?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "“국내 주식 덜고, 미국·채권으로 ‘잃을 때 덜 잃는’ 판 짜라”",
+      "desc": "국내 주식을 축소하고 미국과 채권 중심으로 포트폴리오를 조정하는 자산배분 전략을 제시합니다.",
+      "org": "economychosun.com",
+      "date": "2026.11.30",
+      "ts": 1796004000000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlNDdVV1h6VHY1R3QxbnhEWGYtc0ZuV0xfM192cDBvZThHQkNaWEx5T25yQlk2TUJfU2cyM2tILWExVlpvWFlydmREYmFxZm0ydGhQWXR3YldOQlk4Z0hpSVd5OXJ1MXdGYlF5Y3RIVGhpVWF2QjZ0RXkxdHlPcWc?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -858,45 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMlp4Rl9kcHpRV3B1bXFFQVVNYVcwZzdHNmU3VndMU2RFdlRtNTBkNkpsUFZmd2hJN2laZFlmZlRlYXZhUzFPMmw3UGM1ajdQU3dfd3d3TFlrbHRSb0NQU0llbTFZSG1wckE?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "국제 프라이빗 뱅크: 패밀리오피스 포럼 2026 - JP모간 프라이빗 뱅크",
-      "desc": "JP모간 프라이빗 뱅크가 참여하는 패밀리오피스 포럼 관련 글로벌 동향입니다.",
-      "org": "J.P. Morgan Private Bank",
-      "date": "2026.11.07",
-      "ts": 1794032360000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmFubV9WbEZCaHdYU3U4aTBMZ2l2dEVXTE1QZUVpb19UUGJYTmFEODlvUkg3Z2JQdG1Kb3IyLUtKS0dmOXd3bk5sQmZwNmtlaTV4Y25WNE1OZjNFY3FycGltZzg5dUlJYnFRNVMxOEwzN0R6ZXpXRGRqSXpWcXJpSmJOakhJYUNtYzY4TWIwMS1QWjJtTjVFOERPTWNoN01kQkE?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "국내 증시서 영국계 자금 대거 이탈…상속세 개편 변수 부상",
-      "desc": "상속세 제도 개편이 외국인 자금 이탈 등 국내 자본시장에 미치는 연계 영향을 파악할 수 있습니다.",
-      "org": "센머니",
-      "date": "2026.11.06",
-      "ts": 1793957700000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10dC1tMi1rSTU5OUlMaFczR0ltbkhZSmY5dGhCSlIwQUdZa0NnUHlNb2UzTUVpUHo2NVhOdkUxTGFHMG1sNWtJRUxZQ3F3UTU2ZGNBb3dTNnppNHRqdDVSeHpBNDNzdlBvVzBUWQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "패밀리오피스는 10월에 스타트업 투자를 늘리며 여성 건강과 간병인을 지원했습니다",
-      "desc": "패밀리오피스의 스타트업 투자 분야 확대 동향을 다룬 글로벌 리서치 기사입니다.",
-      "org": "CNBC",
-      "date": "2026.11.06",
-      "ts": 1793952000000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3cyZ3BiLVcxMlB3eTFDVDcxR2hiMldubnVkdkNqS25CT0dXb3A4ZURDSnBNU01OaEZDT2ZKZ1dxaU4wVzdnZXVRY19hRmRHNDVCbTR5d1oxSmJ1Nnlqc3ZGYUwzRGJ6LUhJQjhpXzZDeW1naHRlY3FCNVBObVBTZ181VGk3bVBxcGJuMG8zQmk0d9IBlwFBVV95cUxObmN6YXJYMzMwZVZDMzVNSEdfX0tvOWJNV3NEZ0FSZ2hKVl9UVGdQLXMtUzQ5TW11TTROaEg2Y3dWenB0VVFPNUN0YzRFcGVWdW5DUlRuMV9pS1FuZFBlWWRfNUc3aHlmM19OdTgxVndYNE5DRmN6T3UyZW1ZZjlSQlNISjd1QmsyU3Uzam1rbFp2R1c0eGVF?oc=5",
-      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
