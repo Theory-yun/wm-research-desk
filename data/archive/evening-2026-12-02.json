@@ -1,0 +1,685 @@
+{
+  "edition": "EVENING",
+  "generatedAt": "2026-12-02T07:03:12.971Z",
+  "generatedAtKST": "2026.12.02 16:03",
+  "sourceStatus": {
+    "market": "ok",
+    "news": "ok",
+    "summary": "ai-gemini",
+    "summaryModel": "gemini-3.5-flash-lite"
+  },
+  "market": [
+    {
+      "key": "KOSPI",
+      "name": "코스피",
+      "group": "domestic",
+      "priceStr": "5,348.86",
+      "diffStr": "▲ +64.28",
+      "changePct": 1.22,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.02 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-02T07:00:50.659Z"
+    },
+    {
+      "key": "KOSDAQ",
+      "name": "코스닥",
+      "group": "domestic",
+      "priceStr": "732.20",
+      "diffStr": "▲ +0.48",
+      "changePct": 0.07,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.02 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-02T07:00:50.659Z"
+    },
+    {
+      "key": "SP500",
+      "name": "S&P 500",
+      "group": "global",
+      "priceStr": "7,404.20",
+      "diffStr": "▲ +59.47",
+      "changePct": 0.81,
+      "asOfLocal": "현지 12.01 16:00 마감",
+      "asOfKst": "한국 12.02 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-02T07:00:50.659Z"
+    },
+    {
+      "key": "NASDAQ",
+      "name": "나스닥",
+      "group": "global",
+      "priceStr": "24,800.05",
+      "diffStr": "▲ +320.84",
+      "changePct": 1.31,
+      "asOfLocal": "현지 12.01 16:00 마감",
+      "asOfKst": "한국 12.02 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-02T07:00:50.659Z"
+    },
+    {
+      "key": "SOX",
+      "name": "필라델피아 반도체",
+      "group": "global",
+      "priceStr": "9,883.19",
+      "diffStr": "▲ +444.48",
+      "changePct": 4.71,
+      "asOfLocal": "현지 12.01 16:00 마감",
+      "asOfKst": "한국 12.02 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-02T07:00:50.659Z"
+    },
+    {
+      "key": "USDKRW",
+      "name": "원/달러 환율",
+      "group": "fx",
+      "priceStr": "1,327.18",
+      "diffStr": "▲ +3.20",
+      "changePct": 0.24,
+      "asOfLocal": "집계 기준 확인 중",
+      "asOfKst": "집계 기준 확인 중",
+      "stale": false,
+      "updatedAt": "2026-12-02T07:00:50.659Z"
+    }
+  ],
+  "extraMarket": [
+    {
+      "key": "US10Y",
+      "name": "미 10년물 금리",
+      "unit": "%",
+      "priceStr": "5.05",
+      "changePct": 2.66,
+      "diff": 0.131,
+      "chgStr": "+13bp",
+      "stale": false
+    },
+    {
+      "key": "US5Y",
+      "name": "미 5년물 금리",
+      "unit": "%",
+      "priceStr": "4.89",
+      "changePct": 2.75,
+      "diff": 0.131,
+      "chgStr": "+13bp",
+      "stale": false
+    },
+    {
+      "key": "DXY",
+      "name": "달러인덱스",
+      "unit": "",
+      "priceStr": "104.69",
+      "changePct": -0.03,
+      "diff": -0.028,
+      "stale": false
+    },
+    {
+      "key": "USDJPY",
+      "name": "엔/달러",
+      "unit": "엔",
+      "priceStr": "160.85",
+      "changePct": 0.78,
+      "diff": 1.238,
+      "stale": false
+    },
+    {
+      "key": "GOLD",
+      "name": "금",
+      "unit": "달러",
+      "priceStr": "3,637.7",
+      "changePct": 0.28,
+      "diff": 10,
+      "stale": false
+    },
+    {
+      "key": "WTI",
+      "name": "WTI 유가",
+      "unit": "달러",
+      "priceStr": "87.28",
+      "changePct": 1.01,
+      "diff": 0.87,
+      "stale": false
+    },
+    {
+      "key": "BTC",
+      "name": "비트코인",
+      "unit": "달러",
+      "priceStr": "59,796",
+      "changePct": 0.44,
+      "diff": 260.7,
+      "stale": false
+    }
+  ],
+  "issues": [
+    {
+      "cat": "증시",
+      "tag": "코스피 5,348.86 (+1.22%) · 필라델피아 반도체 4.71%",
+      "title": "반도체株 강세와 수출 호조에 코스피 장중 5400선 돌파 마감",
+      "desc": "12월 2일 국내 증시는 반도체주를 중심으로 매수세가 유입되면서 코스피가 5,348.86으로 전 거래일 대비 1.22% 상승 마감했습니다. 11월 수출이 1,216억 달러로 사상 최대를 기록한 가운데 반도체가 절반 이상을 차지하며 지수 상승을 견인했습니다. 앞서 12월 1일 뉴욕증시에서 필라델피아 반도체 지수가 4.71% 급등한 영향도 국내 증시에 긍정적으로 작용했습니다."
+    },
+    {
+      "cat": "매크로",
+      "tag": "미 10년물 금리 5.05% (+13bp) · 원/달러 환율 1,327.18원",
+      "title": "금융위 100조원 시장안정프로그램 연장 속 매크로 지표 변동성 주시",
+      "desc": "금융위원회가 100조원대 시장안정프로그램 연장을 발표하며 올해만 회사채와 CP를 20조원 매입하는 등 유동성 관리에 나서고 있습니다. 한편 12월 1일 뉴욕증시 마감 기준 미 10년물 국채 금리는 5.05%로 13bp 상승했고, 원/달러 환율은 1,327.18원으로 소폭 올랐습니다. 글로벌 금리 인상 압박과 환율 변동성이 공존하는 국면입니다."
+    },
+    {
+      "cat": "부동산",
+      "tag": "미등기 아파트 1,518건 전수조사",
+      "title": "정부, 집값 띄우기 의심 미등기 아파트 거래 전수조사 착수",
+      "desc": "국토교통부와 관계 기관이 '집값 띄우기' 의심 사례인 미등기 아파트 거래 1,518건에 대해 전수조사에 착수했습니다. 부동산 시장의 투명성을 높이고 교란 행위를 차단하기 위한 조치로, 관련 정책 변화와 시장 반응을 예의주시할 필요가 있습니다. 동시에 건설용역 부가가치세율 0% 적용 가능성 등 세제 관련 뉴스도 함께 보도되었습니다."
+    }
+  ],
+  "talkingPoint": "12월 2일 코스피는 전 거래일 대비 64.28포인트 오른 5,348.86으로 마감했고 코스닥은 732.20으로 보합권에서 거래를 마쳤습니다. 앞서 12월 1일 뉴욕증시에서는 S&P 500이 7,404.20으로 0.81%, 나스닥이 24,800.05로 1.31% 상승한 가운데 필라델피아 반도체 지수가 4.71% 급등하며 강한 흐름을 보였습니다. 원/달러 환율은 1,327.18원으로 마감되었고 미 10년물 국채 금리는 5.05%로 전 거래일 대비 13bp 상승했습니다.\n\n이러한 글로벌 증시의 상승세는 11월 수출 실적 호조와 맞물려 국내 증시로 온기가 유입되는 배경이 되었습니다. 11월 수출은 1,216억 달러로 사상 최대치를 기록했으며 이 중 반도체가 절반 이상을 차지해 지수 상승을 이끌었습니다. 다만 미 국채 금리가 5%대 위에서 상승세를 지속하고 있고 금융위원회가 100조원대 시장안정프로그램을 연장하는 등 매크로 환경의 불확실성은 여전히 상존하고 있습니다. 금리와 환율, 그리고 실물 지표 간의 상관관계를 면밀히 관찰해야 하는 국면입니다.\n\n다가오는 일정으로는 12월 4일 미국의 11월 고용보고서 발표가 예정되어 있으며 이어 12월 9일 FOMC 정례회의와 12월 10일 소비자물가지수 발표가 차례로 대기하고 있습니다. 특히 12월 10일에는 KOSPI200 선물·옵션 동시만기일과 12월 11일 정기변경 적용일이 겹쳐 있어 수급 변동성이 커질 수 있습니다. 이러한 주요 경제 지표 발표와 정책 이벤트들이 자산 가격 형성에 미치는 영향을 차분히 점검해 나갈 시점입니다.",
+  "topNews": [
+    {
+      "title": "11월 전남광주 소비자물가 2.8% 상승",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202048100054",
+      "timestamp": 1796172891000,
+      "date": "2026.12.02 09:54",
+      "tags": [
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 4,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "파이낸셜뉴스",
+        "한국경제",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.02 09:54",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/EXPoGr"
+    },
+    {
+      "title": "반도체株 ‘들썩’ 코스피 장중 5400선 돌파…코스닥도 2%대 상승",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/stock/12223666",
+      "timestamp": 1796171319000,
+      "date": "2026.12.02 09:28",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "매일경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.02 09:28",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/5A9gm9"
+    },
+    {
+      "title": "'집값 띄우기' 의심 미등기 아파트 거래 1천518건 전수조사",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202070100003",
+      "timestamp": 1796176802000,
+      "date": "2026.12.02 11:00",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "매일경제",
+        "한국경제"
+      ],
+      "rssDate": "2026.12.02 11:00",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/Hmn8Y6"
+    },
+    {
+      "title": "외국환시세(12월2일·15:30 기준가)",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202141400002",
+      "timestamp": 1796193325000,
+      "date": "2026.12.02 15:35",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "한국경제"
+      ],
+      "rssDate": "2026.12.02 15:35",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/sTLoyo"
+    },
+    {
+      "title": "우리투자증권, 8210억 여의도 업무시설 PF 단독 주선 완료",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/stock/12224017",
+      "timestamp": 1796193066000,
+      "date": "2026.12.02 15:31",
+      "tags": [
+        "증시",
+        "대체투자"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.02 15:31",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/4jyqHe"
+    },
+    {
+      "title": "금융위, 100조대 시장안정프로그램 연장…올해만 회사채·CP 20조 매입",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12223970",
+      "timestamp": 1796190906000,
+      "date": "2026.12.02 14:55",
+      "tags": [
+        "채권·금리",
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.02 14:55",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/u3WnO5"
+    },
+    {
+      "title": "11월 수출 1216억弗 '사상 최대'… 반도체가 절반 넘었다",
+      "press": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612011825587659",
+      "timestamp": 1796117161000,
+      "date": "2026.12.01 18:26",
+      "tags": [
+        "매크로",
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "파이낸셜뉴스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.01 18:26",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/xtg90N"
+    },
+    {
+      "title": "HS화성, 대구 수성구 랜드마크 ‘궁전맨션’ 재건축 수주 도전",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/realestate/12222779",
+      "timestamp": 1796104695000,
+      "date": "2026.12.01 14:58",
+      "tags": [
+        "부동산",
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "한국경제"
+      ],
+      "rssDate": "2026.12.01 14:58",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/KsYVLi"
+    }
+  ],
+  "assetChecks": {
+    "framework": "assets",
+    "generatedAt": "2026-12-02T07:03:12.971Z",
+    "model": "gemini-3.5-flash-lite",
+    "cards": [
+      {
+        "key": "kr_equity",
+        "name": "국내 주식",
+        "market": [
+          {
+            "key": "KOSPI",
+            "name": "코스피",
+            "priceStr": "5,348.86",
+            "changePct": 1.22,
+            "unit": ""
+          },
+          {
+            "key": "KOSDAQ",
+            "name": "코스닥",
+            "priceStr": "732.20",
+            "changePct": 0.07,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-10",
+            "kind": "kr_quad",
+            "dday": 8,
+            "label": "KOSPI200 선물·옵션 동시만기일",
+            "when": "12/10(목)"
+          },
+          {
+            "date": "2026-12-11",
+            "kind": "kospi200_rebal",
+            "dday": 9,
+            "label": "KOSPI200 정기변경 적용일",
+            "when": "12/11(금)"
+          }
+        ],
+        "news": [
+          {
+            "title": "반도체株 ‘들썩’ 코스피 장중 5400선 돌파…코스닥도 2%대 상승",
+            "url": "https://www.mk.co.kr/news/stock/12223666",
+            "press": "매일경제",
+            "coverage": 3
+          },
+          {
+            "title": "우리투자증권, 8210억 여의도 업무시설 PF 단독 주선 완료",
+            "url": "https://www.mk.co.kr/news/stock/12224017",
+            "press": "매일경제",
+            "coverage": 2
+          },
+          {
+            "title": "11월 수출 1216억弗 '사상 최대'… 반도체가 절반 넘었다",
+            "url": "https://www.fnnews.com/news/202612011825587659",
+            "press": "파이낸셜뉴스",
+            "coverage": 2
+          },
+          {
+            "title": "HS화성, 대구 수성구 랜드마크 ‘궁전맨션’ 재건축 수주 도전",
+            "url": "https://www.mk.co.kr/news/realestate/12222779",
+            "press": "매일경제",
+            "coverage": 2
+          }
+        ],
+        "level": "주목",
+        "headline": "반도체와 수출 호조에 코스피 장중 5400선 돌파",
+        "analysis": "12월 2일(수) 코스피는 5,348.86(+1.22%)으로 마감하며 장중 5400선을 돌파했고, 코스닥은 732.20(+0.07%)을 기록했다. 11월 수출이 1,216억 달러로 사상 최대를 기록한 가운데 반도체가 절반 이상을 차지하며 지수 상승을 견인했다.",
+        "watch": "오는 12월 10일(목) KOSPI200 선물·옵션 동시만기일과 12월 11일(금) 정기변경 적용일을 앞두고 있다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "us_equity",
+        "name": "해외 주식",
+        "market": [
+          {
+            "key": "SP500",
+            "name": "S&P 500",
+            "priceStr": "7,404.20",
+            "changePct": 0.81,
+            "unit": ""
+          },
+          {
+            "key": "NASDAQ",
+            "name": "나스닥",
+            "priceStr": "24,800.05",
+            "changePct": 1.31,
+            "unit": ""
+          },
+          {
+            "key": "SOX",
+            "name": "필라델피아 반도체",
+            "priceStr": "9,883.19",
+            "changePct": 4.71,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-04",
+            "kind": "jobs_us",
+            "dday": 2,
+            "label": "미국 고용보고서 (비농업 고용·실업률)",
+            "when": "12/4(금)"
+          },
+          {
+            "date": "2026-12-09",
+            "kind": "fomc",
+            "dday": 7,
+            "label": "미국 FOMC 정례회의 (기준금리 결정)",
+            "when": "12/9(수)"
+          },
+          {
+            "date": "2026-12-10",
+            "kind": "cpi_us",
+            "dday": 8,
+            "label": "미국 소비자물가지수(CPI) 발표",
+            "when": "12/10(목)"
+          }
+        ],
+        "news": [
+          {
+            "title": "[바이오스냅] 엘앤씨바이오 '리투오', 뉴질랜드서 인허가",
+            "url": "https://www.yna.co.kr/view/AKR20261202138200017",
+            "press": "연합뉴스",
+            "coverage": 1
+          },
+          {
+            "title": "신한증권, 미국주식 24시간 거래 서비스 개설",
+            "url": "https://www.yna.co.kr/view/AKR20261202136500008",
+            "press": "연합뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "변동 큼",
+        "headline": "필라델피아 반도체 급등 속 나스닥 1.31% 상승",
+        "analysis": "12월 1일(화) 뉴욕증시는 S&P 500 7,404.20(+0.81%), 나스닥 24,800.05(+1.31%), 필라델피아 반도체 9,883.19(+4.71%)로 마감했다. 반도체 관련주의 강세가 두드러지며 기술주 중심의 상승세를 이끌었다.",
+        "watch": "12월 4일(금) 미국 고용보고서와 12월 9일(수) FOMC 정례회의, 12월 10일(목) CPI 발표를 앞두고 변동성에 주목할 필요가 있다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "bonds",
+        "name": "채권·금리",
+        "market": [
+          {
+            "key": "US10Y",
+            "name": "미 10년물 금리",
+            "priceStr": "5.05",
+            "changePct": 2.66,
+            "unit": "%",
+            "chgStr": "+13bp"
+          },
+          {
+            "key": "US5Y",
+            "name": "미 5년물 금리",
+            "priceStr": "4.89",
+            "changePct": 2.75,
+            "unit": "%",
+            "chgStr": "+13bp"
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-04",
+            "kind": "jobs_us",
+            "dday": 2,
+            "label": "미국 고용보고서 (비농업 고용·실업률)",
+            "when": "12/4(금)"
+          },
+          {
+            "date": "2026-12-09",
+            "kind": "fomc",
+            "dday": 7,
+            "label": "미국 FOMC 정례회의 (기준금리 결정)",
+            "when": "12/9(수)"
+          },
+          {
+            "date": "2026-12-10",
+            "kind": "cpi_us",
+            "dday": 8,
+            "label": "미국 소비자물가지수(CPI) 발표",
+            "when": "12/10(목)"
+          }
+        ],
+        "news": [
+          {
+            "title": "11월 전남광주 소비자물가 2.8% 상승",
+            "url": "https://www.yna.co.kr/view/AKR20261202048100054",
+            "press": "연합뉴스",
+            "coverage": 4
+          },
+          {
+            "title": "금융위, 100조대 시장안정프로그램 연장…올해만 회사채·CP 20조 매입",
+            "url": "https://www.mk.co.kr/news/economy/12223970",
+            "press": "매일경제",
+            "coverage": 2
+          },
+          {
+            "title": "11월 수출 1216억弗 '사상 최대'… 반도체가 절반 넘었다",
+            "url": "https://www.fnnews.com/news/202612011825587659",
+            "press": "파이낸셜뉴스",
+            "coverage": 2
+          }
+        ],
+        "level": "변동 큼",
+        "headline": "미국 10년물 금리 5.05%로 상승, 금융위 시장안정 연장",
+        "analysis": "12월 1일(화) 기준 미국 10년물 국채 금리는 5.05%로 13bp 상승했고, 5년물 금리는 4.89%로 13bp 올랐다. 한편 금융위원회는 100조 원대 시장안정프로그램을 연장하여 올해만 회사채와 CP 20조 원을 매입했다고 밝혔다.",
+        "watch": "12월 4일(금) 고용보고서 발표와 12월 9일(수) FOMC 정례회의를 통한 금리 결정 향방을 지켜봐야 한다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "fx",
+        "name": "외환",
+        "market": [
+          {
+            "key": "USDKRW",
+            "name": "원/달러 환율",
+            "priceStr": "1,327.18",
+            "changePct": 0.24,
+            "unit": ""
+          },
+          {
+            "key": "DXY",
+            "name": "달러인덱스",
+            "priceStr": "104.69",
+            "changePct": -0.03,
+            "unit": ""
+          },
+          {
+            "key": "USDJPY",
+            "name": "엔/달러",
+            "priceStr": "160.85",
+            "changePct": 0.78,
+            "unit": "엔"
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-09",
+            "kind": "fomc",
+            "dday": 7,
+            "label": "미국 FOMC 정례회의 (기준금리 결정)",
+            "when": "12/9(수)"
+          }
+        ],
+        "news": [
+          {
+            "title": "외국환시세(12월2일·15:30 기준가)",
+            "url": "https://www.yna.co.kr/view/AKR20261202141400002",
+            "press": "연합뉴스",
+            "coverage": 2
+          }
+        ],
+        "level": "주목",
+        "headline": "원/달러 환율 1,327.18원 기록, 달러인덱스 보합",
+        "analysis": "12월 2일(s) 15:30 기준 원/달러 환율은 1,327.18원(+0.24%)을 기록했고, 달러인덱스는 104.69(-0.03%)로 보합세를 보였다. 엔/달러 환율은 160.85엔(+0.78%)으로 상승했다.",
+        "watch": "12월 9일(수) 미국 FOMC 정례회의 결과가 향후 환율 흐름에 미칠 영향을 주시해야 한다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "commodities",
+        "name": "원자재",
+        "market": [
+          {
+            "key": "GOLD",
+            "name": "금",
+            "priceStr": "3,637.7",
+            "changePct": 0.28,
+            "unit": "달러"
+          },
+          {
+            "key": "WTI",
+            "name": "WTI 유가",
+            "priceStr": "87.28",
+            "changePct": 1.01,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [],
+        "level": "평이",
+        "headline": "금과 WTI 유가 동반 상승",
+        "analysis": "금 시세는 3,637.7달러로 0.28% 상승했으며, WTI 유가는 87.28달러로 1.01% 올랐다. 원자재 시장은 전반적으로 완만한 상승세를 나타냈다.",
+        "watch": "향후 주요국의 경제 지표 발표와 통화정책 회의 결과에 따른 원자재 가격 추이를 점검해야 한다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "alternatives",
+        "name": "부동산·대체투자",
+        "market": [
+          {
+            "key": "BTC",
+            "name": "비트코인",
+            "priceStr": "59,796",
+            "changePct": 0.44,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "'집값 띄우기' 의심 미등기 아파트 거래 1천518건 전수조사",
+            "url": "https://www.yna.co.kr/view/AKR20261202070100003",
+            "press": "연합뉴스",
+            "coverage": 3
+          },
+          {
+            "title": "HS화성, 대구 수성구 랜드마크 ‘궁전맨션’ 재건축 수주 도전",
+            "url": "https://www.mk.co.kr/news/realestate/12222779",
+            "press": "매일경제",
+            "coverage": 2
+          },
+          {
+            "title": "JTX 사업성 높아지나…건설용역 부가가치세율 0% 적용 가능성",
+            "url": "https://www.yna.co.kr/view/AKR20261202138900064",
+            "press": "연합뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "평이",
+        "headline": "비트코인 5만 9천 달러대 유지 및 부동산 전수조사",
+        "analysis": "비트코인은 59,796달러(+0.44%)로 보합권에서 움직였다. 부동산 시장에서는 '집값 띄우기' 의심 미등기 아파트 거래 1,518건에 대한 전수조사가 진행 중이며, HS화성이 대구 수성구 궁전맨션 재건축 수주에 도전하고 있다.",
+        "watch": "부동산 시장 불법 거래 전수조사 결과 및 건설·정비사업 관련 규제 및 세제 변화를 주목해야 한다.",
+        "textBy": "ai"
+      }
+    ],
+    "taxNews": [
+      {
+        "title": "'집값 띄우기' 의심 미등기 아파트 거래 1천518건 전수조사",
+        "url": "https://www.yna.co.kr/view/AKR20261202070100003",
+        "press": "연합뉴스",
+        "coverage": 3
+      },
+      {
+        "title": "HS화성, 대구 수성구 랜드마크 ‘궁전맨션’ 재건축 수주 도전",
+        "url": "https://www.mk.co.kr/news/realestate/12222779",
+        "press": "매일경제",
+        "coverage": 2
+      }
+    ]
+  }
+}
