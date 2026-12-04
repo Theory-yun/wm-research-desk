@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-03T21:28:36.374Z",
+  "updatedAt": "2026-12-04T11:00:36.520Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -161,6 +161,32 @@
     {
       "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
+      "title": "JP모건·골드만삭스운용…내년 투자 키워드는 분산",
+      "desc": "주요 글로벌 운용사들이 향후 투자 키워드로 분산을 제시하며 리스크 관리의 중요성을 강조했습니다.",
+      "org": "매일경제 마켓",
+      "date": "2026.12.03",
+      "ts": 1796286844000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sNjZmeFRjTExOb2xPT0N1bVlTeTVERGwxcno2bE5RUkMtNmpFeEtUbzVKd3I0cEltenZ1THhkcGlLbk5zbk83dlphNzJ2UnpHekE?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-flash-lite-latest)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "상속·증여세 줄이려는 ‘주가 누르기’ 제동… 관건은 ‘예외’ 요건",
+      "desc": "상속·증여세 절세를 위한 주가 누르기 행위에 제동이 걸리면서 예외 요건에 대한 관심이 높아집니다.",
+      "org": "시사위크",
+      "date": "2026.12.03",
+      "ts": 1796286107000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oMVdsWk9mQkROTFZXbG5ZclNHMDNLa2o1dlVaejJmSmgyZ0hCM0UzaEZjS0VWNnRpNXBNZnFQRm5IS0RGVTBfX1VVbm5nQlJvSHVucldhSjNJbjlyYjJINW95U0pLTFRnWlo40gFvQVVfeXFMTXpnQzJ4RHNvbWt4bTNDQjZyMERqdjBUdF9XMXFycjI1LTI5VnpaMTFpaFIxS29ENVMtbVlZbktLOFdSUDNZN2VycGczNzRWVjNuZzE1SnR6VGFIS0ROcnVvVEN1RnB2Ujd4QkJMZ0NJ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-flash-lite-latest)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
       "title": "JP모건 'AI 투자 아직 초기 단계', '향후 10년 미국 대형종목 연평균 기대 수익률은 7.5%'",
       "desc": "AI 투자가 초기 단계이며 향후 10년간 미국 대형종목의 연평균 기대 수익률을 전망했습니다.",
       "org": "비즈니스포스트",
@@ -174,15 +200,15 @@
     {
       "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
-      "title": "주식·채권만으론 부족…JP모간이 제시한 AI 시대 투자 전략",
-      "desc": "AI 시대에 주식과 채권 중심의 전통적 포트폴리오를 넘어선 투자 전략을 제시했습니다.",
+      "title": "\"주식·채권만으론 부족\"…JP모간이 제시한 AI 시대 투자 전략",
+      "desc": "AI 시대를 맞아 주식과 채권 외의 추가적인 자산배분 전략 필요성을 시사합니다.",
       "org": "머니투데이",
       "date": "2026.12.03",
       "ts": 1796281061000,
       "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zYUZ1dE5jQVd5TVdZRW1ZNEJfQVFWQnlNc0xSekVYblN3dmRoZGpNVl8wVV9GbWxnaW1WNVZzQ0l5aFVZWkVxSDhGUW93VXVodDlRQmQ4OWJpYldhQW1ndVM3VFA1YlRMMVcwTXpR0gFuQVVfeXFMT3NhRnV0TmNBV3lNV1lFbVk0Ql9BUVZCeU1zTFJ6RVhuU3d2ZGhkak1WXzBVX0ZtbGdpbVY1VnNDSXloVVlaRXFIOEZRb3dVdWh0OVFCZDg5YmliV2FBbWd1UzdUUDViVEwxVzBNelE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wWURFRW9HaG5wTVZWTjhJVkpMQ3hHNUlqdlJJeDRCZkw3eDNFM3BvTGxNcHFVVWpfRDhQcElMRmRhXzhYS2VBaHdoWDZUdUpjSFVWLUhWUlQ0UnpBREptak4tRWowUlhI0gFuQVVfeXFMT3NhRnV0TmNBV3lNV1lFbVk0Ql9BUVZCeU1zTFJ6RVhuU3d2ZGhkak1WXzBVX0ZtbGdpbVY1VnNDSXloVVlaRXFIOEZRb3dVdWh0OVFCZDg5YmliV2FBbWd1UzdUUDViVEwxVzBNelE?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+      "classifiedBy": "AI(gemini-flash-lite-latest)"
     },
     {
       "stars": "★★★★☆",
@@ -378,6 +404,19 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlNDdVV1h6VHY1R3QxbnhEWGYtc0ZuV0xfM192cDBvZThHQkNaWEx5T25yQlk2TUJfU2cyM2tILWExVlpvWFlydmREYmFxZm0ydGhQWXR3YldOQlk4Z0hpSVd5OXJ1MXdGYlF5Y3RIVGhpVWF2QjZ0RXkxdHlPcWc?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "승계·세무·신탁",
+      "title": "머스크·젠슨 황도 영향권…美 민주당, 신탁 통한 상속세 회피 차단 추진",
+      "desc": "미국 민주당이 신탁을 활용한 상속세 회피를 차단하는 입법을 추진하여 관련 과세 제도 변화를 예고합니다.",
+      "org": "Chosunbiz",
+      "date": "2026.11.30",
+      "ts": 1796003040000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUZOMGpwY0xZU2duTDlWbDRvdUZNQ3pGSjFMbXRRMzlqWi11UmFGZzNpRDJFQnpPelA2cEtaYVFYSWhTZ2M2d1hvWkpIdlkyYXd6UjY5WXlRX01GTllCTVl5QUpsZ3VodW9BZ25SZXlnb1BmUnFIdU4zRkNQWVIxYzR6Ym9rZzFmSnlDeFlwYXVlVmxDc2EtemFhbVVQQdIBsgFBVV95cUxPcy1RdlNMc0xHY2pqaTVoNGltdW9TR2haUXgtWG13SVJ3X050NEgtbFQzZnJPc0lRNjBnQmNaYkl1UGxLVXFabWJDc2FMNmc1Z09HTi1WOXZQd2FWQk0yM29IVkFKQ3JrMHNnNXd0b2lPM1o4V3NBSUJTSWZ1NUY5aFZqVFdmM1ZQaVg2V1pHdlFuV0I1N0Q4eWRQbDJkb29nQUtGRGM0MlhUWE1sOXVPS0ZB?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-flash-lite-latest)"
     },
     {
       "stars": "★★★★☆",
@@ -858,45 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzU3h2TUdlb29Qd0FBazJrcml2bjM1Zlk4S1pwbjM5aHNBcHJuV3FYQ2V2QlMwQjcydkFQWkwzdW0zOThRSlVsNEJLUDJsRFVQRktGNTNzV0pHMk53eTNDaHlucXFDWWdmQjBVRnVlcw?oc=5",
       "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "대체투자·사모시장",
-      "title": "세계 부호 290개 가문 조사…대체투자 비중 60%, 전통자산 첫 추월",
-      "desc": "초고액자산가 가문의 자산배분에서 대체투자가 전통자산을 처음으로 추월하고 과반을 차지함을 보여주는 통계입니다.",
-      "org": "뉴시스",
-      "date": "2026.11.14",
-      "ts": 1794648406000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2bDIxdlJvM2NqYmR1aUNLV25KcktNMHZsSFZiR2pUcWRrNmFNN2NlcktodklTU2tlLVpxVkZ1aFRDMU5CckFPb05oejRLTG9WSDJwcjdBN0t2UzVaenNZdtIBeEFVX3lxTE5ESlNPbjUydzlSVE5BRUJqOVNIVjNvWVprcy1pcVZzek1UV3FmR2o0SEx0ZzRQWXVZYmpNa0d6ajZqZ1hSSW9vb1A0OThMMEZrQmFCYjMtVWhGMmd5bENZQjFJRXRxbmV6TTZXdEFqX0c1TnNYQ1M0cg?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "골드만 삭스 2027년 전망: 글로벌 GDP 2.8% 전망, AI 설비투자 1조 8천억 달러 도달, 그러나 세 가지 주요 위험 대두",
-      "desc": "골드만 삭스의 2027년 거시경제 전망, AI 설비투자 규모 및 주요 리스크 요인을 확인할 수 있습니다.",
-      "org": "BigGo Finance",
-      "date": "2026.11.14",
-      "ts": 1794619500000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14WUhzd05ScjU2YmQ1S196N2hvS0pOOW1uMjIwczUwS2VaalVxNEV4VFc1eElEb3N1NDhPNmhETmVCdy1SdFNwTkN6X2k5Mmg0dFdTUTIzRkk5M2x5d3hFUWZlNEdIeDM2U3oteTFGOXRYckgxNFE?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "중간선거 이후 자산배분 대전환 살아남을 투자 전략",
-      "desc": "중간선거 이후 변화하는 환경에 대응하기 위한 자산배분 및 투자 전략을 다룹니다.",
-      "org": "연합인포맥스",
-      "date": "2026.11.14",
-      "ts": 1794611400000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50VV9qSUgtdDJuckI4M1pZWW1FTDdPZ1lZTWlMYzJ0MDd3TGpfcDhnZ1RfX29yWXhSenN4S2otcVh6akdnS3JjeGVZdEFUbzVMaEg5V0pZeWdBWTZHWW9mcHhEM0JoLTRNWVNTVldOUjDSAXRBVV95cUxPODB3UVdLck9ScnZad1VacVVQb3EyaGgzWTRObmhLeG5NY1NfQS1NaEI3U3FjZWFvNDFUamVzTzhYR0pES0tUQVVfUVNlQ1pfS0cxRjJESUpMQlVLOGVfdzlWeUxuMkV1T2xzUFR6cVNPbmFLYg?oc=5",
-      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
