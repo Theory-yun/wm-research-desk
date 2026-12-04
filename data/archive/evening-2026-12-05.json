@@ -1,0 +1,707 @@
+{
+  "edition": "EVENING",
+  "generatedAt": "2026-12-04T15:48:01.493Z",
+  "generatedAtKST": "2026.12.05 00:48",
+  "sourceStatus": {
+    "market": "ok",
+    "news": "ok",
+    "summary": "ai-gemini",
+    "summaryModel": "gemini-3.5-flash"
+  },
+  "market": [
+    {
+      "key": "KOSPI",
+      "name": "코스피",
+      "group": "domestic",
+      "priceStr": "5,241.55",
+      "diffStr": "▼ -276.72",
+      "changePct": -5.01,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.04 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-04T15:46:40.866Z"
+    },
+    {
+      "key": "KOSDAQ",
+      "name": "코스닥",
+      "group": "domestic",
+      "priceStr": "711.39",
+      "diffStr": "▼ -44.74",
+      "changePct": -5.92,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.04 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-04T15:46:40.866Z"
+    },
+    {
+      "key": "SP500",
+      "name": "S&P 500",
+      "group": "global",
+      "priceStr": "7,318.53",
+      "diffStr": "▼ -87.45",
+      "changePct": -1.18,
+      "asOfLocal": "현지 12.04 16:00 마감",
+      "asOfKst": "한국 12.05 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-04T15:46:40.866Z"
+    },
+    {
+      "key": "NASDAQ",
+      "name": "나스닥",
+      "group": "global",
+      "priceStr": "24,196.90",
+      "diffStr": "▼ -576.12",
+      "changePct": -2.33,
+      "asOfLocal": "현지 12.04 16:00 마감",
+      "asOfKst": "한국 12.05 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-04T15:46:40.866Z"
+    },
+    {
+      "key": "SOX",
+      "name": "필라델피아 반도체",
+      "group": "global",
+      "priceStr": "9,343.71",
+      "diffStr": "▼ -658.58",
+      "changePct": -6.58,
+      "asOfLocal": "현지 12.04 16:00 마감",
+      "asOfKst": "한국 12.05 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-04T15:46:40.866Z"
+    },
+    {
+      "key": "USDKRW",
+      "name": "원/달러 환율",
+      "group": "fx",
+      "priceStr": "1,317.08",
+      "diffStr": "▼ -8.50",
+      "changePct": -0.64,
+      "asOfLocal": "집계 기준 확인 중",
+      "asOfKst": "집계 기준 확인 중",
+      "stale": false,
+      "updatedAt": "2026-12-04T15:46:40.866Z"
+    }
+  ],
+  "extraMarket": [
+    {
+      "key": "US10Y",
+      "name": "미 10년물 금리",
+      "unit": "%",
+      "priceStr": "5.00",
+      "changePct": -1.42,
+      "diff": -0.072,
+      "chgStr": "-7bp",
+      "stale": false
+    },
+    {
+      "key": "US5Y",
+      "name": "미 5년물 금리",
+      "unit": "%",
+      "priceStr": "4.84",
+      "changePct": -1.71,
+      "diff": -0.084,
+      "chgStr": "-8bp",
+      "stale": false
+    },
+    {
+      "key": "DXY",
+      "name": "달러인덱스",
+      "unit": "",
+      "priceStr": "104.90",
+      "changePct": -0.14,
+      "diff": -0.142,
+      "stale": false
+    },
+    {
+      "key": "USDJPY",
+      "name": "엔/달러",
+      "unit": "엔",
+      "priceStr": "160.51",
+      "changePct": -0.04,
+      "diff": -0.068,
+      "stale": false
+    },
+    {
+      "key": "GOLD",
+      "name": "금",
+      "unit": "달러",
+      "priceStr": "3,755.8",
+      "changePct": -0.4,
+      "diff": -15.1,
+      "stale": false
+    },
+    {
+      "key": "WTI",
+      "name": "WTI 유가",
+      "unit": "달러",
+      "priceStr": "82.09",
+      "changePct": -2.69,
+      "diff": -2.27,
+      "stale": false
+    },
+    {
+      "key": "BTC",
+      "name": "비트코인",
+      "unit": "달러",
+      "priceStr": "50,928",
+      "changePct": -3.47,
+      "diff": -1832.9,
+      "stale": false
+    }
+  ],
+  "issues": [
+    {
+      "cat": "증시",
+      "tag": "코스피 -5.01% · 필라델피아 반도체 -6.58%",
+      "title": "오픈AI 성장정체 우려에 '검은 금요일'…코스피·코스닥 매도 사이드카 발동",
+      "desc": "12월 4일(금) 국내 증시는 오픈AI 성장정체 우려가 불거지며 코스피가 5.01% 하락한 5,241.55, 코스닥이 5.92% 하락한 711.39로 마감했습니다. 장중 양 시장 모두 매도 사이드카가 발동되었으며, 12월 4일(금) 뉴욕증시 역시 필라델피아 반도체 지수가 6.58% 폭락하는 등 AI 및 반도체 업종을 중심으로 강한 조정을 받았습니다."
+    },
+    {
+      "cat": "외환·매크로",
+      "tag": "원/달러 1,317.08원 · OECD 성장률 3.8%",
+      "title": "원/달러 환율 2년 2개월 만에 최저…OECD 韓 성장률 상향",
+      "desc": "12월 4일(금) 원/달러 환율은 전일 대비 8.50원 내린 1,317.08원에 마감했으며 장중 한때 1,314원까지 떨어져 최저치를 기록했습니다. 한편 OECD는 올해 한국 경제성장률 전망치를 3.8%, 내년 전망치를 3.1%로 각각 상향 조정하여 매크로 전반의 기초체력을 확인했습니다."
+    },
+    {
+      "cat": "주요 일정",
+      "tag": "미 FOMC D-4 · 선물옵션 만기 D-5",
+      "title": "미국 FOMC 및 동시만기일 등 대형 이벤트 대기",
+      "desc": "오는 12월 9일(수) 미국 FOMC 정례회의에서 기준금리가 결정되며 12월 10일(목)에는 미국 CPI 발표가 예정되어 있습니다. 아울러 12월 10일(목) KOSPI200 선물·옵션 동시만기일과 12월 11일(금) KOSPI200 정기변경 적용을 앞두고 있어 수급 변동성이 커질 가능성이 있습니다."
+    }
+  ],
+  "talkingPoint": "12월 4일(금) 국내 증시는 코스피가 5.01% 급락한 5,241.55, 코스닥이 5.92% 내린 711.39로 마감하며 7거래일 만에 상승세가 꺾였습니다. 장중 양 시장 모두 매도 사이드카가 발동되는 등 극심한 수급 불안을 보였습니다. 같은 날 원/달러 환율은 8.50원 하락한 1,317.08원에 거래를 마쳤으며 장중 1,314원까지 하락해 2년 2개월 만에 최저 수준을 기록했습니다. 12월 4일(금) 뉴욕증시 역시 나스닥 지수가 2.33% 하락한 24,196.90, 필라델피아 반도체 지수가 6.58% 폭락한 9,343.71을 기록하며 강한 조정세를 나타냈습니다.\n\n이번 국내외 증시 급락의 핵심 원인은 오픈AI 성장정체 우려에 따른 AI 및 반도체 밸류에이션 경계감입니다. 미 10년물 국채 금리가 5.00%로 7bp 하락하고 WTI 유가가 82.09달러로 2.69% 내리는 등 금리와 원자재 가격은 안정적인 흐름을 보였으나 기술주 중심의 투심 악화를 막기에는 역부족이었습니다. 다만 OECD가 올해 한국 성장률 전망을 3.8%, 내년 성장률을 3.1%로 상향 조정하고 환율이 하향 안정 흐름을 이어가고 있다는 점은 국내 펀더멘털 측면의 긍정적 요인으로 작용하고 있습니다.\n\n향후 시장은 대형 통화정책 이벤트와 수급 변수에 주목할 것으로 보입니다. 12월 9일(수) 예정된 미국 FOMC 정례회의 기준금리 결정과 12월 10일(목) 미국 CPI 발표가 글로벌 금리 향방을 가를 중요한 분수령이 될 전망입니다. 또한 12월 10일(목) KOSPI200 선물·옵션 동시만기일과 12월 11일(금) KOSPI200 정기변경 적용을 앞두고 유입될 파생상품 및 기관 수급의 향방을 지속적으로 지켜볼 필요가 있습니다.",
+  "topNews": [
+    {
+      "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120405841",
+      "timestamp": 1796342400000,
+      "date": "2026.12.04 09:00",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 12,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "매일경제",
+        "OBC 뉴스",
+        "뉴스1",
+        "코리아리포트",
+        "뉴시안"
+      ],
+      "rssDate": "2026.12.04 17:43",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/FxlfND"
+    },
+    {
+      "title": "집값 95주만에 하락…전셋값 95주째 상승",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120382701",
+      "timestamp": 1796256000000,
+      "date": "2026.12.03 09:00",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 5,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "매일경제",
+        "매일일보",
+        "서울경제",
+        "https://www.thedailyeconomy.kr/"
+      ],
+      "rssDate": "2026.12.03 17:40",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/9MuL8n"
+    },
+    {
+      "title": "'검은 금요일' 코스피, 5% 급락…7거래일만에 상승세 꺾여(종합)",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204135100008",
+      "timestamp": 1796369104000,
+      "date": "2026.12.04 16:25",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 4,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "한국경제",
+        "매일경제",
+        "스페셜타임스"
+      ],
+      "rssDate": "2026.12.04 16:25",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/3cHao6"
+    },
+    {
+      "title": "OECD, 韓성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120407437",
+      "timestamp": 1796342400000,
+      "date": "2026.12.04 09:00",
+      "tags": [
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 4,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "매일경제",
+        "연합뉴스",
+        "파이낸셜뉴스"
+      ],
+      "rssDate": "2026.12.04 19:12",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/0FqnBW"
+    },
+    {
+      "title": "\"폭염·폭우·탄소규제 겹치면 2028년 GDP 2.5%↓·물가 0.96%p↑\"",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/202612049912i",
+      "timestamp": 1796342400000,
+      "date": "2026.12.04 09:00",
+      "tags": [
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 4,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "파이낸셜뉴스",
+        "연합뉴스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.04 16:25",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/TEXLgY"
+    },
+    {
+      "title": "올 재건축 최대어 '반포124' … 분양가 평당 9768만원 확정",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/realestate/12226499",
+      "timestamp": 1796379731000,
+      "date": "2026.12.04 19:22",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "연합뉴스",
+        "한국경제"
+      ],
+      "rssDate": "2026.12.04 19:22",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/l5BubT"
+    },
+    {
+      "title": "NH증권, 고객 2천800여명 계좌번호 등 추가 유출 확인",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204134700008",
+      "timestamp": 1796370130000,
+      "date": "2026.12.04 16:42",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "한국경제",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.04 16:42",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/LHIdw4"
+    },
+    {
+      "title": "강남까지 18분?…'103조' 역대급 프로젝트에 들썩이는 곳",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120405411",
+      "timestamp": 1796342400000,
+      "date": "2026.12.04 09:00",
+      "tags": [
+        "부동산",
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "연합뉴스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.04 17:56",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/s879Rk"
+    }
+  ],
+  "assetChecks": {
+    "framework": "assets",
+    "generatedAt": "2026-12-04T15:48:01.493Z",
+    "model": "gemini-3.5-flash",
+    "cards": [
+      {
+        "key": "kr_equity",
+        "name": "국내 주식",
+        "market": [
+          {
+            "key": "KOSPI",
+            "name": "코스피",
+            "priceStr": "5,241.55",
+            "changePct": -5.01,
+            "unit": ""
+          },
+          {
+            "key": "KOSDAQ",
+            "name": "코스닥",
+            "priceStr": "711.39",
+            "changePct": -5.92,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-10",
+            "kind": "kr_quad",
+            "dday": 5,
+            "label": "KOSPI200 선물·옵션 동시만기일",
+            "when": "12/10(목)"
+          },
+          {
+            "date": "2026-12-11",
+            "kind": "kospi200_rebal",
+            "dday": 6,
+            "label": "KOSPI200 정기변경 적용일",
+            "when": "12/11(금)"
+          }
+        ],
+        "news": [
+          {
+            "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
+            "url": "https://www.hankyung.com/article/2026120405841",
+            "press": "한국경제",
+            "coverage": 12
+          },
+          {
+            "title": "'검은 금요일' 코스피, 5% 급락…7거래일만에 상승세 꺾여(종합)",
+            "url": "https://www.yna.co.kr/view/AKR20261204135100008",
+            "press": "연합뉴스",
+            "coverage": 4
+          },
+          {
+            "title": "NH증권, 고객 2천800여명 계좌번호 등 추가 유출 확인",
+            "url": "https://www.yna.co.kr/view/AKR20261204134700008",
+            "press": "연합뉴스",
+            "coverage": 3
+          },
+          {
+            "title": "NH證, 인도 초이스증권 지분투자 완료",
+            "url": "https://www.hankyung.com/article/2026120405831",
+            "press": "한국경제",
+            "coverage": 2
+          }
+        ],
+        "level": "변동 큼",
+        "headline": "오픈AI 우려에 코스피 5% 급락 및 매도 사이드카 발동",
+        "analysis": "12월 4일(금) 국내 증시는 오픈AI의 성장 정체 우려 여파로 코스피가 5.01% 하락한 5,241.55, 코스닥이 5.92% 하락한 711.39로 마감했습니다. 코스피와 코스닥 시장 모두 매도 사이드카가 발동되었으며, 7거래일 만에 상승세가 꺾이며 큰 폭의 조정을 받았습니다.",
+        "watch": "오는 12월 10일(목) KOSPI200 선물·옵션 동시만기일과 12월 11일(금) 정기변경 적용일을 앞두고 수급 변동성을 관찰할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "us_equity",
+        "name": "해외 주식",
+        "market": [
+          {
+            "key": "SP500",
+            "name": "S&P 500",
+            "priceStr": "7,318.53",
+            "changePct": -1.18,
+            "unit": ""
+          },
+          {
+            "key": "NASDAQ",
+            "name": "나스닥",
+            "priceStr": "24,196.90",
+            "changePct": -2.33,
+            "unit": ""
+          },
+          {
+            "key": "SOX",
+            "name": "필라델피아 반도체",
+            "priceStr": "9,343.71",
+            "changePct": -6.58,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-09",
+            "kind": "fomc",
+            "dday": 4,
+            "label": "미국 FOMC 정례회의 (기준금리 결정)",
+            "when": "12/9(수)"
+          },
+          {
+            "date": "2026-12-10",
+            "kind": "cpi_us",
+            "dday": 5,
+            "label": "미국 소비자물가지수(CPI) 발표",
+            "when": "12/10(목)"
+          },
+          {
+            "date": "2026-12-18",
+            "kind": "us_quad",
+            "dday": 13,
+            "label": "미국 쿼드러플 위칭 (분기 동시만기)",
+            "when": "12/18(금)"
+          }
+        ],
+        "news": [
+          {
+            "title": "SK하이닉스, 美 뉴욕주 59조원 규모 낸드공장 건설 계획 철회",
+            "url": "https://www.mk.co.kr/news/stock/12226648",
+            "press": "매일경제",
+            "coverage": 2
+          }
+        ],
+        "level": "변동 큼",
+        "headline": "필라델피아 반도체 지수 6.58% 폭락에 나스닥 급락",
+        "analysis": "12월 4일(금) 뉴욕증시는 필라델피아 반도체 지수가 6.58% 폭락한 9,343.71을 기록하고 나스닥이 2.33% 하락한 24,196.90, S&P 500이 1.18% 하락한 7,318.53으로 마감했습니다. SK하이닉스의 미국 뉴욕주 59조 원 규모 낸드공장 건설 계획 철회 보도 등 반도체 및 기술주 전반에 투자심리가 위축되었습니다.",
+        "watch": "오는 12월 9일(수) 미국 FOMC 정례회의 기준금리 결정과 12월 10일(목) 미국 소비자물가지수(CPI) 발표 결과가 핵심 변수입니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "bonds",
+        "name": "채권·금리",
+        "market": [
+          {
+            "key": "US10Y",
+            "name": "미 10년물 금리",
+            "priceStr": "5.00",
+            "changePct": -1.42,
+            "unit": "%",
+            "chgStr": "-7bp"
+          },
+          {
+            "key": "US5Y",
+            "name": "미 5년물 금리",
+            "priceStr": "4.84",
+            "changePct": -1.71,
+            "unit": "%",
+            "chgStr": "-8bp"
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-09",
+            "kind": "fomc",
+            "dday": 4,
+            "label": "미국 FOMC 정례회의 (기준금리 결정)",
+            "when": "12/9(수)"
+          },
+          {
+            "date": "2026-12-10",
+            "kind": "cpi_us",
+            "dday": 5,
+            "label": "미국 소비자물가지수(CPI) 발표",
+            "when": "12/10(목)"
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "ecb",
+            "dday": 12,
+            "label": "유럽중앙은행(ECB) 통화정책회의",
+            "when": "12/17(목)"
+          }
+        ],
+        "news": [
+          {
+            "title": "OECD, 韓성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+            "url": "https://www.hankyung.com/article/2026120407437",
+            "press": "한국경제",
+            "coverage": 4
+          },
+          {
+            "title": "\"폭염·폭우·탄소규제 겹치면 2028년 GDP 2.5%↓·물가 0.96%p↑\"",
+            "url": "https://www.hankyung.com/article/202612049912i",
+            "press": "한국경제",
+            "coverage": 4
+          },
+          {
+            "title": "강남까지 18분?…'103조' 역대급 프로젝트에 들썩이는 곳",
+            "url": "https://www.hankyung.com/article/2026120405411",
+            "press": "한국경제",
+            "coverage": 3
+          },
+          {
+            "title": "李대통령 \"韓, 대체불가 무역강국으로 우뚝…실용국익외교 지속\"",
+            "url": "https://www.yna.co.kr/view/AKR20261204048500001",
+            "press": "연합뉴스",
+            "coverage": 2
+          }
+        ],
+        "level": "주목",
+        "headline": "미 국채 10년물 금리 5.00%로 하락 및 한국 성장률 상향",
+        "analysis": "12월 4일(금) 미국 국채 시장에서 미 10년물 금리는 7bp 하락한 5.00%, 미 5년물 금리는 8bp 하락한 4.84%로 마감했습니다. 주말 사이 OECD는 한국의 올해 경제성장률 전망을 3.8%, 내년 성장률을 3.1%로 각각 상향 조정했습니다.",
+        "watch": "오는 12월 9일(수) 미국 FOMC 정례회의와 12월 10일(목) 미국 CPI 발표가 채권 금리 방향성을 결정할 전망입니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "fx",
+        "name": "외환",
+        "market": [
+          {
+            "key": "USDKRW",
+            "name": "원/달러 환율",
+            "priceStr": "1,317.08",
+            "changePct": -0.64,
+            "unit": ""
+          },
+          {
+            "key": "DXY",
+            "name": "달러인덱스",
+            "priceStr": "104.90",
+            "changePct": -0.14,
+            "unit": ""
+          },
+          {
+            "key": "USDJPY",
+            "name": "엔/달러",
+            "priceStr": "160.51",
+            "changePct": -0.04,
+            "unit": "엔"
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-09",
+            "kind": "fomc",
+            "dday": 4,
+            "label": "미국 FOMC 정례회의 (기준금리 결정)",
+            "when": "12/9(수)"
+          },
+          {
+            "date": "2026-12-18",
+            "kind": "boj",
+            "dday": 13,
+            "label": "일본은행(BOJ) 금융정책결정회의",
+            "when": "12/18(금)"
+          }
+        ],
+        "news": [
+          {
+            "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
+            "url": "https://www.yna.co.kr/view/AKR20261204127400002",
+            "press": "연합뉴스",
+            "coverage": 2
+          }
+        ],
+        "level": "주목",
+        "headline": "원/달러 환율 1,317.08원으로 하락해 2년 2개월 만에 최저",
+        "analysis": "12월 4일(금) 원/달러 환율은 0.64% 하락한 1,317.08원으로 마감했으며 장중 한때 1,314원까지 하락해 2년 2개월 만에 최저치를 기록했습니다. 같은 날 달러인덱스는 104.90(-0.14%), 엔/달러 환율은 160.51엔(-0.04%)으로 소폭 하락했습니다.",
+        "watch": "오는 12월 9일(수) 미국 FOMC 정례회의와 12월 18일(금) 일본은행(BOJ) 금융정책결정회의 결과를 주목할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "commodities",
+        "name": "원자재",
+        "market": [
+          {
+            "key": "GOLD",
+            "name": "금",
+            "priceStr": "3,755.8",
+            "changePct": -0.4,
+            "unit": "달러"
+          },
+          {
+            "key": "WTI",
+            "name": "WTI 유가",
+            "priceStr": "82.09",
+            "changePct": -2.69,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [],
+        "level": "변동 큼",
+        "headline": "WTI 유가 2.69% 하락 및 금 시세 소폭 약보합",
+        "analysis": "12월 4일(금) 원자재 시장에서 WTI 유가는 2.69% 하락한 82.09달러로 마감하며 약세를 보였습니다. 국제 금 시세 역시 전일 대비 0.4% 하락한 3,755.8달러를 기록했습니다.",
+        "watch": "글로벌 경기 둔화 우려와 주요국 통화정책 회의 결과에 따른 원자재 수요 변화를 점검해야 합니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "alternatives",
+        "name": "부동산·대체투자",
+        "market": [
+          {
+            "key": "BTC",
+            "name": "비트코인",
+            "priceStr": "50,928",
+            "changePct": -3.47,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "집값 95주만에 하락…전셋값 95주째 상승",
+            "url": "https://www.hankyung.com/article/2026120382701",
+            "press": "한국경제",
+            "coverage": 5
+          },
+          {
+            "title": "올 재건축 최대어 '반포124' … 분양가 평당 9768만원 확정",
+            "url": "https://www.mk.co.kr/news/realestate/12226499",
+            "press": "매일경제",
+            "coverage": 3
+          },
+          {
+            "title": "강남까지 18분?…'103조' 역대급 프로젝트에 들썩이는 곳",
+            "url": "https://www.hankyung.com/article/2026120405411",
+            "press": "한국경제",
+            "coverage": 3
+          },
+          {
+            "title": "테일러메이드 '일단' 3.8조원에 팔린다",
+            "url": "https://www.mk.co.kr/news/stock/12226401",
+            "press": "매일경제",
+            "coverage": 2
+          }
+        ],
+        "level": "주목",
+        "headline": "비트코인 3.47% 하락 및 부동산 매매·전세 시장 양극화",
+        "analysis": "12월 4일(금) 비트코인은 3.47% 하락한 50,928달러로 마감했습니다. 부동산 시장에서는 주택 매매가격이 95주 만에 하락 전환한 반면 전셋값은 95주째 상승세를 이어갔으며 반포124 재건축 분양가는 평당 9,768만 원으로 확정되었습니다.",
+        "watch": "가상자산 시장의 변동성 확대 여부와 매매·전세 시장의 양극화 흐름을 지속 관찰할 필요가 있습니다.",
+        "textBy": "ai"
+      }
+    ],
+    "taxNews": [
+      {
+        "title": "집값 95주만에 하락…전셋값 95주째 상승",
+        "url": "https://www.hankyung.com/article/2026120382701",
+        "press": "한국경제",
+        "coverage": 5
+      },
+      {
+        "title": "올 재건축 최대어 '반포124' … 분양가 평당 9768만원 확정",
+        "url": "https://www.mk.co.kr/news/realestate/12226499",
+        "press": "매일경제",
+        "coverage": 3
+      }
+    ]
+  }
+}
