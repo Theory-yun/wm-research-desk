@@ -1,6 +1,6 @@
 {
   "note": "캘린더 일정의 결과. 대부분 scripts/collect-calendar.mjs가 자동으로 채우며, method가 manual인 항목은 사람이 직접 입력한 것입니다. status가 final이면 다시 덮어쓰지 않습니다.",
-  "updatedAt": "2026-12-04T11:00:01.755Z",
+  "updatedAt": "2026-12-04T17:21:12.216Z",
   "results": {
     "2026-10-22|bok": {
       "status": "final",
@@ -250,6 +250,18 @@
       "sourceName": "DART — 영업(잠정)실적(공정공시)",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800598",
       "collectedAt": "2026-12-01T11:02:52.637Z"
+    },
+    "2026-12-04|jobs_us": {
+      "status": "final",
+      "headline": "비농업 고용 -0.6만 명 · 실업률 4.0%",
+      "details": [
+        "평균 시간당 임금: 전월비 +0.2%, 전년비 +3.0%",
+        "2026년 11월 지표 · 수집 시점의 BLS 수치(이후 발표에서 수정될 수 있음)"
+      ],
+      "method": "official",
+      "sourceName": "BLS — Employment Situation",
+      "sourceUrl": "https://www.bls.gov/ces/",
+      "collectedAt": "2026-12-04T17:21:12.215Z"
     }
   }
 }
