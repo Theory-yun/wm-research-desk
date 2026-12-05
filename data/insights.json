@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-05T03:34:24.021Z",
+  "updatedAt": "2026-12-05T17:28:07.055Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,32 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★☆☆",
+      "category": "자산배분·시장 전망",
+      "title": "카르미냑, 2027년 방어적 주식과 채권에 대해 낙관",
+      "desc": "2027년 자산배분 시 방어적 주식과 채권의 비중 확대 가능성을 다룬 전망입니다.",
+      "org": "Wealth Briefing",
+      "date": "2026.12.04",
+      "ts": 1796376825000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXpCejBpOXAtRURWWnRBWWRjNGVIWXBUM2tpd3YyYU1oN0RlSmRXeVhIZHJndFRIbG5qT2xBTzdra25hZjZRUjJSX0w3LXQtcnYtNUduUzlDeDYxSTBKTkVGc2Q5VmNyUnJKWVRMZFpCSVd5Y2ItLUgtRk1QNW9aejUydUZJZkFPM0wxR1pZb2NXTTFuZlBzRWVwc01KVzlWX3NkUU00SQ?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "세룰리, 미국 패밀리오피스가 6조 4000억 달러 이상의 자산을 관리하고 있다고 밝혀",
+      "desc": "미국 패밀리오피스의 총 운용 자산 규모를 보여주는 통계 데이터입니다.",
+      "org": "Cerulli Associates",
+      "date": "2026.12.04",
+      "ts": 1796315717000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkxZRzQ4LWFXMUJlNkpFdV9JbVhiVU5KeVlfQWU4YmM0SWw0MjhNakxkd2pNTjRuVkZvTHQzY3lDWC1zN080X0xRenpYNHN6N3NETnNJZ3RLMEREU3dLSlh3anJwekF2N29TMTNwU19Ka2tlS2RiX3B3MUdxZHl3UlJfWDNnN0NiVzUxc2lOZHItblpmTlNCQUxyWEVFaG9xT2QxTl9LdEFRYXZIVG5Ba2Fn?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★★",
@@ -871,32 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10dmpMeTA4Z2FPd2dSNi1NUG9xTmxaSkx4V0hzUXd2bjl0WktaQTRZRks4TC16Skp2ckx1dUdkMmVrSjJCVDZId0paOGI5MGxkMHJaQXdXdjZEMkFNcHh1S1l1M3B1eGd3d2xF?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "자산배분·시장 전망",
-      "title": "채권이 다시 수익을 내고 있다 | 2027 글로벌 시장 전망",
-      "desc": "채권의 수익성 회복을 다룬 2027년 글로벌 시장 전망 리포트입니다.",
-      "org": "T. Rowe Price",
-      "date": "2026.11.18",
-      "ts": 1794970943000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMDZRcFBWNlp4emdkc1E5SFlXaGlwbmw3WE1vazRvZDB2UzNfbDZZTk0yMzRncmxYNlBaRUl3empDSURZUndJTWpvY05SdlF6VU9Kck4wdEFMdXhFTmphSk56bW12dy13RWdUOWtrNWNfNldCZ0pZV0xMbHBpbXZYMTM3OUdqRDZCRFhQbkszcUNpZ0F2LXA5MG9acjNWRzhyNk5LQURNbXBOU1duTHd1U3lLU25IT0VsRVVXTkJzYlZQZTEyRHpkNHN3?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "월스트리트의 2027년 S&P 500 전망 엇갈려: 웰스파고 8,200 대 모건스탠리 8,700",
-      "desc": "주요 글로벌 금융사의 2027년 S&P 500 지수 전망치와 시각 차이를 비교합니다.",
-      "org": "BigGo Finance",
-      "date": "2026.11.18",
-      "ts": 1794953100000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiYTltNjFfT0ZoNFBGa01TTy1uTEdCcExLZk5KNzdKMW9sV05uT3IzdnpBa3VwT1IzcHM4SUVyN1I0amcxeldaVlJFNmJMZ3VNTEZjQldWaXdMUXRENE1adjI0NURTZ0pFYmRzNjVHQVRCbE9mNlE?oc=5",
-      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
