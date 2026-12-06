@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-06T03:10:04.284Z",
+  "updatedAt": "2026-12-06T17:26:16.990Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,19 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★★",
+      "category": "국내 부자·웰스 리포트",
+      "title": "KB금융지주 한국 부자 보고서 발간, 금융자산 10억 이상 부자 처음으로 인구 1% 넘어서",
+      "desc": "국내 금융자산 10억 원 이상 부자가 처음으로 전체 인구의 1%를 넘어섰음을 보여주는 보고서입니다.",
+      "org": "비즈니스포스트",
+      "date": "2026.12.06",
+      "ts": 1796542019000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKR25aeVZVZ0FTLXl2bHE5ZF9tSl8zdzktc2JMVG1IaGRpSHZHbE5pRVJQQTlIQTljcmtzLXZ3VGNZaUljSi1vTDRGbEUwYkswOUp0QldsdW1aSWZOXzlDcHRjYzFZZkhCS3hmd3Z2MGsweU0?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★★",
@@ -884,19 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DblUtVDVmbXljcHJwc0FTQzJhbFJtbDRJNEpqUHFmNnNoeE9FbHl2LWVkWWVETnp5WGMxLUFYUk4wMG1xRlMxZ21LaHAyS3ViWG9TRDVaZ1k5dlZNWDJBRnZ4VUZCN3V4aGl5N3lkVGF4cXVK?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "자산배분·시장 전망",
-      "title": "2027년 시장 전망: 주식이 주도하다 (모건스탠리)",
-      "desc": "모건스탠리가 발표한 2027년 글로벌 시장 전망으로 주식 자산 중심의 포트폴리오 재편 시 참고할 수 있습니다.",
-      "org": "Morgan Stanley",
-      "date": "2026.11.19",
-      "ts": 1795036274000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcTE2UjRDRTBqRElBclJqUE1jaHJLcERZcjRJZE5qeC1OSGFtVDI1bXM4VHVESlMxbVJWMzFXRUkzM0VHb0kxZEJ0V3k0ZkhjeDdlUFNuTm1RWUM0NXpHLTdSU1AxTXBybC1mRHZrQ1RJQjF2aE1JdXF4TTlGcGpfSjR0STROQzdhWVU0ZQ?oc=5",
-      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
