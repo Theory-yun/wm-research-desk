@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-05T17:28:07.055Z",
+  "updatedAt": "2026-12-06T03:10:04.284Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,19 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★★",
+      "category": "국내 부자·웰스 리포트",
+      "title": "50만 한국 부자, 주식으로 웃었다…KB금융, ‘2026 한국 부자 보고서’ 발간",
+      "desc": "한국 부자의 자산 현황과 투자 성향을 파악할 수 있는 2026 한국 부자 보고서가 발간되었습니다.",
+      "org": "월요신문",
+      "date": "2026.12.06",
+      "ts": 1796515200000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82VEZlcjJoM1JCclFTcEFnT1hoWnMwX1ZBZTd0TVZvZEpUQWZpN2t1cmFkZ19TVEdOTXlObW5uczJzVW4zUXFJVU5TOTlmUXY0NmxaaWJTUlFDTXB3X3lBY2g0NVFiZkpzLXc?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★☆☆",
@@ -681,6 +694,19 @@
     {
       "stars": "★★★★☆",
       "category": "승계·세무·신탁",
+      "title": "10억 집 물려받으면 상속세 9000만원 육박…중산층 속앓이",
+      "desc": "부동산 상속에 따른 세금 부담과 상속세 관련 이슈를 다루고 있습니다.",
+      "org": "동아일보",
+      "date": "2026.11.24",
+      "ts": 1795507200000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrMGRCMm41aHV2T3JVN3hkSXI0STZINHVBeWdKRDRNcnZDXy12dUN4QjZCUGlVa25rME5HcmVVSUJld1N3OTV6Y3VYeGc0X0g3ZEE0N29qdGF3NTItRDJ2bkNDaEgxZWJuUGtUUS1pM3JiNnV4UEHSAWZBVV95cUxQYzVZWjdCek5sNlZWaVRLUzdGaUxlbjZZUVQxdkwzZHhFRGNtdEtZbUxSR2d0UDcwM0VOTFItS3FENkl4NEhaekhqREgxNU1FdWthUzZSeVZnS2xxTl9ybjRTTW10RWc?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
       "title": "전문가들, 가업승계 지원 공감.. 상장주식평가방법은 이견",
       "desc": "가업승계 세제 개편 논의의 핵심 쟁점을 파악하여 고객의 승계 전략 수립에 도움을 줍니다.",
       "org": "조세일보",
@@ -871,32 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcTE2UjRDRTBqRElBclJqUE1jaHJLcERZcjRJZE5qeC1OSGFtVDI1bXM4VHVESlMxbVJWMzFXRUkzM0VHb0kxZEJ0V3k0ZkhjeDdlUFNuTm1RWUM0NXpHLTdSU1AxTXBybC1mRHZrQ1RJQjF2aE1JdXF4TTlGcGpfSjR0STROQzdhWVU0ZQ?oc=5",
       "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "대체투자·사모시장",
-      "title": "바클레이즈, 2027년 고객의 수익률 추구 및 대체투자 이동 증가 전망",
-      "desc": "2027년 초고액자산가들이 수익률과 대체투자 자산으로 이동하는 경향이 커질 것이라는 전망입니다.",
-      "org": "AsianInvestor Wealth",
-      "date": "2026.11.18",
-      "ts": 1795010115000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYVo2ME1GUm5vR0FXa3duYldwUk4zV18wMHJqeEs4T05iQTNUbVAxbzBURGlrZzJxV2VZUFBFbl9UN3VzaEhyNXM1U1A3MkZ2UWt5T1BPcjBBTE56M25mX3pZWXF4Q09taVBuZjdRajYzNEd1OXRsbVJxYzNSMXgzeGZ5SDVlVE9SckJKRkozM1dPM21ORzA5dW4wMlFJN3d6cV9SVzRvVzNuUE5wN1hhbnFUUQ?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "국내 부자·웰스 리포트",
-      "title": "한화생명, 젊은 부자 보고서 '자산이전 편' 발간",
-      "desc": "국내 젊은 부자층의 자산 이전 트렌드와 방향성을 다룬 신규 보고서입니다.",
-      "org": "일간투데이",
-      "date": "2026.11.18",
-      "ts": 1794978618000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10dmpMeTA4Z2FPd2dSNi1NUG9xTmxaSkx4V0hzUXd2bjl0WktaQTRZRks4TC16Skp2ckx1dUdkMmVrSjJCVDZId0paOGI5MGxkMHJaQXdXdjZEMkFNcHh1S1l1M3B1eGd3d2xF?oc=5",
-      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
