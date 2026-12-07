@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-07T03:19:50.719Z",
+  "updatedAt": "2026-12-07T22:05:57.108Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -121,6 +121,32 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "창업주 떠나도 경영권 흔들리지 않게…기업 살리는 '신탁 개편'",
+      "desc": "안정적인 경영권 승계와 자산관리를 위한 신탁 제도의 활용 필요성을 다룬 내용입니다.",
+      "org": "머니투데이",
+      "date": "2026.12.07",
+      "ts": 1796630100000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53QVVpR3pMbkRPbTVuZTc3NDhrRUR5dTRleHZIV0hTUnVPcTk0TWFOYmlRLXU5Z29TSEVkSkJNSW4wOU9YMTI0eTJ2TmFrb3R4LUd6UHhveXlRNkRTU0RySTFQcVNlVF9o0gFuQVVfeXFMUEdqeTQySjRzMFBXcmF3Ums0aXdJRENBdF9LZEp6NXhXSnkteXZsaTV3WWNicWU3d29WSlVRVDhqYk4wa1hsTFo3NjRiTEpwaWhjTWFIc3BjR3YyY1FqNXZ2Wmo5T2Fubml3WUFTeHc?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "국내 부자·웰스 리포트",
+      "title": "KB금융, '2026 한국 부자 보고서' 발간…한국 부자 54만 5000명 돌파",
+      "desc": "국내 초고액자산가 규모 및 자산관리 트렌드를 파악할 수 있는 최신 통계 보고서입니다.",
+      "org": "일간투데이",
+      "date": "2026.12.07",
+      "ts": 1796605717000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZVTd3YlROcUZ6TmJBSUFKLU93Sjc0NjQwS2duR3FZZzJVV1RvZjV4MkZNelN3cUxaV2NJTHRyUWJkT2NkSkNYYUdrckxjUGZxaUF6dkxTTzhpbGdlR1hVYjBQdHpWek1SeWJV?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "국내 부자·웰스 리포트",
       "title": "금융자산 10억 넘는 부자 작년 54만5000명",
       "desc": "국내 금융자산 10억 원 이상 부자 규모에 대한 최신 통계 데이터를 제공합니다.",
@@ -172,19 +198,6 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
-      "stars": "★★★★★",
-      "category": "국내 부자·웰스 리포트",
-      "title": "KB금융, 변동성의 시대에 부자들의 자산관리와 투자에 대한 생각을 담은 '2026 한국 부자 보고서' 발간",
-      "desc": "국내 초고액자산가들의 최신 자산관리 트렌드와 투자 인식을 파악할 수 있는 대표적인 웰스 리포트입니다.",
-      "org": "일간대한뉴스",
-      "date": "2026.12.06",
-      "ts": 1796534342000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aaGNkekwwaHF3dFlzUmh6bWFlR0o4cjg4ZjcxTDlzSWFaMVo0elVjR21tSGNKQkg2Q2p1Y1JoZFpacUNYUEhEcEdvT1NhQUZjcU9NMWJic2taLWRHSGV6dVhVekxuQ1U?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
       "stars": "★★★★☆",
       "category": "승계·세무·신탁",
       "title": "“한국 거주 美 시민권자, 사망 뒤 상속세는…”",
@@ -208,6 +221,19 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXpCejBpOXAtRURWWnRBWWRjNGVIWXBUM2tpd3YyYU1oN0RlSmRXeVhIZHJndFRIbG5qT2xBTzdra25hZjZRUjJSX0w3LXQtcnYtNUduUzlDeDYxSTBKTkVGc2Q5VmNyUnJKWVRMZFpCSVd5Y2ItLUgtRk1QNW9aejUydUZJZkFPM0wxR1pZb2NXTTFuZlBzRWVwc01KVzlWX3NkUU00SQ?oc=5",
       "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "대체투자·사모시장",
+      "title": "JP모간 '대체투자 30% 담아야…채권 기대수익률 20년래 최고'",
+      "desc": "글로벌 금융사의 자산배분 전망 및 대체투자 권고 비중을 담고 있습니다.",
+      "org": "한국아이닷컴",
+      "date": "2026.12.04",
+      "ts": 1796342006000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tVEJBazJtZnF5YVBubUNaMVlIQVFmZ09HV1FzbXFXZG8zdFpmWF9Va0F3Qy1GZ2lXWW9vN3ZYUGJhU3lPYXBUcGFPWlg3UkprNGUxc2p3NWFrLVJEcmhSdnNvNi1nS3k2cHpR0gFvQVVfeXFMTjVNVHdIUkEyOVREaVZIRTFHQW4ybzFFWVJyUGNacmtRU2d3RUNPaXVLdFJaOEE3RXpqTEltdHZsZjZPYVp3MXFHbGFReF8yb29IeGxuT3RGT010RTkyOElNM0dCZ3A4UmtHSmZwdDlJ?oc=5",
+      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
@@ -363,19 +389,6 @@
       "ts": 1796276051000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9US1U3NVJzejlCU0ZWQUUtV05YX0libkctXzgySmYyZndvT0N1bkZRZVhhMW1KNVRBdTluQ2JCMmNNN2lXQy1fMUxKdVNFbHdYTWc?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "대체투자·사모시장",
-      "title": "JP모간 '대체투자 30% 담아야…채권 기대수익률 20년래 최고'",
-      "desc": "포트폴리오에 대체투자를 30% 담아야 하며 채권 기대수익률이 20년래 최고 수준이라는 분석입니다.",
-      "org": "주간한국",
-      "date": "2026.12.03",
-      "ts": 1796269816000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TR190OEVRQzRpalktRHhCYzhkbWdoa3FSY2ttQ3IzekE0ay1BSndvcFVNN1g4Q1g5ODlNTWQ4ZDhwYWlNZWRoaWtzWG5hZHhvMHg1ZWROc201LWZjRzl6MVpuNVdWWnNHeHFrLXdTT1jSAXRBVV95cUxPWEpkTFU2b0FCRjVqWDdRR2NfY3VuMTAyNHRKaFNlNG00UFhMSmpzWkZQRVNFSW5OWENwVVo4Wk1DMTJQTjdiMktMUk1aS240Wm1vc2c0bXBYemtoWWNLTUY5R0U1R2NQSEFIR3ZWQnNNN2NMVA?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -598,6 +611,19 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UdGE0SEM4TXphbkdWcVlzQ1NJZ0RYdzNuemUyYmpPeVl6UVVMb2hSY0VpVnFDd01XaktqNWkxek5kS2JzWFVuYXphTzBVaTBzcXZKWWpoRzdfRGVMNWpXelJVbnI1MEYySExaVmdlajg5SkJ1SEpTQtIBeEFVX3lxTE42QTlQNGFlMnEtTU1Xbk1VU3FJLTZHYUxBR0VXeFZJZ25RdWJtRU5QaUhCZXN0d1JtQnFMVTJEZTZGd3FlTDM0SV9jbkZFbThVTG1yX2pKZGZDVWlYOUxUR1FTNWNBY3hEQkZfQ1A2T19yNUdJYndCTg?oc=5",
       "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "홍콩이 다세대 가문의 미래 지향적 구조화 패밀리오피스 설립을 지원하는 방법",
+      "desc": "다세대 가족을 위한 구조화된 패밀리오피스 설립 및 운영 동향을 다루고 있습니다.",
+      "org": "South China Morning Post",
+      "date": "2026.11.30",
+      "ts": 1796011213000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRzUzc250Z2lISldKUXlnT2xwdFU0WHdhRjM3RXQzSlg5Mkh5S1BCTzNvQmxNMWxRTzBDTDdUci1ua0YybVpqbjUtUWMtUWdlNHZ1bVVOYU5fTVZYYUs5TTRjYlI1WWlFaXI5c1V2LU9MMlUwMmQ4ZzgtMC10d1VTb1hpeUVjNTMzTXVnYUYyX2VfYmdkQ2VtRkpoRzItMlNFZ3Vka3VldmR6T19mdWcyc0h2YU9PbGxQUzZ1S3FjZHNyTm91VlJkU0FUWm04R1VMazhGakhla0pHclA2ZDJzMWd1bnpmbHNqajk3eEU3OFY3ZGpsNVYxbXJneXlIU2xIUXFmelIzWmhCSVRHZVE?oc=5",
+      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
@@ -870,32 +896,6 @@
       "ts": 1795091401000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXFVTW9LM21GRjUxb0ppMGtrOFg1UzBsMHp6NDNmemFyZlVUZG92V1ZwZUJXZ1UyNVVBczVUM3JEbG01b0VDR3VvczBwRHMyVkJrZEVrZkxfRU56WWdsV3JCZjZxb3NFZUNrdjdnenRxd2QyWHQyc3VzS1JGS0xOeEpMWGpHU1N3aHNFbnVfM052cUZNMm54YUdTSW5VUjlJ0gGmAUFVX3lxTFBob1g2cUlZVVJsMFJDWm9JSWFYeWZSR3l2ak1TQzFvdU5kclAzUnFQYnlxMkhHeldMM1ZuZFVHUEQzQmVDRTZqdHR4WTZQSkxTSW1vV3Z5TDlLZEQ5WGJQVXVLWldtQy1CY2RBZkExbHBXZzRGVWZuQ1JyUTBqT0tIWEhpMnU3eTBSZmEwZ2p0NFBlY0Y5TElYR3JVRU9LSzU4THk1Snc?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "패밀리오피스 CEO: 언젠가는 비트코인을 건너뛴 이유를 설명해야 할 것이다",
-      "desc": "가상자산인 비트코인 편입에 대해 패밀리오피스들이 고민해야 한다는 의견이 제기되었습니다.",
-      "org": "BeInCrypto",
-      "date": "2026.11.19",
-      "ts": 1795075200000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTRlh2Tm8wNTJWRDZwb3VjVGVueDdfOGNLZXAxa182a19laW5jWExzUTdWM0pKMEtHT2dPOGdheTNvYUNYNmdEU3VybUdtSXUxTXFFRVk5Y21Va3NxSTlKWnRWVkZXVlBleDNtSEtqOXV6QQ?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "자산배분·시장 전망",
-      "title": "다각화에 대한 기대치 재설정 | 2027 글로벌 시장 전망",
-      "desc": "자산배분 전략 수립 시 참고할 수 있는 글로벌 자산운용사의 중장기 시장 전망 보고서입니다.",
-      "org": "T. Rowe Price",
-      "date": "2026.11.19",
-      "ts": 1795070511000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX0dFOE9LdEM2UEw1UlBIMXpSSXZBNDUxM21XU2NpSFpVQjNfWWt0RXduZllFcE05WURQMzZoY01lZXlReGNnaFNJVmNxaGVEaHJwUEd1TTdUbGpHb1FjVGFLM2FocW5rRjN4d1NoM1JzREFFQ1VMTDR2ajdwclBXSW9xZzloaklNOFZNY00xX1lucE52SmhUbzlUOVBlN19JWXdaOVk1dnV4M1czMkxleHZLU1ZocW1tZzVYd3d3Sy1RQmhn?oc=5",
       "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
