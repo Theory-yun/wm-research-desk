@@ -1,12 +1,12 @@
 {
   "edition": "EVENING",
-  "generatedAt": "2026-12-08T07:02:00.029Z",
-  "generatedAtKST": "2026.12.08 16:02",
+  "generatedAt": "2026-12-08T19:28:35.974Z",
+  "generatedAtKST": "2026.12.09 04:28",
   "sourceStatus": {
     "market": "ok",
     "news": "ok",
     "summary": "ai-gemini",
-    "summaryModel": "gemini-3.5-flash"
+    "summaryModel": "gemini-flash-lite-latest"
   },
   "market": [
     {
@@ -19,7 +19,7 @@
       "asOfLocal": "국내 정규장 기준",
       "asOfKst": "한국 정규장 12.08 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-08T07:00:47.863Z"
+      "updatedAt": "2026-12-08T19:24:54.790Z"
     },
     {
       "key": "KOSDAQ",
@@ -31,55 +31,55 @@
       "asOfLocal": "국내 정규장 기준",
       "asOfKst": "한국 정규장 12.08 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-08T07:00:47.863Z"
+      "updatedAt": "2026-12-08T19:24:54.790Z"
     },
     {
       "key": "SP500",
       "name": "S&P 500",
       "group": "global",
-      "priceStr": "7,222.54",
-      "diffStr": "▼ -74.53",
-      "changePct": -1.02,
-      "asOfLocal": "현지 12.07 16:00 마감",
-      "asOfKst": "한국 12.08 06:00 마감",
+      "priceStr": "7,257.98",
+      "diffStr": "▲ +35.44",
+      "changePct": 0.49,
+      "asOfLocal": "현지 12.08 16:00 마감",
+      "asOfKst": "한국 12.09 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-08T07:00:47.863Z"
+      "updatedAt": "2026-12-08T19:24:54.790Z"
     },
     {
       "key": "NASDAQ",
       "name": "나스닥",
       "group": "global",
-      "priceStr": "23,826.04",
-      "diffStr": "▼ -360.74",
-      "changePct": -1.49,
-      "asOfLocal": "현지 12.07 16:00 마감",
-      "asOfKst": "한국 12.08 06:00 마감",
+      "priceStr": "24,023.06",
+      "diffStr": "▲ +197.02",
+      "changePct": 0.83,
+      "asOfLocal": "현지 12.08 16:00 마감",
+      "asOfKst": "한국 12.09 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-08T07:00:47.863Z"
+      "updatedAt": "2026-12-08T19:24:54.790Z"
     },
     {
       "key": "SOX",
       "name": "필라델피아 반도체",
       "group": "global",
-      "priceStr": "8,991.85",
-      "diffStr": "▼ -370.64",
-      "changePct": -3.96,
-      "asOfLocal": "현지 12.07 16:00 마감",
-      "asOfKst": "한국 12.08 06:00 마감",
+      "priceStr": "8,963.00",
+      "diffStr": "▼ -28.85",
+      "changePct": -0.32,
+      "asOfLocal": "현지 12.08 16:00 마감",
+      "asOfKst": "한국 12.09 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-08T07:00:47.863Z"
+      "updatedAt": "2026-12-08T19:24:54.790Z"
     },
     {
       "key": "USDKRW",
       "name": "원/달러 환율",
       "group": "fx",
-      "priceStr": "1,321.73",
-      "diffStr": "▲ +5.82",
-      "changePct": 0.44,
+      "priceStr": "1,318.56",
+      "diffStr": "▲ +2.65",
+      "changePct": 0.2,
       "asOfLocal": "집계 기준 확인 중",
       "asOfKst": "집계 기준 확인 중",
       "stale": false,
-      "updatedAt": "2026-12-08T07:00:47.863Z"
+      "updatedAt": "2026-12-08T19:24:54.790Z"
     }
   ],
   "extraMarket": [
@@ -87,10 +87,10 @@
       "key": "US10Y",
       "name": "미 10년물 금리",
       "unit": "%",
-      "priceStr": "5.00",
-      "changePct": -0.36,
-      "diff": -0.018,
-      "chgStr": "-2bp",
+      "priceStr": "4.99",
+      "changePct": -0.22,
+      "diff": -0.011,
+      "chgStr": "-1bp",
       "stale": false
     },
     {
@@ -98,236 +98,197 @@
       "name": "미 5년물 금리",
       "unit": "%",
       "priceStr": "4.84",
-      "changePct": -0.45,
-      "diff": -0.022,
-      "chgStr": "-2bp",
+      "changePct": 0.04,
+      "diff": 0.002,
+      "chgStr": "+0bp",
       "stale": false
     },
     {
       "key": "DXY",
       "name": "달러인덱스",
       "unit": "",
-      "priceStr": "104.68",
-      "changePct": 0.04,
-      "diff": 0.04,
+      "priceStr": "104.75",
+      "changePct": 0.11,
+      "diff": 0.11,
       "stale": false
     },
     {
       "key": "USDJPY",
       "name": "엔/달러",
       "unit": "엔",
-      "priceStr": "160.43",
-      "changePct": -0.2,
-      "diff": -0.315,
+      "priceStr": "160.78",
+      "changePct": 0.02,
+      "diff": 0.038,
       "stale": false
     },
     {
       "key": "GOLD",
       "name": "금",
       "unit": "달러",
-      "priceStr": "3,809.5",
-      "changePct": 0.65,
-      "diff": 24.7,
+      "priceStr": "3,793.0",
+      "changePct": 0.22,
+      "diff": 8.2,
       "stale": false
     },
     {
       "key": "WTI",
       "name": "WTI 유가",
       "unit": "달러",
-      "priceStr": "81.21",
-      "changePct": -0.47,
-      "diff": -0.38,
+      "priceStr": "82.15",
+      "changePct": 0.69,
+      "diff": 0.56,
       "stale": false
     },
     {
       "key": "BTC",
       "name": "비트코인",
       "unit": "달러",
-      "priceStr": "47,506",
-      "changePct": 2.36,
-      "diff": 1097.2,
+      "priceStr": "47,464",
+      "changePct": 0.13,
+      "diff": 61,
       "stale": false
     }
   ],
   "issues": [
     {
-      "cat": "매크로",
-      "tag": "10월 경상흑자 503억달러",
-      "title": "반도체 호황에 10월 경상수지 흑자 역대 2위 기록",
-      "desc": "10월 경상수지가 반도체 수출 호조에 힘입어 503억 달러 흑자를 기록하며 전년 대비 6.6배 늘어난 역대 2위 규모를 달성했습니다. 반도체 업항 개선이 견인하는 수출 호조가 국내 매크로 펀더멘털을 견고하게 받쳐주는 모습입니다."
+      "cat": "국내증시",
+      "tag": "코스피 5,328.41 (+2.0%) · 코스닥 729.53 (+3.15%)",
+      "title": "외국인 1조 매도에도 코스피 5300선 회복",
+      "desc": "12월 8일 국내 증시는 장 초반 급락세를 딛고 반등에 성공하여 코스피는 5,328.41, 코스닥은 729.53으로 마감했습니다. 외국인의 1조원 대 매도 공세에도 불구하고 지수는 각각 2%와 3.15% 상승하며 강한 회복력을 보였습니다."
     },
     {
-      "cat": "증시",
-      "tag": "카카오 인적분할 연기",
-      "title": "카카오 인적분할 3월로 재연기…카카오AI 심사 지연",
-      "desc": "카카오의 인적분할 일정이 카카오AI 재상장 심사에 시간이 더 소요됨에 따라 내년 3월로 연기되었습니다. 지배구조 개편 및 신규 사업 분할 추진 재개 시점에 대한 시장의 지속적인 관심이 예상됩니다."
+      "cat": "해외증시",
+      "tag": "S&P500 7,257.98 (+0.49%) · 나스닥 24,023.06 (+0.83%)",
+      "title": "뉴욕증시 상승 마감 및 반도체 지수 혼조",
+      "desc": "12월 8일 뉴욕증시에서 S&P 500은 0.49%, 나스닥은 0.83% 상승 마감했습니다. 반면 필라델피아 반도체 지수는 8,963.00으로 0.32% 하락하며 다소 엇갈린 흐름을 나타냈습니다."
     },
     {
-      "cat": "대체투자",
-      "tag": "2조원 회수 전용펀드",
-      "title": "정부, 2030년까지 2조 원 규모 회수 전용펀드 조성 계획 발표",
-      "desc": "정부가 벤처 및 대체투자 시장의 자금 선순환 구조를 다지기 위해 2030년까지 2조 원 규모의 회수 전용펀드를 조성하기로 발표했습니다. 회수 시장 활성화를 기반으로 모험자본 및 대체투자 생태계의 선순환이 강화될 전망입니다."
+      "cat": "환율매크로",
+      "tag": "원/달러 1,318.56 (+2.65원) · 미 10년물 4.99%",
+      "title": "미국 FOMC 경계감 속 환율 소폭 상승",
+      "desc": "원/달러 환율은 1,318.56원으로 2.65원 상승했습니다. 미국 FOMC 정례회의를 앞두고 경계감이 작용하며 달러인덱스는 104.75로 소폭 올랐고, 미 10년물 국채 금리는 4.99%를 기록했습니다."
     }
   ],
-  "talkingPoint": "12월 8일(화) 국내 증시는 강세로 마감했습니다. 코스피 지수는 전 거래일 대비 104.47포인트(2.00%) 오른 5,328.41을 기록했고, 코스닥 지수 역시 22.26포인트(3.15%) 상승한 729.53으로 마감했습니다. 원/달러 환율은 전일 대비 5.82원(0.44%) 상승한 1,321.73원에 거래를 마쳤습니다. 앞서 12월 7일(월) 뉴욕증시는 S&P 500 지수가 1.02% 하락한 7,222.54, 나스닥 지수가 1.49% 내린 23,826.04, 필라델피아 반도체 지수가 3.96% 하락한 8,991.85로 마감했으나, 국내 증시는 차별화된 흐름을 보였습니다.\n\n12월 7일(월) 뉴욕증시 반도체 기술주 약세에도 불구하고, 국내 시장은 10월 경상수지가 503억 달러 흑자를 기록하며 역대 2위 수준을 나타냈다는 탄탄한 펀더멘털 지표가 투자심리를 이끌었습니다. 참고 지표를 보면 미 10년물 국채 금리가 5.00%로 2bp 하락하고 달러인덱스는 104.68(+0.04%)로 소폭 상승한 가운데, 금 가격은 3,809.5달러(+0.65%), WTI 유가는 81.21달러(-0.47%)를 기록했습니다. 환율 상승 압력에도 불구하고 반도체 중심의 경상수지 흑자 확대가 증시 수급을 뒷받침한 것으로 평가됩니다.\n\n향후 시장은 12월 9일(수) 예정된 미국 FOMC 정례회의의 기준금리 결정과 12월 10일(목) 발표되는 미국 소비자물가지수(CPI) 결과에 맞춰 통화정책 방향성을 탐색할 것으로 보입니다. 아울러 국내 증시 내부적으로는 12월 10일(목) KOSPI200 선물·옵션 동시만기일과 12월 11일(금) KOSPI200 정기변경 적용에 따른 단기 수급 변동성 요인이 존재하는 만큼 대외 이벤트와 수급 변화를 함께 관찰할 필요가 있습니다.",
+  "talkingPoint": "12월 8일 한국 정규장 마감 기준으로 코스피는 5,328.41로 2% 올랐고 코스닥은 729.53으로 3.15% 상승했습니다. 12월 8일 뉴욕증시에서는 S&P 500이 7,257.98로 0.49%, 나스닥이 24,023.06으로 0.83% 상승한 반면 필라델피아 반도체 지수는 8,963.00으로 0.32% 하락했습니다. 원/달러 환율은 1,318.56원으로 집계되었고 달러인덱스는 104.75, 미 10년물 금리는 4.99%를 기록했습니다.\n\n외국인의 대규모 매도 물량에도 불구하고 국내 증시가 장 초반 낙폭을 딛고 반등한 것은 저가 매수세 유입과 지수 방어력이 작용한 결과로 해석됩니다. 글로벌 시장은 다가오는 미국 FOMC 정례회의를 주시하며 경계감이 일부 반영되는 모습이었고 미 10년물 금리는 4.99%로 보합권에 머물렀습니다. 원/달러 환율은 1,318.56원으로 소폭 상승세를 보였으며 WTI 유가는 82.15달러, 금은 3,793.0달러를 기록하며 원자재 가격은 완만한 강세를 나타냈습니다.\n\n오늘 12월 9일에는 미국 FOMC 정례회의 결과가 발표되며 금리 결정에 시장의 이목이 집중되어 있습니다. 이어 12월 10일에는 미국 소비자물가지수 발표와 함께 국내 KOSPI200 선물·옵션 동시만기일이 겹쳐 있어 변동성 확대 가능성을 열어두고 관련 지표의 추이를 차분히 점검하는 시점입니다.",
   "topNews": [
     {
-      "title": "코스피, 장 초반 5300선 되찾았지만…외국인·기관 매도에 5223.94 마감",
-      "press": "굿모닝경제",
-      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294276",
-      "timestamp": 1796631774000,
-      "date": "2026.12.07 17:22",
+      "title": "코스피, 장 초반 급락 딛고 5300선 회복…외국인 1조 매도에도 2% 상승",
+      "press": "신문고뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yWTNKaURXaW9SZG5XV2xBQ3VyNW9HUDRfcG9RLXFFYnltdWIyYWtsejloVG5GV1JpQ2NiTGhNaDJCelR6Q3Bn?oc=5",
+      "timestamp": 1796738220000,
+      "date": "2026.12.08 22:57",
       "tags": [
         "증시"
       ],
       "tagSource": "ai",
-      "coverage": 15,
+      "coverage": 29,
       "scope": "국내",
       "outlets": [
-        "현대경제신문",
-        "굿모닝경제",
-        "우리경제신문",
-        "매일경제",
-        "핀포인트뉴스",
-        "스트레이트뉴스"
+        "신문고뉴스",
+        "한양경제",
+        "인포스탁데일리",
+        "폴리뉴스 Polinews",
+        "산경투데이",
+        "강릉뉴스"
       ],
-      "rssDate": "2026.12.07 17:22",
-      "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FcmV2aXZNMEZSeURmVlJyMmN3czk2UkgwLWliek1FTE8tQ01vMEJhbXNhN2Z1a3JkdTJFU3RfUk1lLS1CVHJaN0V3aTFiM3NVOEdVMEI0a2E3aEYzTFJ4eFExRjlUcUhMSDEzSg?oc=5",
-      "shortUrl": "https://is.gd/7Bk9Cn"
+      "rssDate": "2026.12.08 22:57",
+      "timeSource": "rss",
+      "shortUrl": "https://is.gd/z7kftR"
     },
     {
-      "title": "원·달러 환율 5.8원 오른 1320.2원",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612081536550400",
-      "timestamp": 1796711876000,
-      "date": "2026.12.08 15:37",
-      "tags": [
-        "외환"
-      ],
-      "tagSource": "ai",
-      "coverage": 3,
-      "scope": "국내",
-      "outlets": [
-        "파이낸셜뉴스",
-        "연합뉴스",
-        "한국경제"
-      ],
-      "rssDate": "2026.12.08 15:37",
-      "timeSource": "meta",
-      "shortUrl": "https://is.gd/yMtQw6"
-    },
-    {
-      "title": "롯데건설 '원주 롯데캐슬 시그니처', 제26회 자연환경대상 수상",
+      "title": "\"만스피는커녕 8000도 못 간다니\"…내년 코스피 전망에 '술렁'",
       "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612086112i",
+      "url": "https://www.hankyung.com/article/2026120867436",
       "timestamp": 1796688000000,
       "date": "2026.12.08 09:00",
       "tags": [
-        "부동산"
+        "증시"
       ],
       "tagSource": "ai",
-      "coverage": 3,
+      "coverage": 5,
       "scope": "국내",
       "outlets": [
+        "연합뉴스",
         "한국경제",
-        "매일경제",
-        "연합뉴스"
+        "코인리더스",
+        "브릿지경제",
+        "Investing.com 한국어"
       ],
-      "rssDate": "2026.12.08 10:31",
+      "rssDate": "2026.12.08 14:53",
       "timeSource": "meta",
-      "shortUrl": "https://is.gd/cUz0jn"
+      "shortUrl": "https://is.gd/y2uCCh"
     },
     {
-      "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/it/12228910",
-      "timestamp": 1796712345000,
-      "date": "2026.12.08 15:45",
+      "title": "정부 \"대미투자 1호에 76억달러 추가 송금 22일까지 결정\"",
+      "press": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612081814229846",
+      "timestamp": 1796721243000,
+      "date": "2026.12.08 18:14",
       "tags": [
-        "증시"
-      ],
-      "tagSource": "ai",
-      "coverage": 2,
-      "scope": "국내",
-      "outlets": [
-        "매일경제",
-        "한국경제"
-      ],
-      "rssDate": "2026.12.08 15:45",
-      "timeSource": "meta",
-      "shortUrl": "https://is.gd/4h8QOW"
-    },
-    {
-      "title": "국회의장 만난 정의선 \"세액공제 도입, 국회·정부 지원에 감사\"(종합)",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208112151001",
-      "timestamp": 1796711631000,
-      "date": "2026.12.08 15:33",
-      "tags": [
-        "TAX"
-      ],
-      "tagSource": "ai",
-      "coverage": 2,
-      "scope": "국내",
-      "outlets": [
-        "연합뉴스",
-        "한국경제"
-      ],
-      "rssDate": "2026.12.08 15:33",
-      "timeSource": "meta",
-      "shortUrl": "https://is.gd/PqfMlT"
-    },
-    {
-      "title": "“서초 신축 아파트가 마포보다 싸다”…분상제에 뒤집힌 서울 분양가",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/realestate/12228793",
-      "timestamp": 1796705251000,
-      "date": "2026.12.08 13:47",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai",
-      "coverage": 2,
-      "scope": "국내",
-      "outlets": [
-        "매일경제",
-        "한국경제"
-      ],
-      "rssDate": "2026.12.08 13:47",
-      "timeSource": "meta",
-      "shortUrl": "https://is.gd/tEI1cc"
-    },
-    {
-      "title": "정부 \"2030년까지 2조원 규모 회수 전용펀드 조성\"",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612086569i",
-      "timestamp": 1796688000000,
-      "date": "2026.12.08 09:00",
-      "tags": [
-        "대체투자",
         "매크로"
       ],
       "tagSource": "ai",
+      "coverage": 4,
+      "scope": "국내",
+      "outlets": [
+        "파이낸셜뉴스",
+        "한국경제",
+        "매일경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.08 18:14",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/XDUkWV"
+    },
+    {
+      "title": "내년 3월부터 지적도·토지대장 한 장의 증명서로 통합 발급",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120872561",
+      "timestamp": 1796688000000,
+      "date": "2026.12.08 09:00",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "연합뉴스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.08 17:05",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/Ib2cH9"
+    },
+    {
+      "title": "웅진 렉스필드CC, 라미드그룹에 팔린다",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120874631",
+      "timestamp": 1796688000000,
+      "date": "2026.12.08 09:00",
+      "tags": [
+        "대체투자"
+      ],
+      "tagSource": "ai",
       "coverage": 2,
       "scope": "국내",
       "outlets": [
         "한국경제",
-        "연합뉴스"
+        "매일경제"
       ],
-      "rssDate": "2026.12.08 14:30",
+      "rssDate": "2026.12.08 18:24",
       "timeSource": "meta",
-      "shortUrl": "https://is.gd/SkmUlK"
+      "shortUrl": "https://is.gd/KG6iVG"
     },
     {
-      "title": "'반도체 초호황' 10월 경상흑자 503억불…전년비 6.6배 역대 2위",
+      "title": "반도체 호황에… 10월 경상흑자 503억6000만弗 '역대 2위'",
       "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612080858477607",
-      "timestamp": 1796688125000,
-      "date": "2026.12.08 09:02",
+      "url": "https://www.fnnews.com/news/202612081814183555",
+      "timestamp": 1796721240000,
+      "date": "2026.12.08 18:14",
       "tags": [
-        "매크로",
-        "외환"
+        "매크로"
       ],
       "tagSource": "ai",
       "coverage": 2,
@@ -336,15 +297,55 @@
         "파이낸셜뉴스",
         "매일경제"
       ],
-      "rssDate": "2026.12.08 09:02",
+      "rssDate": "2026.12.08 18:14",
       "timeSource": "meta",
-      "shortUrl": "https://is.gd/np1Tcd"
+      "shortUrl": "https://is.gd/ON0awV"
+    },
+    {
+      "title": "삼양, 美 크로거와 협업…'불닭 히트롤' 내놓는다",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120873631",
+      "timestamp": 1796688000000,
+      "date": "2026.12.08 09:00",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.08 17:32",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/FI4cXU"
+    },
+    {
+      "title": "IPARK현산, 이촌 강변강서에 ‘원타워’ 제안…“전 가구 한강 조망”",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/realestate/12229068",
+      "timestamp": 1796718562000,
+      "date": "2026.12.08 17:29",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "한국경제"
+      ],
+      "rssDate": "2026.12.08 17:29",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/l5tDO4"
     }
   ],
   "assetChecks": {
     "framework": "assets",
-    "generatedAt": "2026-12-08T07:02:00.029Z",
-    "model": "gemini-3.5-flash",
+    "generatedAt": "2026-12-08T19:28:35.974Z",
+    "model": "gemini-3.5-flash-lite",
     "cards": [
       {
         "key": "kr_equity",
@@ -369,48 +370,48 @@
           {
             "date": "2026-12-10",
             "kind": "kr_quad",
-            "dday": 2,
+            "dday": 1,
             "label": "KOSPI200 선물·옵션 동시만기일",
             "when": "12/10(목)"
           },
           {
             "date": "2026-12-11",
             "kind": "kospi200_rebal",
-            "dday": 3,
+            "dday": 2,
             "label": "KOSPI200 정기변경 적용일",
             "when": "12/11(금)"
           }
         ],
         "news": [
           {
-            "title": "코스피, 장 초반 5300선 되찾았지만…외국인·기관 매도에 5223.94 마감",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FcmV2aXZNMEZSeURmVlJyMmN3czk2UkgwLWliek1FTE8tQ01vMEJhbXNhN2Z1a3JkdTJFU3RfUk1lLS1CVHJaN0V3aTFiM3NVOEdVMEI0a2E3aEYzTFJ4eFExRjlUcUhMSDEzSg?oc=5",
-            "press": "굿모닝경제",
-            "coverage": 15
+            "title": "코스피, 장 초반 급락 딛고 5300선 회복…외국인 1조 매도에도 2% 상승",
+            "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yWTNKaURXaW9SZG5XV2xBQ3VyNW9HUDRfcG9RLXFFYnltdWIyYWtsejloVG5GV1JpQ2NiTGhNaDJCelR6Q3Bn?oc=5",
+            "press": "신문고뉴스",
+            "coverage": 29
           },
           {
-            "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
-            "url": "https://www.mk.co.kr/news/it/12228910",
-            "press": "매일경제",
+            "title": "\"만스피는커녕 8000도 못 간다니\"…내년 코스피 전망에 '술렁'",
+            "url": "https://www.hankyung.com/article/2026120867436",
+            "press": "한국경제",
+            "coverage": 5
+          },
+          {
+            "title": "삼양, 美 크로거와 협업…'불닭 히트롤' 내놓는다",
+            "url": "https://www.hankyung.com/article/2026120873631",
+            "press": "한국경제",
             "coverage": 2
           },
           {
-            "title": "엑스게이트, 7일 기관 순매수 1위·외국인 순매도 2위",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NX2pZUUZ6el9RZ3hjVmxHZ24tWC1JNFRMVXliLUJqcXdrelhJN1pxbVBMR2xZQmFiMXFKdXY4VTFiMWtKNEFrUHRpLUY2NXRFZVhKUk1EeURrYThXbWxGRjZqelBJdw?oc=5",
-            "press": "비건뉴스",
-            "coverage": 2
-          },
-          {
-            "title": "현대건설, 해외 누적수주…올해 1500억달러 돌파",
-            "url": "https://www.hankyung.com/article/2026120749451",
+            "title": "삼성월렛, 연간 결제액 11년 만에 100조 돌파",
+            "url": "https://www.hankyung.com/article/2026120872951",
             "press": "한국경제",
             "coverage": 2
           }
         ],
         "level": "변동 큼",
-        "headline": "코스피·코스닥 상승 속 선물옵션 만기일 대기",
-        "analysis": "12월 8일(화) 코스피는 5,328.41(+2%), 코스닥은 729.53(+3.15%)로 상승했습니다. 현대건설의 올해 해외 누적수주가 1,500억 달러를 돌파하는 호재가 있었으나 카카오 인적분할 연기 등 개별 기업 이슈와 장중 매도세도 혼재했습니다.",
-        "watch": "12월 10일(목) KOSPI200 선물·옵션 동시만기일과 12월 11일(금) 정기변경 적용에 따른 수급 변동을 점검해야 합니다.",
+        "headline": "외국인 매도 속 코스피 5300선 회복",
+        "analysis": "12월 8일(화) 코스피는 장 초반 급락을 딛고 2% 상승한 5,328.41을 기록했고, 코스닥은 3.15% 오른 729.53으로 마감했다. 외국인의 1조 원 대 매도 공세에도 불구하고 지수는 상승세를 나타냈다.",
+        "watch": "12월 10일 KOSPI200 선물·옵션 동시만기일과 12월 11일 KOSPI200 정기변경 적용일에 따른 수급 변동성을 살펴봐야 한다.",
         "textBy": "ai"
       },
       {
@@ -420,22 +421,22 @@
           {
             "key": "SP500",
             "name": "S&P 500",
-            "priceStr": "7,222.54",
-            "changePct": -1.02,
+            "priceStr": "7,257.98",
+            "changePct": 0.49,
             "unit": ""
           },
           {
             "key": "NASDAQ",
             "name": "나스닥",
-            "priceStr": "23,826.04",
-            "changePct": -1.49,
+            "priceStr": "24,023.06",
+            "changePct": 0.83,
             "unit": ""
           },
           {
             "key": "SOX",
             "name": "필라델피아 반도체",
-            "priceStr": "8,991.85",
-            "changePct": -3.96,
+            "priceStr": "8,963.00",
+            "changePct": -0.32,
             "unit": ""
           }
         ],
@@ -443,49 +444,55 @@
           {
             "date": "2026-12-09",
             "kind": "fomc",
-            "dday": 1,
+            "dday": 0,
             "label": "미국 FOMC 정례회의 (기준금리 결정)",
             "when": "12/9(수)"
           },
           {
             "date": "2026-12-10",
             "kind": "cpi_us",
-            "dday": 2,
+            "dday": 1,
             "label": "미국 소비자물가지수(CPI) 발표",
             "when": "12/10(목)"
           },
           {
             "date": "2026-12-18",
             "kind": "us_quad",
-            "dday": 10,
+            "dday": 9,
             "label": "미국 쿼드러플 위칭 (분기 동시만기)",
             "when": "12/18(금)"
           }
         ],
         "news": [
           {
-            "title": "'나스닥 23시간 거래' 첫날…주요 증권사 3곳 거래대금 18%↑",
-            "url": "https://www.yna.co.kr/view/AKR20261208127100008",
-            "press": "연합뉴스",
-            "coverage": 1
+            "title": "젠슨 황, 34조원 증여세 편법 회피…세금 살인행위 NYT",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrdjUyRnlIVFFQcHdsd3JEYUd5UUVkN1l6VTNXQ1d2Nk1lU1R3SUl5SG5FbmtUMzZsQ2x3YXdwcVBfTnJ2ZlJCcVhycVA4MGNrT2Zz0gFYQVVfeXFMTXRqMU80cGNRdEc3Q2xGRnZRUS1LbGhRRjNyMFdkd3J0VFhuUnVLc01uV1NRczFJbVlxVTIwNUlEMGhhSnZSZUNESWhOYTFlTnNPM1dtbFFIRQ?oc=5",
+            "press": "SBS Biz",
+            "coverage": 13
           },
           {
-            "title": "주가 하락보다 무서운 세금…합병 무산에 한숨 돌린 서학개미",
-            "url": "https://www.hankyung.com/article/202612086843i",
+            "title": "테슬라 주가 더 떨어지면…스페이스X와 합병 가능성 커진다?",
+            "url": "https://www.hankyung.com/article/202612097787i",
             "press": "한국경제",
             "coverage": 1
           },
           {
-            "title": "라이콤 \"日 원피니티와 18억 광증폭기 공급계약\"",
-            "url": "https://www.hankyung.com/article/2026120869126",
+            "title": "\"Fed의 금리 인상은 실수\"…엔비디아 자사주 매입 발목?[박신영의 개장전 요것만]",
+            "url": "https://www.hankyung.com/article/202612097783i",
+            "press": "한국경제",
+            "coverage": 1
+          },
+          {
+            "title": "엔비디아 충격 딛고 반등 출발한 美 증시…소프트웨어주 강세 [월가 업&다운]",
+            "url": "https://www.hankyung.com/article/202612097784i",
             "press": "한국경제",
             "coverage": 1
           }
         ],
-        "level": "변동 큼",
-        "headline": "반도체주 급락에 뉴욕증시 주요 지수 하락",
-        "analysis": "12월 7일(월) 뉴욕증시는 필라델피아 반도체 지수가 8,991.85(-3.96%) 급락하며 S&P 500은 7,222.54(-1.02%), 나스닥은 23,826.04(-1.49%)로 일제히 하락 마감했습니다. 한편 나스닥 23시간 거래 첫날 주요 증권사 3곳의 거래대금이 18% 증가하는 등 시도 변화가 관측되었습니다.",
-        "watch": "12월 9일(수) 미국 FOMC 기준금리 결정과 12월 10일(목) 소비자물가지수(CPI) 발표가 핵심 변수입니다.",
+        "level": "주목",
+        "headline": "테크주 혼조 속 S&P500·나스닥 반등",
+        "analysis": "12월 8일(화) 뉴욕증시는 S&P 500이 0.49% 오른 7,257.98, 나스닥이 0.83% 상승한 24,023.06을 기록하며 반등했다. 필라델피아 반도체는 0.32% 하락한 8,963.00으로 마감하며 종목별로 엇갈린 흐름을 보였다.",
+        "watch": "12월 9일 미국 FOMC 정례회의 결과 발표와 12월 10일 미국 소비자물가지수(CPI) 발표를 앞두고 관망세가 이어질 수 있다.",
         "textBy": "ai"
       },
       {
@@ -495,67 +502,73 @@
           {
             "key": "US10Y",
             "name": "미 10년물 금리",
-            "priceStr": "5.00",
-            "changePct": -0.36,
+            "priceStr": "4.99",
+            "changePct": -0.22,
             "unit": "%",
-            "chgStr": "-2bp"
+            "chgStr": "-1bp"
           },
           {
             "key": "US5Y",
             "name": "미 5년물 금리",
             "priceStr": "4.84",
-            "changePct": -0.45,
+            "changePct": 0.04,
             "unit": "%",
-            "chgStr": "-2bp"
+            "chgStr": "+0bp"
           }
         ],
         "events": [
           {
             "date": "2026-12-09",
             "kind": "fomc",
-            "dday": 1,
+            "dday": 0,
             "label": "미국 FOMC 정례회의 (기준금리 결정)",
             "when": "12/9(수)"
           },
           {
             "date": "2026-12-10",
             "kind": "cpi_us",
-            "dday": 2,
+            "dday": 1,
             "label": "미국 소비자물가지수(CPI) 발표",
             "when": "12/10(목)"
           },
           {
             "date": "2026-12-17",
             "kind": "ecb",
-            "dday": 9,
+            "dday": 8,
             "label": "유럽중앙은행(ECB) 통화정책회의",
             "when": "12/17(목)"
           }
         ],
         "news": [
           {
-            "title": "정부 \"2030년까지 2조원 규모 회수 전용펀드 조성\"",
-            "url": "https://www.hankyung.com/article/202612086569i",
-            "press": "한국경제",
-            "coverage": 2
+            "title": "정부 \"대미투자 1호에 76억달러 추가 송금 22일까지 결정\"",
+            "url": "https://www.fnnews.com/news/202612081814229846",
+            "press": "파이낸셜뉴스",
+            "coverage": 4
           },
           {
-            "title": "'반도체 초호황' 10월 경상흑자 503억불…전년비 6.6배 역대 2위",
-            "url": "https://www.fnnews.com/news/202612080858477607",
+            "title": "반도체 호황에… 10월 경상흑자 503억6000만弗 '역대 2위'",
+            "url": "https://www.fnnews.com/news/202612081814183555",
             "press": "파이낸셜뉴스",
             "coverage": 2
           },
           {
-            "title": "뿌리기업 10곳 중 4곳 영업익 감소…‘에너지 비용 부담 완화’ 호소",
-            "url": "https://www.mk.co.kr/news/economy/12228919",
+            "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
+            "url": "https://www.yna.co.kr/view/AKR20261208144400002",
+            "press": "연합뉴스",
+            "coverage": 2
+          },
+          {
+            "title": "\"韓경제 K자형 양극화 극심…물가안정 확신때까지 긴축\"",
+            "url": "https://www.mk.co.kr/news/economy/12229355",
             "press": "매일경제",
             "coverage": 1
           }
         ],
         "level": "주목",
-        "headline": "미 국채 금리 소폭 하락하며 FOMC 대기",
-        "analysis": "미 국채 10년물 금리는 5.00%(-2bp), 5년물 금리는 4.84%(-2bp)로 소폭 하락세를 보였습니다. 국내에서는 반도체 호황으로 10월 경상수지 흑자가 전년 대비 6.6배 늘어난 503억 달러로 역대 2위를 기록했습니다.",
-        "watch": "12월 9일(수) 미국 FOMC 결과 및 12월 10일(목) CPI 발표에 따른 금리 향방이 주목됩니다.",
+        "headline": "미국 금리 소폭 하락 속 FOMC 경계감",
+        "analysis": "12월 8일(화) 미국 10년물 국채금리는 4.99%로 1bp 하락했고, 5년물 금리는 4.84%로 보합세를 기록했다. 국내에서는 미 FOMC 경계감 등의 영향으로 원/달러 환율이 상승하며 채권 및 외환 시장의 긴장감이 높아졌다.",
+        "watch": "12월 9일 미국의 기준금리 결정과 12월 10일 소비자물가지수(CPI) 발표 결과에 따른 금리 향방을 주시해야 한다.",
         "textBy": "ai"
       },
       {
@@ -565,22 +578,22 @@
           {
             "key": "USDKRW",
             "name": "원/달러 환율",
-            "priceStr": "1,321.73",
-            "changePct": 0.44,
+            "priceStr": "1,318.56",
+            "changePct": 0.2,
             "unit": ""
           },
           {
             "key": "DXY",
             "name": "달러인덱스",
-            "priceStr": "104.68",
-            "changePct": 0.04,
+            "priceStr": "104.75",
+            "changePct": 0.11,
             "unit": ""
           },
           {
             "key": "USDJPY",
             "name": "엔/달러",
-            "priceStr": "160.43",
-            "changePct": -0.2,
+            "priceStr": "160.78",
+            "changePct": 0.02,
             "unit": "엔"
           }
         ],
@@ -588,30 +601,30 @@
           {
             "date": "2026-12-09",
             "kind": "fomc",
-            "dday": 1,
+            "dday": 0,
             "label": "미국 FOMC 정례회의 (기준금리 결정)",
             "when": "12/9(수)"
           },
           {
             "date": "2026-12-18",
             "kind": "boj",
-            "dday": 10,
+            "dday": 9,
             "label": "일본은행(BOJ) 금융정책결정회의",
             "when": "12/18(금)"
           }
         ],
         "news": [
           {
-            "title": "원·달러 환율 5.8원 오른 1320.2원",
-            "url": "https://www.fnnews.com/news/202612081536550400",
-            "press": "파이낸셜뉴스",
-            "coverage": 3
+            "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
+            "url": "https://www.yna.co.kr/view/AKR20261208144400002",
+            "press": "연합뉴스",
+            "coverage": 2
           }
         ],
         "level": "주목",
-        "headline": "원/달러 환율 1,320원대 상향 흐름",
-        "analysis": "원/달러 환율은 1,321.73원(+0.44%)으로 상승했고 달러인덱스는 104.68(+0.04%)로 강보합을 나타냈습니다. 반면 엔/달러 환율은 160.43엔(-0.2%)으로 소폭 하락했습니다.",
-        "watch": "12월 9일(수) 미국 FOMC 회의와 12월 18일(금) 일본은행(BOJ) 금융정책결정회의 결과를 지켜볼 필요가 있습니다.",
+        "headline": "FOMC 경계감에 원/달러 환율 상승",
+        "analysis": "12월 8일(화) 원/달러 환율은 1,318.56원(+0.2%)으로 상승세를 나타냈고, 달러인덱스는 104.75(+0.11%), 엔/달러 환율은 160.78엔(+0.02%)을 기록했다. 미국 FOMC를 앞두고 전반적인 달러화 강세 압력이 작용했다.",
+        "watch": "12월 9일(수) 예정된 미국 FOMC 정례회의의 금리 결정과 통화 정책 성향이 환율 방향성을 좌우할 핵심 변수다.",
         "textBy": "ai"
       },
       {
@@ -621,24 +634,24 @@
           {
             "key": "GOLD",
             "name": "금",
-            "priceStr": "3,809.5",
-            "changePct": 0.65,
+            "priceStr": "3,793.0",
+            "changePct": 0.22,
             "unit": "달러"
           },
           {
             "key": "WTI",
             "name": "WTI 유가",
-            "priceStr": "81.21",
-            "changePct": -0.47,
+            "priceStr": "82.15",
+            "changePct": 0.69,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [],
         "level": "평이",
-        "headline": "금 가격 상승 및 WTI 유가 소폭 하락",
-        "analysis": "금 가격은 3,809.5달러(+0.65%)로 상승한 반면 WTI 유가는 81.21달러(-0.47%)로 소폭 내렸습니다. 주요 통화정책 이벤트를 앞두고 자산별 방향성이 갈리는 모습을 보였습니다.",
-        "watch": "12월 9일(수) 미국 FOMC 금리 결정에 따른 달러화 방향성이 원자재 가격에 영향을 줄 전망입니다.",
+        "headline": "금과 WTI 유가 동반 소폭 상승",
+        "analysis": "금 가격은 3,793.0달러로 0.22% 상승했고, WTI 유가는 82.15달러로 0.69% 올랐다. 주요 원자재 가격은 완만한 상승 압력을 받으며 안정적인 흐름을 보였다.",
+        "watch": "미국 FOMC 회의 결과와 물가 지표 발표에 따른 글로벌 달러 가치와 원자재 수요 변화를 점검해야 한다.",
         "textBy": "ai"
       },
       {
@@ -648,55 +661,55 @@
           {
             "key": "BTC",
             "name": "비트코인",
-            "priceStr": "47,506",
-            "changePct": 2.36,
+            "priceStr": "47,464",
+            "changePct": 0.13,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [
           {
-            "title": "롯데건설 '원주 롯데캐슬 시그니처', 제26회 자연환경대상 수상",
-            "url": "https://www.hankyung.com/article/202612086112i",
+            "title": "내년 3월부터 지적도·토지대장 한 장의 증명서로 통합 발급",
+            "url": "https://www.hankyung.com/article/2026120872561",
             "press": "한국경제",
             "coverage": 3
+          },
+          {
+            "title": "웅진 렉스필드CC, 라미드그룹에 팔린다",
+            "url": "https://www.hankyung.com/article/2026120874631",
+            "press": "한국경제",
+            "coverage": 2
+          },
+          {
+            "title": "IPARK현산, 이촌 강변강서에 ‘원타워’ 제안…“전 가구 한강 조망”",
+            "url": "https://www.mk.co.kr/news/realestate/12229068",
+            "press": "매일경제",
+            "coverage": 2
           },
           {
             "title": "“서초 신축 아파트가 마포보다 싸다”…분상제에 뒤집힌 서울 분양가",
             "url": "https://www.mk.co.kr/news/realestate/12228793",
             "press": "매일경제",
             "coverage": 2
-          },
-          {
-            "title": "코람코, 롯데 덕평물류센터 2600억원에 인수",
-            "url": "https://www.hankyung.com/article/202612074115i",
-            "press": "한국경제",
-            "coverage": 2
-          },
-          {
-            "title": "제이알리츠 주주연대, 추가 이사 후보에 ‘구조조정 전문가’ 하정수 전 유암코 부사장 추천",
-            "url": "https://www.mk.co.kr/news/stock/12228908",
-            "press": "매일경제",
-            "coverage": 1
           }
         ],
         "level": "평이",
-        "headline": "비트코인 상승 및 물류센터 대형 거래 체결",
-        "analysis": "비트코인은 47,506달러(+2.36%)로 상승세를 나타냈습니다. 대체투자 시장에서는 코람코가 롯데 덕평물류센터를 2,600억원에 인수했으며, 부동산 시장에서는 분양가상한제 여파로 서초 신축 분양가가 마포보다 낮아지는 현상이 나타났습니다.",
-        "watch": "분양가상한제 등 제도적 요인에 따른 지역별 분양 시장 수급 변화를 관찰할 필요가 있습니다.",
+        "headline": "비트코인 강보합세와 부동산 신규 정책",
+        "analysis": "비트코인은 47,464달러로 0.13% 소폭 상승하며 안정적인 흐름을 유지했다. 부동산 시장에서는 내년 3월 지적도·토지대장 통합 증명서 발급 제도 시행을 앞두고 관련 정책 및 분양가 관련 소식이 전해졌다.",
+        "watch": "내년 3월 예정된 토지 행정 제도 변경과 서울 주요 분양 시장의 가격 동향을 지속적으로 모니터링해야 한다.",
         "textBy": "ai"
       }
     ],
     "taxNews": [
       {
-        "title": "NYT “젠슨 황, 편법으로 최대 34조원 상속세 회피 시도”",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KQU9wS3BQMlZNSF9ycVJSLTJHdFhQVV9GSW9BQUQzU18zV0NtcWJIVGkxQ2Q4Ql9ESUpNVHNiYzc3Zi1WU0EyQmZXemstU19C?oc=5",
-        "press": "세계일보",
-        "coverage": 7
+        "title": "젠슨 황, 34조원 증여세 편법 회피…세금 살인행위 NYT",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrdjUyRnlIVFFQcHdsd3JEYUd5UUVkN1l6VTNXQ1d2Nk1lU1R3SUl5SG5FbmtUMzZsQ2x3YXdwcVBfTnJ2ZlJCcVhycVA4MGNrT2Zz0gFYQVVfeXFMTXRqMU80cGNRdEc3Q2xGRnZRUS1LbGhRRjNyMFdkd3J0VFhuUnVLc01uV1NRczFJbVlxVTIwNUlEMGhhSnZSZUNESWhOYTFlTnNPM1dtbFFIRQ?oc=5",
+        "press": "SBS Biz",
+        "coverage": 13
       },
       {
-        "title": "롯데건설 '원주 롯데캐슬 시그니처', 제26회 자연환경대상 수상",
-        "url": "https://www.hankyung.com/article/202612086112i",
+        "title": "내년 3월부터 지적도·토지대장 한 장의 증명서로 통합 발급",
+        "url": "https://www.hankyung.com/article/2026120872561",
         "press": "한국경제",
         "coverage": 3
       }
