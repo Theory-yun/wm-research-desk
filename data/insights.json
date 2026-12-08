@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-07T22:05:57.108Z",
+  "updatedAt": "2026-12-08T07:35:24.755Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -194,6 +194,19 @@
       "ts": 1796542019000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKR25aeVZVZ0FTLXl2bHE5ZF9tSl8zdzktc2JMVG1IaGRpSHZHbE5pRVJQQTlIQTljcmtzLXZ3VGNZaUljSi1vTDRGbEUwYkswOUp0QldsdW1aSWZOXzlDcHRjYzFZZkhCS3hmd3Z2MGsweU0?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "초저금리 시대의 종말…부자들이 자산 70%를 미국채에 넣는 이유",
+      "desc": "부자들이 미국 국채에 높은 자산 비중을 할당하는 이유와 배경을 다룹니다.",
+      "org": "뉴시스",
+      "date": "2026.12.06",
+      "ts": 1796482800000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iMDFZVmZsaHc5ZHR2akRLaVJWbkwyMnlkYmFrMjJ0aXZHbWFmOTVkcW5ZekJfT3dTUk1XMkc0QXc1OUdzLTF3bG8ySEVTYUswcTZCd0t4LXRHbHlPNThROdIBeEFVX3lxTE5ZZmpUUjduRWtxR2c0Ti04bFRXRGsyLXd3bC1ZN1lpMmR4ZDNxRFUtR2kyVERENndfem9kTnZreHg1dlFtd3FQc1VFX2pRQXhxOVFDMUpPMGtzX2xnMWl4bTFUNTBrUGpvUTEtTjFPa1JuZ3JzMVF4MA?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -733,6 +746,19 @@
     {
       "stars": "★★★★☆",
       "category": "승계·세무·신탁",
+      "title": "‘누더기 법안’ 될 가업상속공제",
+      "desc": "가업상속공제 법안 개정 및 제도 변화에 대한 내용을 다룹니다.",
+      "org": "중앙일보",
+      "date": "2026.11.25",
+      "ts": 1795593600000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54cDhNOFVDcTdncmFKNUh5cG5xamF4NmZQb2RvVHNKTnZ1RDJVTEh4bFhQSmFjXzZ5SFZPZmZnY29qcUN6M2hGdGN4WlpVc2dVYzFvb0dR?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
       "title": "케이맨 제도에서 패밀리오피스를 견인하는 국제 세무 압박",
       "desc": "국제적인 세무 압박이 케이맨 제도의 패밀리오피스 설립에 영향을 미치고 있다는 분석입니다.",
       "org": "Cayman Compass",
@@ -870,32 +896,6 @@
       "ts": 1795178128000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUNNSlk2c1hGOC1zUkpJUlRCU2FPT01LSFRWVjREN3ctMFVZRmFPWkNQRGxLUF9jNDZQUjAtbFJ5Q0F6dFU1TGNuU2RRNE1xMEZqWEcwNzMwYUF1bDlZT2l1ZUlOM1VHVlVweDdoSzE4aUhvVlQxZllFNll3M1RDYklqeFRIT0cwQnI5QUtmUjlOQU9RVkRlQ19JdXR5M0FKTERRaTZnRUpNSjg?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "앤트로픽 IPO, AI 부의 창출이 새롭고 더 날렵한 형태의 패밀리오피스를 탄생시키다",
-      "desc": "AI 부의 성장에 따른 글로벌 패밀리오피스의 변화 동향을 다루고 있다.",
-      "org": "CNBC",
-      "date": "2026.11.19",
-      "ts": 1795096801000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUlCck41bVlFamthWGZnMXNTRG8wSm1KejZibkVvRHk1RWhpRHlMRENjTUVVZXZ1M2ZLdUkzZ3BnczZDY0JRU0t0d1J4LWZ5NndLNDdQX1BmNE1iblFHQkFpSDZlWmpTUVBOZ0t4NVZfYzh2dTduZFBvV1VibTlwNVZaaWg2QVc0MjUtMWpDNXd6OVRuNkg1QnJjSzg0WWFDQnlz0gGoAUFVX3lxTE0yc1BGd2w2T3FZY0owLXVKc1dNdTVCaDFTOGZxeDhuV2RzN0lsZjFBTDN6NThodlZEU2pMcHZZenktUzRLVFVPeDJjRmQyS3dOSy1PTkkwM2xaNVBXSlpGNUN4U0ZOUl85dVUxLXZwWVBDMFBtSE1YOGtwR3dIOENxUDVhRFZTNkJNQjFVUHhsTjh3dC1FZnNsQTR3QTBfd2ZZYVlrenQwRg?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "CNBC 패밀리오피스 포트폴리오 트래커에 따르면, 패밀리오피스는 주식 투자를 늘리고 AI 리스크를 헤지하고 있음",
-      "desc": "패밀리오피스의 주식 비중 확대 및 AI 리스크 헤지 트렌드를 보여준다.",
-      "org": "CNBC",
-      "date": "2026.11.19",
-      "ts": 1795091401000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXFVTW9LM21GRjUxb0ppMGtrOFg1UzBsMHp6NDNmemFyZlVUZG92V1ZwZUJXZ1UyNVVBczVUM3JEbG01b0VDR3VvczBwRHMyVkJrZEVrZkxfRU56WWdsV3JCZjZxb3NFZUNrdjdnenRxd2QyWHQyc3VzS1JGS0xOeEpMWGpHU1N3aHNFbnVfM052cUZNMm54YUdTSW5VUjlJ0gGmAUFVX3lxTFBob1g2cUlZVVJsMFJDWm9JSWFYeWZSR3l2ak1TQzFvdU5kclAzUnFQYnlxMkhHeldMM1ZuZFVHUEQzQmVDRTZqdHR4WTZQSkxTSW1vV3Z5TDlLZEQ5WGJQVXVLWldtQy1CY2RBZkExbHBXZzRGVWZuQ1JyUTBqT0tIWEhpMnU3eTBSZmEwZ2p0NFBlY0Y5TElYR3JVRU9LSzU4THk1Snc?oc=5",
       "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
