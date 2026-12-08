@@ -1,37 +1,37 @@
 {
   "edition": "MORNING",
-  "generatedAt": "2026-12-07T21:32:37.489Z",
-  "generatedAtKST": "2026.12.08 06:32",
+  "generatedAt": "2026-12-08T07:14:50.815Z",
+  "generatedAtKST": "2026.12.08 16:14",
   "sourceStatus": {
     "market": "ok",
     "news": "ok",
     "summary": "ai-gemini",
-    "summaryModel": "gemini-3.5-flash"
+    "summaryModel": "gemini-3.5-flash-lite"
   },
   "market": [
     {
       "key": "KOSPI",
       "name": "코스피",
       "group": "domestic",
-      "priceStr": "5,223.94",
-      "diffStr": "▼ -17.61",
-      "changePct": -0.34,
+      "priceStr": "5,328.41",
+      "diffStr": "▲ +104.47",
+      "changePct": 2,
       "asOfLocal": "국내 정규장 기준",
-      "asOfKst": "한국 정규장 12.07 15:30 마감",
+      "asOfKst": "한국 정규장 12.08 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-07T21:30:30.732Z"
+      "updatedAt": "2026-12-08T07:13:06.504Z"
     },
     {
       "key": "KOSDAQ",
       "name": "코스닥",
       "group": "domestic",
-      "priceStr": "707.27",
-      "diffStr": "▼ -4.12",
-      "changePct": -0.58,
+      "priceStr": "729.53",
+      "diffStr": "▲ +22.26",
+      "changePct": 3.15,
       "asOfLocal": "국내 정규장 기준",
-      "asOfKst": "한국 정규장 12.07 15:30 마감",
+      "asOfKst": "한국 정규장 12.08 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-07T21:30:30.732Z"
+      "updatedAt": "2026-12-08T07:13:06.504Z"
     },
     {
       "key": "SP500",
@@ -43,7 +43,7 @@
       "asOfLocal": "현지 12.07 16:00 마감",
       "asOfKst": "한국 12.08 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-07T21:30:30.732Z"
+      "updatedAt": "2026-12-08T07:13:06.504Z"
     },
     {
       "key": "NASDAQ",
@@ -55,7 +55,7 @@
       "asOfLocal": "현지 12.07 16:00 마감",
       "asOfKst": "한국 12.08 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-07T21:30:30.732Z"
+      "updatedAt": "2026-12-08T07:13:06.504Z"
     },
     {
       "key": "SOX",
@@ -67,19 +67,19 @@
       "asOfLocal": "현지 12.07 16:00 마감",
       "asOfKst": "한국 12.08 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-07T21:30:30.732Z"
+      "updatedAt": "2026-12-08T07:13:06.504Z"
     },
     {
       "key": "USDKRW",
       "name": "원/달러 환율",
       "group": "fx",
-      "priceStr": "1,312.86",
-      "diffStr": "▼ -3.53",
-      "changePct": -0.27,
+      "priceStr": "1,320.89",
+      "diffStr": "▲ +4.98",
+      "changePct": 0.38,
       "asOfLocal": "집계 기준 확인 중",
       "asOfKst": "집계 기준 확인 중",
       "stale": false,
-      "updatedAt": "2026-12-07T21:30:30.732Z"
+      "updatedAt": "2026-12-08T07:13:06.504Z"
     }
   ],
   "extraMarket": [
@@ -107,262 +107,264 @@
       "key": "DXY",
       "name": "달러인덱스",
       "unit": "",
-      "priceStr": "104.68",
-      "changePct": -0.21,
-      "diff": -0.222,
+      "priceStr": "104.63",
+      "changePct": -0.01,
+      "diff": -0.007,
       "stale": false
     },
     {
       "key": "USDJPY",
       "name": "엔/달러",
       "unit": "엔",
-      "priceStr": "160.38",
-      "changePct": -0.34,
-      "diff": -0.552,
+      "priceStr": "160.41",
+      "changePct": -0.2,
+      "diff": -0.326,
       "stale": false
     },
     {
       "key": "GOLD",
       "name": "금",
       "unit": "달러",
-      "priceStr": "3,802.7",
-      "changePct": 0.51,
-      "diff": 19.4,
+      "priceStr": "3,815.0",
+      "changePct": 0.8,
+      "diff": 30.2,
       "stale": false
     },
     {
       "key": "WTI",
       "name": "WTI 유가",
       "unit": "달러",
-      "priceStr": "81.30",
-      "changePct": -2.22,
-      "diff": -1.85,
+      "priceStr": "81.10",
+      "changePct": -0.6,
+      "diff": -0.49,
       "stale": false
     },
     {
       "key": "BTC",
       "name": "비트코인",
       "unit": "달러",
-      "priceStr": "47,638",
-      "changePct": 2.65,
-      "diff": 1229.2,
+      "priceStr": "47,490",
+      "changePct": 0.18,
+      "diff": 86.4,
       "stale": false
     }
   ],
   "issues": [
     {
-      "cat": "미국 증시",
+      "cat": "해외증시",
       "tag": "나스닥 -1.49% · 필라델피아 반도체 -3.96%",
-      "title": "엔비디아·테슬라 동반 급락에 뉴욕증시 하락 마감",
-      "desc": "간밤 뉴욕증시는 엔비디아와 테슬라 등 주요 대형 기술주가 급락하면서 나스닥 지수가 1.49% 하락한 23,826.04에 마감했습니다. 필라델피아 반도체 지수 역시 3.96% 하락한 8,991.85를 기록하며 반도체 업종 전반에 약세 심리가 확산되었습니다."
+      "title": "뉴욕증시 테슬라·엔비디아 급락 속 하락 마감",
+      "desc": "간밤 뉴욕증시는 테슬라와 엔비디아 등 대형 기술주가 급락한 영향으로 S&P 500과 나스닥이 각각 1.02%, 1.49% 하락 마감했습니다. 특히 필라델피아 반도체 지수가 3.96% 크게 밀리며 기술주 전반에 대한 경계감이 커졌습니다."
     },
     {
-      "cat": "금리·매크로",
-      "tag": "미 10년물 금리 5.00% (-2bp)",
-      "title": "연준 금리 결정 앞두고 미 국채금리 소폭 하락하며 관망세",
-      "desc": "미국 연방공개시장위원회(FOMC) 회의를 앞두고 미 10년물 국채금리는 2bp 내린 5.00%를 기록하며 짙은 관망세를 보였습니다. 트럼프 전 대통령의 금리 인하 촉구에도 불구하고 시장은 연준의 베이비 스텝 통화정책 향방에 집중하고 있습니다."
+      "cat": "환율·금리",
+      "tag": "원/달러 환율 1,320.89원 · 미 10년물 금리 5.00%",
+      "title": "원/달러 환율 상승 속 FOMC 경계감 지속",
+      "desc": "원/달러 환율은 4.98원 상승한 1,320.89원에 거래를 마쳤으며 미국 10년물 국채금리는 5.00%를 기록했습니다. 미국 FOMC 정례회의를 앞두고 시장은 통화정책 방향성에 주목하며 긴장감을 유지하고 있습니다."
     },
     {
-      "cat": "외환 시장",
-      "tag": "원/달러 1,312.86원 (▼ -0.27%)",
-      "title": "원·달러 환율 1,310원대 하락… 2년 2개월 만에 최저 수준",
-      "desc": "원·달러 환율은 직전 거래일 대비 3.53원 내린 1,312.86원으로 마감하며 약 2년 2개월 만에 최저치를 나타냈습니다. 달러 인덱스가 104.68로 0.21% 하락한 가운데 강한 원화 흐름과 환율 하락세가 이어지는 모습입니다."
+      "cat": "국내증시",
+      "tag": "코스피 5,328.41 (+2%) · 코스닥 729.53 (+3.15%)",
+      "title": "국내 증시 양대 지수 상승 마감",
+      "desc": "국내 정규장 마감 기준으로 코스피는 5,328.41로 2% 올랐고 코스닥은 729.53으로 3.15% 상승 마감했습니다. 미국 기술주 약세와 별개로 국내 시장은 지수 상승세를 기록하며 거래를 마쳤습니다."
     }
   ],
-  "talkingPoint": "간밤 뉴욕증시는 대형 기술주 약세로 주요 지수가 일제히 하락 마감했습니다. S&P 500 지수는 1.02% 내린 7,222.54를 기록했고, 나스닥 지수는 1.49% 하락한 23,826.04로 거래를 마쳤습니다. 필라델피아 반도체 지수는 3.96% 하락하며 큰 폭의 조정을 받았습니다. 국내 증시 역시 직전 거래일 코스피가 0.34% 내린 5,223.94, 코스닥이 0.58% 내린 707.27로 마감했던 만큼, 기술주 중심의 하방 압력이 이어지는 흐름입니다. 원/달러 환율은 0.27% 내린 1,312.86원으로 하락하며 원화 강세 기조를 나타냈습니다.\n\n주요 기술주인 엔비디아와 테슬라의 동반 급락이 증시 약세를 이끌었습니다. 통화정책 결정을 앞두고 미 10년물 국채금리는 2bp 내린 5.00%, 미 5년물 금리는 2bp 내린 4.84%를 기록하며 시장의 경계감이 반영되었습니다. 달러 인덱스는 0.21% 내린 104.68, 엔/달러 환율은 0.34% 내린 160.38엔으로 약달러 흐름을 보였습니다. 국제 유가(WTI)는 2.22% 내린 81.30달러로 하락한 반면, 금 선물 가격은 0.51% 상승한 3,802.7달러, 비트코인은 2.65% 오르며 47,638달러를 나타냈습니다.\n\n시장의 시선은 12월 9일(수) 열리는 미국 FOMC 정례회의의 기준금리 결정과 12월 10일(목) 발표되는 미국 소비자물가지수(CPI)에 집중되어 있습니다. 국내 시장의 경우 12월 10일(목) KOSPI200 선물·옵션 동시만기일과 12월 11일(금) KOSPI200 정기변경 적용을 앞두고 있어 수급 변동성이 커질 수 있습니다. 미국 기술주 조정과 굵직한 매크로 일정이 맞물려 있는 만큼, 통화정책 향방과 주요 이벤트에 따른 시장 변동성을 유의해서 지켜볼 필요가 있습니다.",
+  "talkingPoint": "간밤 뉴욕증시에서 S&P 500은 7,222.54로 1.02% 내렸고 나스닥은 23,826.04로 1.49% 하락했습니다. 필라델피아 반도체 지수는 3.96% 하락하며 기술주 중심의 조정을 나타냈습니다. 반면 국내 정규장 마감 기준 코스피는 5,328.41로 2% 상승했고 코스닥은 729.53으로 3.15% 올랐습니다. 원/달러 환율은 1,320.89원으로 4.98원 상승 마감했습니다.\n\n미국 국채 10년물 금리는 5.00%, 5년물 금리는 4.84%로 각각 2bp 하락했습니다. 달러인덱스는 104.63으로 약보합세를 보였고 WTI 유가는 81.10달러로 0.6% 하락했습니다. 뉴욕증시의 기술주 급락은 다가오는 통화정책 결정을 앞둔 경계감과 맞물려 투자심리에 영향을 미쳤습니다.\n\n다가오는 주요 일정으로는 12월 9일 미국의 FOMC 정례회의와 12월 10일 미국 소비자물가지수(CPI) 발표 및 KOSPI200 선물·옵션 동시만기일이 예정되어 있습니다. 이어 12월 11일에는 KOSPI200 정기변경 적용일이 대기하고 있습니다. 주요 경제지표 발표와 정책 결정을 앞둔 시점에서 자산 가격 변동성을 주시하며 관련 지표의 흐름을 확인할 필요가 있습니다.",
   "topNews": [
     {
-      "title": "뉴욕증시, 엔비디아·테슬라 동반 급락에 하락 마감…나스닥 1.5%↓",
-      "press": "뉴스핌",
-      "url": "https://www.newspim.com/news/view/20261208000027",
-      "timestamp": 1796678160000,
-      "date": "2026.12.08 06:16",
+      "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49% 하락",
+      "press": "시사뉴스",
+      "url": "https://www.sisa-news.com/news/article.html?no=280758",
+      "timestamp": 1796694453000,
+      "date": "2026.12.08 10:47",
       "tags": [
         "증시"
       ],
       "tagSource": "ai",
-      "coverage": 10,
+      "coverage": 33,
       "scope": "해외",
       "outlets": [
-        "뉴스핌",
-        "이투데이",
-        "포커스온경제",
-        "경북매일",
-        "블루밍비트",
-        "제민일보"
-      ],
-      "rssDate": "2026.12.08 06:16",
-      "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nR2Z0RmlmWHJXWnJwdHBXc1dmM0VBNDJjZWRRTlU5U0QwOEEwdUpGTmNBaURTT2VlUGpFR0w4OTUwNUkyOXRnMmhDNGpQZ0JLNGRTR3laS2RUdF91?oc=5",
-      "shortUrl": "https://is.gd/uhWk2p"
-    },
-    {
-      "title": "美 국채금리 소폭 하락…연준 금리 결정 앞두고 관망세",
-      "press": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvcjJfRm5mNkVidTRmY3Y5Sk9tRVJ5VVIzMFNZZE4xRE9TRVBEQnlkWHFPV3ZHdVpVWHkwOVZFU0ZuUW44QUJETDVEcTI5VHNiM1JQMXNpang?oc=5",
-      "timestamp": 1796674721000,
-      "date": "2026.12.08 05:18",
-      "tags": [
-        "채권·금리"
-      ],
-      "tagSource": "ai",
-      "coverage": 6,
-      "scope": "해외",
-      "outlets": [
-        "뉴스1",
-        "글로벌이코노믹",
-        "IDNFinancials",
+        "시사뉴스",
+        "한양경제",
+        "굿모닝경제",
+        "뉴스톱",
         "Investing.com 한국어",
-        "KB Think",
-        "연합인포맥스"
+        "매일경제"
       ],
-      "rssDate": "2026.12.08 05:18",
-      "timeSource": "rss",
-      "shortUrl": "https://is.gd/SGwnsR"
-    },
-    {
-      "title": "트럼프 “금리 정말 너무 높다” 거듭 인하 촉구에도…연준 ‘베이비 스텝’ 전망",
-      "press": "한겨레",
-      "url": "https://www.hani.co.kr/arti/international/international_general/1290864.html",
-      "timestamp": 1796625360000,
-      "date": "2026.12.07 15:36",
-      "tags": [
-        "채권·금리",
-        "매크로"
-      ],
-      "tagSource": "ai",
-      "coverage": 6,
-      "scope": "해외",
-      "outlets": [
-        "한겨레",
-        "연합뉴스TV",
-        "데일리스포츠한국",
-        "연합뉴스",
-        "아이뉴스24",
-        "SBS Biz"
-      ],
-      "rssDate": "2026.12.08 03:35",
+      "rssDate": "2026.12.08 10:47",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1Q3Y2dDdjFZaXdKbWVPV1FBMy1JRlZwbl9ldHFROFBaR1pQS3lDRnRSaXlIbThxYWdrNk1KakVjcVZLbUhlWWxWLTZ4R0U4YWVRZnQxMVBjd2hLMlV0NW9XN3NzWVJFMUMxZkpMc0NqdG5ORE1VZmdwVEVZeVhZeHRn?oc=5",
-      "shortUrl": "https://is.gd/Slh3hH"
+      "googleUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83dzZZVWlPQXN0RHl5VFRNUk5MMkNMQkszczA2TTJGT1FZOXF1OWV2aWNxNzA3SFZjd1F6eHRmS29xR25iZ0FsN3RLR1pialY2WEY5Q1VZTzI0MWF4TVZuaUtPbw?oc=5",
+      "shortUrl": "https://is.gd/p381yk"
     },
     {
-      "title": "강달러의 귀환...AI 붐·매파 연준에 올해 10% 상승",
-      "press": "YTN",
-      "url": "https://www.ytn.co.kr/_ln/0104_202612071545462842",
-      "timestamp": 1796625900000,
-      "date": "2026.12.07 15:45",
+      "title": "NYT “젠슨 황, 편법으로 최대 34조원 상속세 회피 시도”",
+      "press": "세계일보",
+      "url": "https://www.segye.com/newsView/20261208510803?OutUrl=google",
+      "timestamp": 1796708155000,
+      "date": "2026.12.08 14:35",
       "tags": [
-        "외환",
-        "매크로"
+        "TAX"
       ],
       "tagSource": "ai",
-      "coverage": 4,
+      "coverage": 8,
       "scope": "해외",
       "outlets": [
+        "세계일보",
         "YTN",
+        "연합뉴스TV",
         "연합뉴스",
-        "KB Think",
-        "www.tmgm.com"
+        "뉴스1",
+        "MBC 뉴스"
       ],
-      "rssDate": "2026.12.07 15:45",
+      "rssDate": "2026.12.08 14:35",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jOUE4RWVKX2xvQkQ0dExMNkFSSmplWUVDTlpsWWZ0Y0J3YW5XWk5PM0RoQjZ4VHhDd3dNUGE1MmZLTFJ0V3ltd0lNek9LYVhCNkE4cXYxc3FvOXQ5dUE?oc=5",
-      "shortUrl": "https://is.gd/eFSAEL"
+      "googleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oMUwySzBWdmZkdWNqNGlxQkRMbjU2RG9sbVF6SUpvR1kzR1dqQzh3TEtTUjhwVGY4LW9Qd0V2emUxWGpSWE5oNi05NHlyaHNtSnRFN05TMFRRMkJGTmJnckx4cWdLQ1NkUXFR0gFUQVVfeXFMUFhxa1RNY3BEc19Icy1jbFJsV2JmdGlJVmJJeGVVV01pZllyamg0bXVOY1RKem5XbDBUb2dlVjRxcmhZX0FPbDBnS1dQY0thLWppWFd2?oc=5",
+      "shortUrl": "https://is.gd/JUwpF6"
     },
     {
-      "title": "금값, 연준 결정·미국 CPI 앞두고 3,800달러선 내줘",
-      "press": "www.tmgm.com",
-      "url": "https://www.tmgm.com/ko/analysis/market-news/article/gold-price-surrenders-3-800-as-fed-decision-us-cpi-lurk-202612071816",
-      "timestamp": 1796638582000,
-      "date": "2026.12.07 19:16",
-      "tags": [
-        "원자재"
-      ],
-      "tagSource": "ai",
-      "coverage": 4,
-      "scope": "해외",
-      "outlets": [
-        "www.tmgm.com",
-        "굿모닝베트남미디어",
-        "뉴스핌",
-        "글로벌이코노믹"
-      ],
-      "rssDate": "2026.12.08 03:28",
-      "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFVVTWhvUHdwOUpZa09sNVJjWmVBaFEtRlhnUWpDbUd4RkNscDNmVlZBNnhPR01sU2RLMFd0OE9lamwzV3Zqb1VTNXptVllnV2ZTX3NpODRMVFNscFhFU295TWZrM2NIbW5GWWJzTUdOanpMRXRwLUZpeU85eWFCRVhUMW5ZMDEtdi1OYndqbVRhN1hXYUhZanZiUTNXRGQzcHVlQ09Nb1h4cV8yLUVtejRBZU1PdVBWNUdaWVpn?oc=5",
-      "shortUrl": "https://is.gd/Hdd2Db"
-    },
-    {
-      "title": "비트코인, 30% 급락→10% 반등 뒤 4만6천달러선 진정세",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612070819038395",
-      "timestamp": 1796599144000,
-      "date": "2026.12.07 08:19",
-      "tags": [
-        "대체투자"
-      ],
-      "tagSource": "ai",
-      "coverage": 4,
-      "scope": "해외",
-      "outlets": [
-        "파이낸셜뉴스",
-        "헤럴드경제",
-        "Dosya Haber",
-        "뉴스1"
-      ],
-      "rssDate": "2026.12.07 10:52",
-      "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tRUtOYm1lTUs2R09kZ3Mtc0ZvcEJNTU8zX3NtX21YcHhtZ21WdVlRVWtBSDRFSTVObERfcTlSckhkaXgxQ3d3UElQSTVJM0FFUGIzc1NCbEZ5QQ?oc=5",
-      "shortUrl": "https://is.gd/uvNTG9"
-    },
-    {
-      "title": "월가 전문가 \"매파 연준에 시장 변동성 확대…긴축 지속 의문\" |",
-      "press": "연합인포맥스",
-      "url": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4448330",
-      "timestamp": 1796601600000,
-      "date": "2026.12.07 09:00",
+      "title": "트럼프 “연준이 금리 올리면 불쾌하게 반응할 것”",
+      "press": "Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OcWdBZFM5eFhKOTFKZ2hBMmZhSXhkdDVsT21sclN5UTMxVUN0eDIxX3IydjJobW8yeDNFRy1mSndtb2twcUZzUVZ1bHdlbHUxRURnbkM4Z2VWUi1QSnNXYkFQSFExOWc?oc=5",
+      "timestamp": 1796699940000,
+      "date": "2026.12.08 12:19",
       "tags": [
         "채권·금리",
         "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 4,
+      "scope": "해외",
+      "outlets": [
+        "Investing.com 한국어",
+        "뉴스1",
+        "조세금융신문",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.08 12:19",
+      "timeSource": "rss",
+      "shortUrl": "https://is.gd/Lfhic2"
+    },
+    {
+      "title": "S&P500 선물, 기술주 약세·FOMC 경계감 속 하락…美 국채금리↓ |",
+      "press": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4448539",
+      "timestamp": 1796688000000,
+      "date": "2026.12.08 09:00",
+      "tags": [
+        "채권·금리",
+        "증시"
       ],
       "tagSource": "ai",
       "coverage": 2,
       "scope": "해외",
       "outlets": [
         "연합인포맥스",
-        "KB Think"
+        "녹색경제신문"
       ],
-      "rssDate": "2026.12.07 12:59",
+      "rssDate": "2026.12.08 12:22",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mSGRpWjJQWDlvOUZOVlIyMmFNWTFHLVo5UVJabndwaWtRdUZ5ZVpqX1V2YVhwQVBzZkFwTmpUaHRkb0ZybXFCcmQwRXFKZ1FEak1IaGtZQS1ZTFozS1FPZnAwaC16cGxaNnpNdno5U1FaWEJh?oc=5",
-      "shortUrl": "https://is.gd/85bYxO"
+      "googleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51eFhXRFoxUXlmajFycllHcFNReFFrYjlrRkZsaHFDaWlBZWZzTkpsWnN3YTA2MEhlRXBvc1MyYVJwQ2t1b1d2Vml6LVViX3JyZlUydm95cld3Z29wU2thLVRuNDZFbTI5YzlmcUVxMWJmNGVz?oc=5",
+      "shortUrl": "https://is.gd/S8Q4TS"
     },
     {
-      "title": "유럽증시, 미 연준 결정 앞두고 관망세로 약보합… 덴마크 풍력업체 베스타스 18.5%↓",
-      "press": "뉴스핌",
-      "url": "https://www.newspim.com/news/view/20261208000017",
-      "timestamp": 1796669820000,
-      "date": "2026.12.08 03:57",
+      "title": "원·달러 환율, 1200원대 진입 초읽기",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HTmJkSlBvbTR5c0MyMXhnRlpWUHRuQXg2NXVGRW5wdllBS1djcHJQT1ZOd18tQUVJTlVIRTc3WVdXSEpGOThHR0xDbw?oc=5",
+      "timestamp": 1796713368000,
+      "date": "2026.12.08 16:02",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai",
+      "coverage": 42,
+      "scope": "국내",
+      "outlets": [
+        "뉴스1",
+        "매일일보",
+        "크리스천투데이",
+        "잡포스트",
+        "Chosunbiz",
+        "팝콘뉴스"
+      ],
+      "rssDate": "2026.12.08 16:02",
+      "timeSource": "rss",
+      "shortUrl": "https://is.gd/IiJUlE"
+    },
+    {
+      "title": "오늘 금시세(금값) 이틀 연속 폭등... 국제 금가격 횡보에도 국내 시장이 폭발한 이유",
+      "press": "위키트리",
+      "url": "https://www.wikitree.co.kr/articles/1181387",
+      "timestamp": 1796707560000,
+      "date": "2026.12.08 14:26",
+      "tags": [
+        "원자재"
+      ],
+      "tagSource": "ai",
+      "coverage": 11,
+      "scope": "국내",
+      "outlets": [
+        "위키트리",
+        "이투데이",
+        "bnt뉴스",
+        "더페어",
+        "연합인포맥스",
+        "현대경제"
+      ],
+      "rssDate": "2026.12.08 14:26",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GcXE0cDFxRlZzTmdGdXNKbHQ5WUNER01tYUlTb3RIajFpelVIaDMtVEdWYURpRmoxbzVERDRRQ2t0YUNobV9oUV9xWW0zY0NXeWZ6eml3?oc=5",
+      "shortUrl": "https://is.gd/X32yh9"
+    },
+    {
+      "title": "비트코인, 30% 폭락→10% 반등 뒤 4만6000달러선서 진정세",
+      "press": "헤럴드경제",
+      "url": "https://biz.heraldcorp.com/article/10960785",
+      "timestamp": 1796601961000,
+      "date": "2026.12.07 09:06",
+      "tags": [
+        "대체투자"
+      ],
+      "tagSource": "ai",
+      "coverage": 4,
+      "scope": "국내",
+      "outlets": [
+        "헤럴드경제",
+        "파이낸셜뉴스",
+        "오늘경제",
+        "재경일보"
+      ],
+      "rssDate": "2026.12.07 09:06",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96UERqYVdoZlpRcF8yQU5Nc0swTE5pN3p6NlFkLVVnMUh0dmxGd0lZdllKRm55X3RQS1EzLS0xc3RubDFPQjhtUzA3dXhBTzQ0V3JQU3J3?oc=5",
+      "shortUrl": "https://is.gd/SGcHw6"
+    },
+    {
+      "title": "'나스닥 23시간 거래' 첫날…주요 증권사 3곳 거래대금 18%↑",
+      "press": "매일경제 마켓",
+      "url": "https://stock.mk.co.kr/news/view/1213459",
+      "timestamp": 1796712628000,
+      "date": "2026.12.08 15:50",
       "tags": [
         "증시"
       ],
       "tagSource": "ai",
-      "coverage": 1,
-      "scope": "해외",
+      "coverage": 3,
+      "scope": "국내",
       "outlets": [
-        "뉴스핌"
+        "매일경제 마켓",
+        "뉴시스",
+        "머니투데이"
       ],
-      "rssDate": "2026.12.08 03:57",
-      "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uNXB6NEl2TUhMUnlidmhSY1ByN2JONXIzazNJMWoyQ1NXb240Mm41Q2MtYzMyZ0hHTkFvbngyNXhKUllrM3o5aVlySWRPQ1pyRHIxelJHelAyX2NJ?oc=5",
-      "shortUrl": "https://is.gd/8YLjGy"
+      "rssDate": "2026.12.08 15:50",
+      "timeSource": "rss",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpRHdOQ0l3OVZ5ZTlacjNlWGRkTkIycTJDQVlQUzdDTHYzcUpMM2ZXTUxDTHlmeF9JNXhPdjQzeUtEd3FJaWNTaTZIMUhlU2tmT0E?oc=5",
+      "shortUrl": "https://is.gd/AkEprs"
     }
   ],
   "assetChecks": {
     "framework": "assets",
-    "generatedAt": "2026-12-07T21:32:37.489Z",
-    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-08T07:14:50.815Z",
+    "model": "gemini-3.5-flash",
     "cards": [
       {
         "key": "kr_equity",
@@ -371,15 +373,15 @@
           {
             "key": "KOSPI",
             "name": "코스피",
-            "priceStr": "5,223.94",
-            "changePct": -0.34,
+            "priceStr": "5,328.41",
+            "changePct": 2,
             "unit": ""
           },
           {
             "key": "KOSDAQ",
             "name": "코스닥",
-            "priceStr": "707.27",
-            "changePct": -0.58,
+            "priceStr": "729.53",
+            "changePct": 3.15,
             "unit": ""
           }
         ],
@@ -401,34 +403,22 @@
         ],
         "news": [
           {
-            "title": "나스닥 23시간 거래, 한낮에도 서학개미 몰렸다…거래대금 30%↑",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13VC10WnhLWHN4ci1CYnktUElXbWRoVUVrN2pSZHpRb25qb192NEw2MkJRZWhRaHZMSWt0amhKNy1vMkg2eGZFb0h3M0NSZUNuMG56N1VFOWJ2NzUtRnl0OGl4NGNwb2Jr0gFuQVVfeXFMTmxkOS1EUWQxT3RhWXZDZ0MtWG9EcldlU29nMkZoMDE4eWl4Y3lETVRURlhvTENoVFVlX2k3RzFlMUtIeTJycDNzRXVkRlEydlVqSE5mNzVHSU9qWnFDWjg2YUJfVzU1MVBfakFENXc?oc=5",
-            "press": "머니투데이",
-            "coverage": 8
-          },
-          {
-            "title": "美 금리 인상에도 코스피 5,500선 회복 전망…환율 1,325원 예상",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HMXlHbWUwc3JfZFhXZGZRZGM3VzJUVnJDQXo3eDc0a0ZMQkVRaWgxcVdaZVFQdFJraENqWDFXQS04aDN0eVF2UzViTjlnSTdSTlBBSkd5eU1aMXVMcVVYOW9tVTNTRFpEZGVTR2p3SGjSAXRBVV95cUxNRGR2SjdOQ2VsNDc2aFdhZ0NIb2JkQjFMb2t1c1BQaDJ1SG9ESWZ6cHgxWmlSc3hFeGZhejZzZ1NaZi1nT1FGWFZ2S1ZTOWRkUzlNbFFUOEJoUGJzN19pOUlKWWlKOVVPR05vajJqRXZQdlN3dg?oc=5",
-            "press": "산경투데이",
-            "coverage": 4
-          },
-          {
-            "title": "12월 7일 증시 거래 상위 종목과 원·달러 환율 동향",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MLVhLX01vVjBJWE5oYWZSR1pvUTIyaGJyTjFjWHpHTEZ6bHRNLWtILVhGa3lTVkpXQ3ZHUmZFeDBaVi1ETHc4TlhFV2thRm1pbVJCS1R5b1E1TEo4Y2ZYN1dYWDIxYTA?oc=5",
-            "press": "Dosya Haber",
-            "coverage": 2
-          },
-          {
-            "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCT3hlSXBRU3JpMzloR0JaaEFCNi1jLTlnT195VnIyNjVhd0VhRkJpMXIxamMwaUJlZ05BQXlvLTZQMFQyRVV4UjBPM200QnhIT1E?oc=5",
+            "title": "'나스닥 23시간 거래' 첫날…주요 증권사 3곳 거래대금 18%↑",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpRHdOQ0l3OVZ5ZTlacjNlWGRkTkIycTJDQVlQUzdDTHYzcUpMM2ZXTUxDTHlmeF9JNXhPdjQzeUtEd3FJaWNTaTZIMUhlU2tmT0E?oc=5",
             "press": "매일경제 마켓",
-            "coverage": 1
+            "coverage": 3
+          },
+          {
+            "title": "우리금융硏 \"美 금리 인상에도 연말 환율 1325원·코스피 5500 전망\"",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lLWJ0NlZ4RWo2OEh1aHlZOUhJS2liNEZhT1NoRHVjdlIyRzM5TkI3Qm1ESl9pUF82M1JwUko1U3ZxMUY3NUZ4WTFGTlZWMW1RendncUk1TkNJNE1wdFhOMi1oLXBaV3hoOHZib253?oc=5",
+            "press": "폴리뉴스 Polinews",
+            "coverage": 3
           }
         ],
-        "level": "주목",
-        "headline": "코스피 소폭 하락 속 삼성전자 목표가 하향",
-        "analysis": "12월 7일 코스피는 0.34% 내린 5,223.94를, 코스닥은 0.58% 내린 707.27을 기록했다. 노무라가 삼성전자 목표가를 낮추는 등 개별 종목 우려가 있었고, 일각에서는 향후 5,500선 회복 전망과 함께 환율 1,325원 예상 등이 보도되었다.",
-        "watch": "12월 10일 KOSPI200 선물·옵션 동시만기일과 12월 11일 KOSPI200 정기변경 적용일을 앞두고 있다.",
+        "level": "변동 큼",
+        "headline": "코스피 5,328p·코스닥 3.15% 급등하며 강세",
+        "analysis": "12월 8일 국내 증시는 코스피가 5,328.41(+2%), 코스닥이 729.53(+3.15%)으로 동반 급등했습니다. 우리금융연구소의 코스피 5500선 전망과 나스닥 23시간 거래 첫날 주요 증권사 3곳의 거래대금이 18% 증가하는 등 거래 활성화 호재가 투자 심리를 개선시켰습니다.",
+        "watch": "12월 10일 KOSPI200 선물·옵션 동시만기일과 12월 11일 정기변경 적용을 앞두고 수급 변동성 관찰이 필요합니다.",
         "textBy": "ai"
       },
       {
@@ -482,34 +472,22 @@
         ],
         "news": [
           {
-            "title": "뉴욕증시, 엔비디아·테슬라 동반 급락에 하락 마감…나스닥 1.5%↓",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nR2Z0RmlmWHJXWnJwdHBXc1dmM0VBNDJjZWRRTlU5U0QwOEEwdUpGTmNBaURTT2VlUGpFR0w4OTUwNUkyOXRnMmhDNGpQZ0JLNGRTR3laS2RUdF91?oc=5",
-            "press": "뉴스핌",
-            "coverage": 10
+            "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49% 하락",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83dzZZVWlPQXN0RHl5VFRNUk5MMkNMQkszczA2TTJGT1FZOXF1OWV2aWNxNzA3SFZjd1F6eHRmS29xR25iZ0FsN3RLR1pialY2WEY5Q1VZTzI0MWF4TVZuaUtPbw?oc=5",
+            "press": "시사뉴스",
+            "coverage": 33
           },
           {
-            "title": "유럽증시, 미 연준 결정 앞두고 관망세로 약보합… 덴마크 풍력업체 베스타스 18.5%↓",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uNXB6NEl2TUhMUnlidmhSY1ByN2JONXIzazNJMWoyQ1NXb240Mm41Q2MtYzMyZ0hHTkFvbngyNXhKUllrM3o5aVlySWRPQ1pyRHIxelJHelAyX2NJ?oc=5",
-            "press": "뉴스핌",
-            "coverage": 1
-          },
-          {
-            "title": "연준 내년엔 금리 몇번 올리나…브로드컴, AI 투자심리 살릴까[이번주 美 증시는]",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vVzNmNzlPdjNscmlhTlJwbk1YU2ZITTkyREVpZjhMNm1NT3p3c2NMZ0tycDVzY2tkX2NhYUZoaThiMU4xUHhWQWNMU0o3RU1LbHVDVHJOdUxEWFRJUWNVbUR4cFJsYU9D0gFuQVVfeXFMTXVUdUhrZ1BCaGZPN2t4MzIxUUFkQktpWXF1MnhMODI3ejRFSmFoX0pCRjdwRVhBYi1vbXZGSlpvWFJtYnRlZ0pCd05paW1JMjBBSGtGRm5hM2kydFpOQVlHZ0xpTmI1RUFvZ0FlbFE?oc=5",
-            "press": "머니투데이",
-            "coverage": 1
-          },
-          {
-            "title": "테슬라, 엔비디아 주가 하락에 증시 약세; 연준 회의 앞두고 채권 수익률·달러화 하락",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzb3Z2RHdRNnNnOTFrVEhQeTRjOGJxZlQ5TXVESEhyMzFoY3BCd2VUOWVzc2tyR1o4LVhmRE1MNFd1TUhIVnU2OXZ4Z2hNRUp0N0t5UF9Sd3hkTE80X2F3TVd4U0UxdFpjT0I1MEw5R3Y0MmtYSjZR?oc=5",
-            "press": "TradingView",
-            "coverage": 1
+            "title": "S&P500 선물, 기술주 약세·FOMC 경계감 속 하락…美 국채금리↓ |",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51eFhXRFoxUXlmajFycllHcFNReFFrYjlrRkZsaHFDaWlBZWZzTkpsWnN3YTA2MEhlRXBvc1MyYVJwQ2t1b1d2Vml6LVViX3JyZlUydm95cld3Z29wU2thLVRuNDZFbTI5YzlmcUVxMWJmNGVz?oc=5",
+            "press": "연합인포맥스",
+            "coverage": 2
           }
         ],
         "level": "변동 큼",
-        "headline": "엔비디아·테슬라 급락에 뉴욕증시 동반 하락",
-        "analysis": "간밤 12월 7일 뉴욕증시는 엔비디아와 테슬라의 동반 급락 영향으로 S&P 500이 1.02% 하락한 7,222.54, 나스닥이 1.49% 하락한 23,826.04를 기록했다. 필라델피아 반도체 지수도 3.96% 내린 8,991.85로 마감하며 기술주 중심의 약세가 두드러졌다.",
-        "watch": "12월 9일 미국 FOMC 정례회의와 12월 10일 미국 소비자물가지수(CPI) 발표를 앞두고 관망세가 짙어지고 있다.",
+        "headline": "기술주 폭락 및 FOMC 경계감에 나스닥 1.49% 하락",
+        "analysis": "간밤 뉴욕증시는 필라델피아 반도체 지수가 3.96% 폭락하고 테슬라와 엔비디아가 급락하며 나스닥(-1.49%)과 S&P 500(-1.02%) 모두 하락 마감했습니다. 국채금리 하락에도 불구하고 주요 기술주 약세와 하루 앞으로 다가온 FOMC에 대한 경계감이 지수에 부담으로 작용했습니다.",
+        "watch": "12월 9일 미국 FOMC 기준금리 결정과 12월 10일 소비자물가지수(CPI) 발표 결과가 주가 방향성을 좌우할 전망입니다.",
         "textBy": "ai"
       },
       {
@@ -558,34 +536,16 @@
         ],
         "news": [
           {
-            "title": "美 국채금리 소폭 하락…연준 금리 결정 앞두고 관망세",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvcjJfRm5mNkVidTRmY3Y5Sk9tRVJ5VVIzMFNZZE4xRE9TRVBEQnlkWHFPV3ZHdVpVWHkwOVZFU0ZuUW44QUJETDVEcTI5VHNiM1JQMXNpang?oc=5",
-            "press": "뉴스1",
-            "coverage": 6
-          },
-          {
-            "title": "트럼프 “금리 정말 너무 높다” 거듭 인하 촉구에도…연준 ‘베이비 스텝’ 전망",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1Q3Y2dDdjFZaXdKbWVPV1FBMy1JRlZwbl9ldHFROFBaR1pQS3lDRnRSaXlIbThxYWdrNk1KakVjcVZLbUhlWWxWLTZ4R0U4YWVRZnQxMVBjd2hLMlV0NW9XN3NzWVJFMUMxZkpMc0NqdG5ORE1VZmdwVEVZeVhZeHRn?oc=5",
-            "press": "한겨레",
-            "coverage": 6
-          },
-          {
-            "title": "‘반도체 달러’로 무장한 ‘강한 원화’…내년엔 환율 1200원대로 간다",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXMjc5ZDE4Yl83NFpoVEc0bGN1UUNMZi0zNzJRNDlmcDhWcXI4Q1pfYXBjb0xrWlNCVy1XN2NWWXVYdEFvZThadXBXaWt0dw?oc=5",
-            "press": "www.dt.co.kr",
-            "coverage": 5
-          },
-          {
-            "title": "강달러의 귀환...AI 붐·매파 연준에 올해 10% 상승",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jOUE4RWVKX2xvQkQ0dExMNkFSSmplWUVDTlpsWWZ0Y0J3YW5XWk5PM0RoQjZ4VHhDd3dNUGE1MmZLTFJ0V3ltd0lNek9LYVhCNkE4cXYxc3FvOXQ5dUE?oc=5",
-            "press": "YTN",
+            "title": "트럼프 “연준이 금리 올리면 불쾌하게 반응할 것”",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OcWdBZFM5eFhKOTFKZ2hBMmZhSXhkdDVsT21sclN5UTMxVUN0eDIxX3IydjJobW8yeDNFRy1mSndtb2twcUZzUVZ1bHdlbHUxRURnbkM4Z2VWUi1QSnNXYkFQSFExOWc?oc=5",
+            "press": "Investing.com 한국어",
             "coverage": 4
           }
         ],
         "level": "주목",
-        "headline": "연준 금리 결정 앞두고 미 국채금리 소폭 하락",
-        "analysis": "12월 7일 미국 10년물 금리는 5.00%로 2bp 하락했고, 5년물 금리는 4.84%로 2bp 내렸다. 트럼프의 금리 인하 촉구에도 불구하고 연준의 베이비 스텝 전망이 나오는 가운데, 금리 결정을 앞두고 관망세가 유입되며 채권 수익률이 소폭 낮아졌다.",
-        "watch": "12월 9일 미국 FOMC 정례회의 결과와 12월 10일 미국 소비자물가지수(CPI) 발표가 주요 변수다.",
+        "headline": "미 국채금리 소폭 하락 속 연준 정책 경계감 지속",
+        "analysis": "간밤 미 국채 10년물 금리는 5.00%(-2bp), 5년물 금리는 4.84%(-2bp)로 소폭 하락했습니다. 금리가 소폭 하락했으나 트럼프의 연준 금리 인상 반대 발언과 통화정책 이벤트를 앞둔 경계감이 채권 시장에 함께 반영되고 있습니다.",
+        "watch": "12월 9일 미국 FOMC의 금리 결정과 12월 10일 CPI 발표에 따른 채권 금리 반응을 점검해야 합니다.",
         "textBy": "ai"
       },
       {
@@ -595,22 +555,22 @@
           {
             "key": "USDKRW",
             "name": "원/달러 환율",
-            "priceStr": "1,312.86",
-            "changePct": -0.27,
+            "priceStr": "1,320.89",
+            "changePct": 0.38,
             "unit": ""
           },
           {
             "key": "DXY",
             "name": "달러인덱스",
-            "priceStr": "104.68",
-            "changePct": -0.21,
+            "priceStr": "104.63",
+            "changePct": -0.01,
             "unit": ""
           },
           {
             "key": "USDJPY",
             "name": "엔/달러",
-            "priceStr": "160.38",
-            "changePct": -0.34,
+            "priceStr": "160.41",
+            "changePct": -0.2,
             "unit": "엔"
           }
         ],
@@ -632,34 +592,16 @@
         ],
         "news": [
           {
-            "title": "원·달러 환율 1,310원대까지 하락…2년 2개월 만에 최저",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuYzZPZzN0WGdINXhSNFB4bWY1Qk9rRnVENXpaeW9Wd3ZsS0ZEN2YzY2dlcnF0RzVWWHdWOTFiVFpET3VIUEs2WFhud1QwUExXMHVqZ2tXN0g4VTNwLVNEN0lB?oc=5",
-            "press": "CWN",
-            "coverage": 30
-          },
-          {
-            "title": "‘반도체 달러’로 무장한 ‘강한 원화’…내년엔 환율 1200원대로 간다",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXMjc5ZDE4Yl83NFpoVEc0bGN1UUNMZi0zNzJRNDlmcDhWcXI4Q1pfYXBjb0xrWlNCVy1XN2NWWXVYdEFvZThadXBXaWt0dw?oc=5",
-            "press": "www.dt.co.kr",
-            "coverage": 5
-          },
-          {
-            "title": "강달러의 귀환...AI 붐·매파 연준에 올해 10% 상승",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jOUE4RWVKX2xvQkQ0dExMNkFSSmplWUVDTlpsWWZ0Y0J3YW5XWk5PM0RoQjZ4VHhDd3dNUGE1MmZLTFJ0V3ltd0lNek9LYVhCNkE4cXYxc3FvOXQ5dUE?oc=5",
-            "press": "YTN",
-            "coverage": 4
-          },
-          {
-            "title": "12월 7일 증시 거래 상위 종목과 원·달러 환율 동향",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MLVhLX01vVjBJWE5oYWZSR1pvUTIyaGJyTjFjWHpHTEZ6bHRNLWtILVhGa3lTVkpXQ3ZHUmZFeDBaVi1ETHc4TlhFV2thRm1pbVJCS1R5b1E1TEo4Y2ZYN1dYWDIxYTA?oc=5",
-            "press": "Dosya Haber",
-            "coverage": 2
+            "title": "원·달러 환율, 1200원대 진입 초읽기",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HTmJkSlBvbTR5c0MyMXhnRlpWUHRuQXg2NXVGRW5wdllBS1djcHJQT1ZOd18tQUVJTlVIRTc3WVdXSEpGOThHR0xDbw?oc=5",
+            "press": "뉴스1",
+            "coverage": 42
           }
         ],
         "level": "주목",
-        "headline": "원·달러 환율 1,310원대 하락하며 2년 2개월만 최저",
-        "analysis": "12월 7일 원·달러 환율은 0.27% 하락한 1,312.86원을 기록하며 2년 2개월 만에 최저 수준으로 내려왔다. 달러인덱스도 104.68로 0.21% 하락했고, 엔·달러 환율은 160.38엔으로 0.34% 하락했다.",
-        "watch": "12월 9일 미국 FOMC 정례회의와 12월 18일 일본은행(BOJ) 금융정책결정회의 일정이 대기하고 있다.",
+        "headline": "원/달러 환율 1,320.89원 상승 및 달러인덱스 보합",
+        "analysis": "12월 8일 원/달러 환율은 1,320.89원(+0.38%)으로 소폭 상승했으며, 달러인덱스는 104.63(-0.01%)으로 보합세를 보였습니다. 원/달러 환율이 1,200원대 진입을 앞두고 있는 가운데 엔/달러 환율은 160.41엔(-0.2%)으로 밀렸습니다.",
+        "watch": "12월 9일 미 FOMC 결과와 12월 18일 일본은행(BOJ) 회의 결과가 주요 통화 환율 흐름을 결정할 변수입니다.",
         "textBy": "ai"
       },
       {
@@ -669,37 +611,31 @@
           {
             "key": "GOLD",
             "name": "금",
-            "priceStr": "3,802.7",
-            "changePct": 0.51,
+            "priceStr": "3,815.0",
+            "changePct": 0.8,
             "unit": "달러"
           },
           {
             "key": "WTI",
             "name": "WTI 유가",
-            "priceStr": "81.30",
-            "changePct": -2.22,
+            "priceStr": "81.10",
+            "changePct": -0.6,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [
           {
-            "title": "금값, 연준 결정·미국 CPI 앞두고 3,800달러선 내줘",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFVVTWhvUHdwOUpZa09sNVJjWmVBaFEtRlhnUWpDbUd4RkNscDNmVlZBNnhPR01sU2RLMFd0OE9lamwzV3Zqb1VTNXptVllnV2ZTX3NpODRMVFNscFhFU295TWZrM2NIbW5GWWJzTUdOanpMRXRwLUZpeU85eWFCRVhUMW5ZMDEtdi1OYndqbVRhN1hXYUhZanZiUTNXRGQzcHVlQ09Nb1h4cV8yLUVtejRBZU1PdVBWNUdaWVpn?oc=5",
-            "press": "www.tmgm.com",
-            "coverage": 4
-          },
-          {
-            "title": "오늘 금가격(금값) 폭등... 국제 금시세 내리고 환율도 빠졌는데 번쩍 오른 이유는",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyRTVqMXJMV1dDSjdfazdNRklvXzd0SzE2cnhhUFotNjkzaTk3V2o5QW0yWmZlZzlQUUpwcDdscUdodzBQZlFOY2hHUWFMUmxOOFFDMzVB?oc=5",
+            "title": "오늘 금시세(금값) 이틀 연속 폭등... 국제 금가격 횡보에도 국내 시장이 폭발한 이유",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GcXE0cDFxRlZzTmdGdXNKbHQ5WUNER01tYUlTb3RIajFpelVIaDMtVEdWYURpRmoxbzVERDRRQ2t0YUNobV9oUV9xWW0zY0NXeWZ6eml3?oc=5",
             "press": "위키트리",
-            "coverage": 2
+            "coverage": 11
           }
         ],
         "level": "주목",
-        "headline": "금 소폭 상승·WTI 유가 2%대 하락",
-        "analysis": "12월 7일 금은 0.51% 상승한 3,802.7달러를 기록했으나 연준 결정과 미국 CPI를 앞두고 3,800달러선 공방을 벌였다. 반면 WTI 유가는 2.22% 하락한 81.30달러로 마감했다.",
-        "watch": "미국 FOMC 회의와 소비자물가지수(CPI) 발표가 원자재 가격 방향성에 미칠 영향을 주시해야 한다.",
+        "headline": "국내 금 시세 폭등 지속 및 WTI 유가 0.6% 하락",
+        "analysis": "국제 금 가격의 횡보 흐름에도 국내 금 시세는 이틀 연속 폭등하며 온스당 3,815.0달러(+0.8%)를 기록했습니다. 반면 WTI 유가는 배럴당 81.10달러(-0.6%)로 하락해 원자재 시장 내 자산별 차별화가 나타났습니다.",
+        "watch": "12월 10일 미국 CPI 발표 이후 달러화 향방과 이에 따른 원자재 수급 변화를 관찰할 필요가 있습니다.",
         "textBy": "ai"
       },
       {
@@ -709,27 +645,34 @@
           {
             "key": "BTC",
             "name": "비트코인",
-            "priceStr": "47,638",
-            "changePct": 2.65,
+            "priceStr": "47,490",
+            "changePct": 0.18,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [
           {
-            "title": "비트코인, 30% 급락→10% 반등 뒤 4만6천달러선 진정세",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tRUtOYm1lTUs2R09kZ3Mtc0ZvcEJNTU8zX3NtX21YcHhtZ21WdVlRVWtBSDRFSTVObERfcTlSckhkaXgxQ3d3UElQSTVJM0FFUGIzc1NCbEZ5QQ?oc=5",
-            "press": "파이낸셜뉴스",
+            "title": "비트코인, 30% 폭락→10% 반등 뒤 4만6000달러선서 진정세",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96UERqYVdoZlpRcF8yQU5Nc0swTE5pN3p6NlFkLVVnMUh0dmxGd0lZdllKRm55X3RQS1EzLS0xc3RubDFPQjhtUzA3dXhBTzQ0V3JQU3J3?oc=5",
+            "press": "헤럴드경제",
             "coverage": 4
           }
         ],
-        "level": "주목",
-        "headline": "비트코인 4만 7천달러선 진정세",
-        "analysis": "비트코인은 30% 급락 후 10% 반등을 거쳐 2.65% 상승한 47,638달러선을 기록하며 가격 진정세를 보이고 있다.",
-        "watch": "주요 거시경제 지표 발표와 위험자산 투자 심리 변화를 지속해서 살펴봐야 한다.",
+        "level": "평이",
+        "headline": "비트코인 30% 폭락 후 4만7천 달러선 진정세",
+        "analysis": "비트코인은 30% 폭락 후 10% 반등을 거쳐 47,490달러(+0.18%)를 기록하며 4만6,000달러선에서 진정세를 나타내고 있습니다. 급격한 변동성 소화 이후 추가 모멘텀을 탐색하는 횡보 흐름이 이어지고 있습니다.",
+        "watch": "12월 9일 미 FOMC 결과에 따른 위험자산 전반의 투자 심리 변화를 점검할 필요가 있습니다.",
         "textBy": "ai"
       }
     ],
-    "taxNews": []
+    "taxNews": [
+      {
+        "title": "NYT “젠슨 황, 편법으로 최대 34조원 상속세 회피 시도”",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oMUwySzBWdmZkdWNqNGlxQkRMbjU2RG9sbVF6SUpvR1kzR1dqQzh3TEtTUjhwVGY4LW9Qd0V2emUxWGpSWE5oNi05NHlyaHNtSnRFN05TMFRRMkJGTmJnckx4cWdLQ1NkUXFR0gFUQVVfeXFMUFhxa1RNY3BEc19Icy1jbFJsV2JmdGlJVmJJeGVVV01pZllyamg0bXVOY1RKem5XbDBUb2dlVjRxcmhZX0FPbDBnS1dQY0thLWppWFd2?oc=5",
+        "press": "세계일보",
+        "coverage": 8
+      }
+    ]
   }
 }
