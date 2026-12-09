@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-08T20:48:39.297Z",
+  "updatedAt": "2026-12-09T06:38:35.045Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,19 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "트럼프 행정부, 15조달러 퇴직연금 대체투자 확대 규정 확정",
+      "desc": "미국 트럼프 행정부에서 거대 규모의 퇴직연금 대체투자 확대 규정이 확정되었습니다.",
+      "org": "블루밍비트",
+      "date": "2026.12.09",
+      "ts": 1796742670000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtX2cwcFA5Q1ZlbFlUbzA0dlpfQzBZWmd3Sm1RZnVGclpoT3NGeEZwVVhXWS0zYzQ2RmNpc1Nna1lYcEdRVklrYm1jSG5ZYXVZ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -263,15 +276,15 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
-      "stars": "★★★★★",
+      "stars": "★★★★☆",
       "category": "대체투자·사모시장",
       "title": "고액 자산가들이 사모 신용 시장으로 돌아오고 있다고 전망",
-      "desc": "고액 자산가들이 사모 신용 시장으로 다시 복귀하고 있다는 전망이 제기되었습니다.",
+      "desc": "고액 자산가들의 자금이 다시 사모 신용 시장으로 유입되고 있다는 전망이 나왔습니다.",
       "org": "TradingView",
       "date": "2026.12.04",
       "ts": 1796310985000,
       "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91d1NGLV9HTkF1bU1zOE5tb212ZDhXbFUxSXM3REkwbFZpMi1TUVJUcHBkS3g1RTJfSkJBNEhMb2VBaERLR1lSQmlrNzhRaElIWk9OQnlXSFFYZ290YUpCUUw4RVR0N3lUbGhSZ2JhaDdwUTZCbURN?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tMUpqQkhwaUtmeEJ2TFF5VWpYNWExa0d2Y1V4bzlUU2VkdFVWOGRRYURUcm9yM3BCOEJack5LY2k5WXFsU01OTHlDVjQwTW1xNFRvZUZfQ0NTd3dFX3hXOVpkb0NiSmYtSmhuLTRrajhyLXJ5djh2TQ?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -885,19 +898,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjNDdEd0czSWVPeVNxcDlNQWdhbUNVcTFUbzgtcWF0YmpSOUFTb01SbmNUZnd4WVFZN1ZEbmVQSGhUSWFXLXJSbU5RMW1Jc1J2c2ViOTdrbW12WXY1X1A0LdIBeEFVX3lxTFBISXdJU3lfQ2ZNblQ4QkZyZ1NPa3JvWWcwR1ZtMkZBVVBWUU9CZmFBR2xfR1hoWXE2Z2xWVWNHeTl5M0cxbG1OcHNkaXFKdFMxbHIwOHl4TzlfZk0tN3ZzbVdnRXdlOThTalFSTnh6bE1qQlI3QjJXbw?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.1-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "투자 관리자들, 2027년 AI와 미국 기술주에 대해 긍정적 전망",
-      "desc": "전문가들이 2027년 AI와 미국 기술주에 대해 긍정적인 시각을 유지하고 있다는 전망입니다.",
-      "org": "Family Wealth Report",
-      "date": "2026.11.20",
-      "ts": 1795178128000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUNNSlk2c1hGOC1zUkpJUlRCU2FPT01LSFRWVjREN3ctMFVZRmFPWkNQRGxLUF9jNDZQUjAtbFJ5Q0F6dFU1TGNuU2RRNE1xMEZqWEcwNzMwYUF1bDlZT2l1ZUlOM1VHVlVweDdoSzE4aUhvVlQxZllFNll3M1RDYklqeFRIT0cwQnI5QUtmUjlOQU9RVkRlQ19JdXR5M0FKTERRaTZnRUpNSjg?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
 }
