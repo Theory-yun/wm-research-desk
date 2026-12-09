@@ -1,7 +1,7 @@
 {
   "edition": "MORNING",
-  "generatedAt": "2026-12-08T21:31:58.061Z",
-  "generatedAtKST": "2026.12.09 06:31",
+  "generatedAt": "2026-12-09T06:00:37.532Z",
+  "generatedAtKST": "2026.12.09 15:00",
   "sourceStatus": {
     "market": "ok",
     "news": "ok",
@@ -19,7 +19,7 @@
       "asOfLocal": "국내 정규장 기준",
       "asOfKst": "한국 정규장 12.08 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-08T21:30:23.898Z"
+      "updatedAt": "2026-12-09T05:59:27.557Z"
     },
     {
       "key": "KOSDAQ",
@@ -31,7 +31,7 @@
       "asOfLocal": "국내 정규장 기준",
       "asOfKst": "한국 정규장 12.08 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-08T21:30:23.898Z"
+      "updatedAt": "2026-12-09T05:59:27.557Z"
     },
     {
       "key": "SP500",
@@ -43,7 +43,7 @@
       "asOfLocal": "현지 12.08 16:00 마감",
       "asOfKst": "한국 12.09 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-08T21:30:23.898Z"
+      "updatedAt": "2026-12-09T05:59:27.557Z"
     },
     {
       "key": "NASDAQ",
@@ -55,7 +55,7 @@
       "asOfLocal": "현지 12.08 16:00 마감",
       "asOfKst": "한국 12.09 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-08T21:30:23.898Z"
+      "updatedAt": "2026-12-09T05:59:27.557Z"
     },
     {
       "key": "SOX",
@@ -67,19 +67,19 @@
       "asOfLocal": "현지 12.08 16:00 마감",
       "asOfKst": "한국 12.09 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-08T21:30:23.898Z"
+      "updatedAt": "2026-12-09T05:59:27.557Z"
     },
     {
       "key": "USDKRW",
       "name": "원/달러 환율",
       "group": "fx",
-      "priceStr": "1,318.75",
-      "diffStr": "▲ +2.84",
-      "changePct": 0.22,
+      "priceStr": "1,318.94",
+      "diffStr": "▲ +7.23",
+      "changePct": 0.55,
       "asOfLocal": "집계 기준 확인 중",
       "asOfKst": "집계 기준 확인 중",
       "stale": false,
-      "updatedAt": "2026-12-08T21:30:23.898Z"
+      "updatedAt": "2026-12-09T05:59:27.557Z"
     }
   ],
   "extraMarket": [
@@ -107,18 +107,18 @@
       "key": "DXY",
       "name": "달러인덱스",
       "unit": "",
-      "priceStr": "104.75",
-      "changePct": 0.1,
-      "diff": 0.109,
+      "priceStr": "104.77",
+      "changePct": 0.03,
+      "diff": 0.03,
       "stale": false
     },
     {
       "key": "USDJPY",
       "name": "엔/달러",
       "unit": "엔",
-      "priceStr": "160.77",
-      "changePct": 0.02,
-      "diff": 0.026,
+      "priceStr": "161.11",
+      "changePct": 0.49,
+      "diff": 0.781,
       "stale": false
     },
     {
@@ -126,57 +126,57 @@
       "name": "금",
       "unit": "달러",
       "priceStr": "3,781.1",
-      "changePct": -0.1,
-      "diff": -3.7,
+      "changePct": -0.42,
+      "diff": -16,
       "stale": false
     },
     {
       "key": "WTI",
       "name": "WTI 유가",
       "unit": "달러",
-      "priceStr": "82.33",
-      "changePct": 0.91,
-      "diff": 0.74,
+      "priceStr": "82.30",
+      "changePct": 0.01,
+      "diff": 0.01,
       "stale": false
     },
     {
       "key": "BTC",
       "name": "비트코인",
       "unit": "달러",
-      "priceStr": "47,436",
-      "changePct": 0.07,
-      "diff": 32.9,
+      "priceStr": "47,524",
+      "changePct": 0.25,
+      "diff": 120.7,
       "stale": false
     }
   ],
   "issues": [
     {
-      "cat": "증시",
-      "tag": "S&P500 +0.48% · 나스닥 +0.84%",
-      "title": "美 증시, 연준 금리 결정 앞두고 기술주 강세 속 상승 마감",
-      "desc": "간밤 뉴욕증시는 연준의 올해 마지막 금리 결정을 앞둔 관망세 속에서도 기술주 강세에 힘입어 상승 마감했습니다. S&P 500 지수는 7,257.08로 0.48% 올랐으며 나스닥 지수는 24,026.11로 0.84% 상승했습니다. 반면 필라델피아 반도체 지수는 8,933.82로 0.65% 하락하며 기술주 내에서도 차별화된 흐름을 보였습니다."
+      "cat": "글로벌 증시",
+      "tag": "S&P 500 +0.48% · 나스닥 +0.84%",
+      "title": "뉴욕증시, FOMC 앞두고 기술주 강세에 상승 마감",
+      "desc": "간밤 뉴욕증시는 기술주 반등에 힘입어 S&P 500이 0.48%, 나스닥이 0.84% 상승 마감했습니다. 반면 필라델피아 반도체 지수는 0.65% 하락하며 기술주 내부에서 차별화된 흐름을 보였습니다."
     },
     {
-      "cat": "채권·금리",
-      "tag": "美 10년물 금리 5.00% · 달러인덱스 104.75",
-      "title": "美 국채금리·달러 소폭 상승…FOMC 회의 앞두고 짙어진 경계감",
-      "desc": "미국 연방공개시장위원회(FOMC) 정례회의를 앞두고 국채 시장과 외환 시장에서는 관망세와 경계감이 유지되었습니다. 미 국채 10년물 금리는 5.00%로 보합을 기록했고 5년물 금리는 4.85%로 1bp 상승했습니다. 달러인덱스 역시 104.75로 0.1% 오르며 달러화 강세 기조가 이어졌습니다."
+      "cat": "통화정책",
+      "tag": "미 10년물 금리 5.00% · 달러인덱스 104.77",
+      "title": "FOMC 정례회의 앞두고 통화정책 경계감 및 정치권 압박",
+      "desc": "12월 9일 미국 FOMC 정례회의를 앞두고 트럼프 전 대통령이 연준 이사진에 금리 인하를 요구하는 이메일을 보낸 것으로 알려졌습니다. 시장에서는 이번 회의에서 연준의 통화정책 기조와 매파적 스탠스 여부에 주목하고 있습니다."
     },
     {
-      "cat": "외환",
-      "tag": "원/달러 환율 1,318.75원 · 엔/달러 160.77엔",
-      "title": "FOMC 경계감과 외인 달러선물 매수에 원/달러 환율 상승",
-      "desc": "원/달러 환율은 미국 FOMC 경계감과 외국인의 달러선물 대규모 매수세 속에 1,318.75원으로 0.22% 상승했습니다. 주간 거래 마감 기준으로는 1,320원대를 기록하며 환율 상승 압력이 이어진 모습입니다. 엔/달러 환율 또한 160.77엔으로 0.02% 오르며 달러 대비 약세를 나타냈습니다."
+      "cat": "외환·채권",
+      "tag": "원/달러 1,318.94원 · 미 5년물 4.85%",
+      "title": "원/달러 환율 상승 속 금리·외환시장 경계 심리 지속",
+      "desc": "원/달러 환율은 1,318.94원으로 상승 마감하며 빅이벤트를 앞둔 외환시장의 경계감을 보여주었습니다. 미 10년물 국채 금리가 5.00%로 보합을 보인 가운데 달러인덱스도 104.77로 소폭 올랐습니다."
     }
   ],
-  "talkingPoint": "간밤 미국 증시는 FOMC 정례회의를 앞둔 관망세 속에서도 주요 기술주 강세에 힘입어 상승 마감했습니다. S&P 500 지수는 7,257.08로 0.48% 올랐고 나스닥 지수는 24,026.11로 0.84% 상승했으나 필라델피아 반도체 지수는 8,933.82로 0.65% 하락했습니다. 직전 거래일 국내 증시에서는 코스피가 5,328.41로 2% 상승하고 코스닥은 729.53으로 3.15% 오르며 양 지수 모두 강세를 나타냈습니다. 원/달러 환율은 1,318.75원으로 0.22% 상승하며 달러 강세 분위기를 반영했습니다.\n\n이러한 흐름은 미국 연준의 올해 마지막 기준금리 결정을 앞두고 시장 전반에 경계감과 관망세가 팽배한 가운데 나타났습니다. 미 국채 10년물 금리가 5.00%로 유지되고 5년물 금리가 4.85%로 1bp 오르는 등 채권 금리가 소폭 상승세를 보이면서 달러인덱스는 104.75로 0.1% 올랐습니다. 외환시장에서는 FOMC 결과에 대한 경계감과 함께 외국인의 달러선물 대규모 매수세가 가세하며 원/달러 환율 상승 요인으로 작용했습니다. 원자재 시장에서는 WTI 유가가 82.33달러로 0.91% 상승한 반면 금은 3,781.1달러로 0.1% 하락했고 비트코인은 47,436달러로 0.07% 오르는 데 그치며 디지털자산 역시 제한적인 움직임을 보였습니다.\n\n오늘 12월 9일 수요일에는 미국 FOMC 정례회의의 기준금리 결정이 예정되어 있어 연준의 통화정책 향방에 시장의 관심이 집중될 전망입니다. 이어 12월 10일 목요일에는 미국 소비자물가지수(CPI) 발표와 함께 KOSPI200 선물·옵션 동시만기일이 겹쳐 있어 증시 변동성 확대 여부를 주시할 필요가 있습니다. 또한 12월 11일 금요일 KOSPI200 정기변경 적용일까지 굵직한 이벤트들이 연이어 대기하고 있는 만큼 주요 통화정책 발표와 지수 재편에 따른 수급 변화를 면밀히 관찰하는 시각이 요구됩니다.",
+  "talkingPoint": "간밤 뉴욕증시는 기술주 중심의 반등세가 나타나며 S&P 500 지수가 7,257.08로 0.48% 상승했고, 나스닥 지수는 24,026.11로 0.84% 올랐습니다. 다만 필라델피아 반도체 지수는 8,933.82로 0.65% 하락하며 업종 내에서 차별화된 흐름을 보였습니다. 직전 거래일 국내 증시에서는 코스피가 5,328.41로 2% 상승했고 코스닥은 729.53으로 3.15% 오르며 강세를 기록했습니다. 서울 외환시장에서 원/달러 환율은 1,318.94원으로 0.55% 상승 마감했습니다.\n\n이번 증시 상승은 주요 기술주를 중심으로 한 매수세 유입이 이끌었으나, 통화정책 이벤트를 앞둔 경계감도 공존하고 있습니다. 미 10년물 국채 금리가 5.00%로 보합을 기록하고 달러인덱스가 104.77로 소폭 상승한 가운데, 트럼프 전 대통령이 연준 이사진에 금리 인하를 요구하는 이메일을 발송하는 등 통화정책 관련 정치적 압박이 변수로 부각되었습니다. 엔/달러 환율이 161.11엔으로 오르고 국제 금값이 3,781.1달러로 하락하는 등 위험 자산과 안전 자산 간의 수급이 팽팽하게 맞서는 흐름입니다.\n\n오늘 12월 9일에는 미국 FOMC 정례회의에서 기준금리가 결정되며, 연준의 향후 통화정책 방향성이 가려질 예정입니다. 이어 12월 10일에는 미국 소비자물가지수 발표와 KOSPI200 선물·옵션 동시만기일이 예정되어 있어 국내외 시장의 변동성 확대 여부를 지켜볼 필요가 있습니다. 통화정책 결과와 물가 지표가 자산 시장에 미칠 영향을 다각도로 관찰하는 것이 중요합니다.",
   "topNews": [
     {
-      "title": "美 뉴욕증시, 기술주 강세에 상승 출발",
-      "press": "Chosunbiz",
-      "url": "https://biz.chosun.com/international/international_economy/2026/12/08/OQGVSIF67JAW3ED4YHRKQ47RZM/",
-      "timestamp": 1796741907000,
-      "date": "2026.12.08 23:58",
+      "title": "뉴욕증시, 기술주 강세에 반등…나스닥 0.84% 상승",
+      "press": "동아일보",
+      "url": "https://www.donga.com/news/Economy/article/all/20261209/135166832/2",
+      "timestamp": 1796775300000,
+      "date": "2026.12.09 09:15",
       "tags": [
         "증시"
       ],
@@ -184,17 +184,17 @@
       "coverage": 19,
       "scope": "해외",
       "outlets": [
-        "아시아경제",
-        "서울신문",
-        "이투데이",
-        "뉴시스",
-        "Chosunbiz",
-        "연합뉴스"
+        "동아일보",
+        "서울경제TV",
+        "매일일보",
+        "MBC 뉴스",
+        "연합뉴스TV",
+        "경북매일"
       ],
-      "rssDate": "2026.12.08 23:59",
+      "rssDate": "2026.12.09 09:15",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlVVTjB1cWlGM0RscUhVZU0yQ2k4R3RRVV9qR1hfNl9BWHNGcEk2VU5UeEE4SmU3OHZZR2k0SnFtX05uUjhzeG1mMVVWNG9QNFlWRU0taDNiQnRQbWRMb1ktMU45Q2o4blY0dkl2TDZTOU1NMTVRZGlEdkhfOFdVMFUtS2t4LWtxYUIteDZvYVVNb3I4OFVCYVVYZXNXd9IBsgFBVV95cUxNY3V4U3d4TUV2SEs0V0pZVGtJYkVWUE5GSmkybDFpb3pTbV9UYjUtVlh3b2FpcFlybEJoN1NfVkxmbGhrUjNRZHpOY3gyMGZDZ2c5bERBNzZnbXp2b0lDaEJ4dkR6ZUpsN2EwaXg4aERyWVZoVHE3Y3dIM3Z1RGJmZkFPVXd1U2pDd0ZTWHVMd0pfdDVqNC1aYkYwckRBcXZWYWlobE1aYzYyeHpXdWFGS3VR?oc=5",
-      "shortUrl": "https://is.gd/a5hgb8"
+      "googleUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnQ21PbEtzcG8wcGE0YUE0UldGZ1hVQUh1WERNS2hPV21wTFcyZS1tZl9ZN3hLSU5zMFdBblhOakRudG01NWlaNGRTdzB3aHNxeWk1Yk1Bb3pKM09nTkM1SjNLOUN3T0Y2RG5SNERSeVY1MmRQR3fSAWZBVV95cUxOWENKNkp2NlJTd2VzV1FtYWoyejJWSmxrbERLMzduX3VSYTU2WXk3TlY1dzlUUU5Benh4ajJvWWwtazdQdFFKbmt1UzdlQnEtRS1paWZLd1pPVnRiZnZ2aWg0amFfTlE?oc=5",
+      "shortUrl": "https://is.gd/wrup3m"
     },
     {
       "title": "젠슨 황, 34조원 증여세 편법 회피…세금 살인행위 NYT",
@@ -206,7 +206,7 @@
         "TAX"
       ],
       "tagSource": "ai",
-      "coverage": 13,
+      "coverage": 14,
       "scope": "해외",
       "outlets": [
         "SBS Biz",
@@ -222,147 +222,156 @@
       "shortUrl": "https://is.gd/ZDTJWL"
     },
     {
-      "title": "'국제 금값 나흘째 상승'",
-      "press": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DT3VsQWtreGo0VE9vSllBYzhacUhPZnE3Mm84aGJmaF9mUjJRdmVDX2gwX2NhTjNENTdBM3h2dVJWM3FJQUxqVi1vaw?oc=5",
-      "timestamp": 1796705363000,
-      "date": "2026.12.08 13:49",
-      "tags": [
-        "원자재"
-      ],
-      "tagSource": "ai",
-      "coverage": 10,
-      "scope": "해외",
-      "outlets": [
-        "뉴스1",
-        "현대경제",
-        "초이스경제",
-        "이코노뉴스",
-        "진해신문",
-        "이투데이"
-      ],
-      "rssDate": "2026.12.08 13:49",
-      "timeSource": "rss",
-      "shortUrl": "https://is.gd/nVxhu0"
-    },
-    {
-      "title": "美 국채금리 소폭 상승…연준 올해 마지막 금리 결정 앞두고 관망세",
-      "press": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WaF9ZWVVaeDk5NVNmMXo2dzNyLWRoNkFnMG5FSDdpXzM4ZVVYOV9JVHNTcEJDaFNsMVg4S19CMy1lSENRTmhfbTdTRzlrM21RZ2dQZ04xNTM?oc=5",
-      "timestamp": 1796763123000,
-      "date": "2026.12.09 05:52",
+      "title": "트럼프, 연준 이사진에 금리 인하 요구 이메일…FOMC 앞두고 통화정책 압박",
+      "press": "제민일보",
+      "url": "http://www.jemin.com/news/articleView.html?idxno=850938",
+      "timestamp": 1796795170000,
+      "date": "2026.12.09 14:46",
       "tags": [
         "채권·금리",
         "매크로"
       ],
       "tagSource": "ai",
-      "coverage": 8,
+      "coverage": 11,
       "scope": "해외",
       "outlets": [
-        "뉴스1",
-        "Investing.com 한국어",
-        "블록미디어",
-        "허프포스트코리아",
-        "이투데이",
-        "시사프리즘"
+        "제민일보",
+        "뉴스핌",
+        "연합인포맥스",
+        "전남일보|진일보",
+        "머니투데이",
+        "BBS불교방송"
       ],
-      "rssDate": "2026.12.09 05:52",
-      "timeSource": "rss",
-      "shortUrl": "https://is.gd/HY0lOw"
+      "rssDate": "2026.12.09 14:46",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0OFN4TXRrdkZfZTdtME5XTlRyalFBVVNtLTJ2bnVTNEVqb3VQa1VweGVqVFJEU2JMdlZYVHVwZXNQNTktSDBiclpEWGhMdlRJdHhaUXVsY1psZHFwVWdLTmJhRTJYQQ?oc=5",
+      "shortUrl": "https://is.gd/IrxhKA"
     },
     {
-      "title": "앤스로픽 나스닥100 편입에 美 5개 주 연기 요구",
-      "press": "글로벌이코노믹",
-      "url": "http://m.g-enews.com/article/IT-Science/2026/12/2026120821060311899a1f309431_1",
-      "timestamp": 1796752800000,
-      "date": "2026.12.09 03:00",
+      "title": "내일 새벽 FOMC·엔비디아·브로드컴 '빅데이'…내년 금리 인상 2번이면 매파적[오미주]",
+      "press": "머니투데이",
+      "url": "https://www.mt.co.kr/world/2026/12/09/2026120912451094339",
+      "timestamp": 1796790563000,
+      "date": "2026.12.09 13:29",
+      "tags": [
+        "채권·금리",
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 11,
+      "scope": "해외",
+      "outlets": [
+        "글로벌이코노믹",
+        "머니투데이",
+        "블루밍비트",
+        "디지털데일리",
+        "뉴데일리",
+        "남도일보"
+      ],
+      "rssDate": "2026.12.09 13:29",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRXo4TTVtbGxnOTdPWjVPaHVndFdhTEZTMGtseHc5OWFzcFhWcXZUQW8xWWhyZ1h1dWwyXy10ZHd5d2ljMUV3eGFpN2dpaWc5bVVZYXBaLXFBLUFFSVJENWtuN0gzUE9j0gFuQVVfeXFMT3BvVmhkQ01BdnlOM1IzcXkxSjBsTHRWaE9famg5MV8ydE03aG5lM2hfbjZRQmwwUkd0VW9GdTRfVmZsVVhOVzVLVWdDcVhmSVVJbzJJOFhuZXhTVXk3Tm9hdmlwVE1VVUNhTzJRYlE?oc=5",
+      "shortUrl": "https://is.gd/GnYItn"
+    },
+    {
+      "title": "숨 고른 국제 금값…국내 금시세는?",
+      "press": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2658519",
+      "timestamp": 1796770320000,
+      "date": "2026.12.09 07:52",
+      "tags": [
+        "원자재"
+      ],
+      "tagSource": "ai",
+      "coverage": 7,
+      "scope": "해외",
+      "outlets": [
+        "이투데이",
+        "진해신문",
+        "톱스타뉴스",
+        "위키트리",
+        "데이터투자",
+        "bnt뉴스"
+      ],
+      "rssDate": "2026.12.09 07:52",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LR1NmcFI2VV9ZeTFfNGVaVFI4MFlQR1oyNjcwM3cwb0R6VWJfLVFZRldVeElHd3FBRnc0aWRya0tSUjIzbkNFOTl4cHF6cFA0Q0ZxOA?oc=5",
+      "shortUrl": "https://is.gd/FsvZBU"
+    },
+    {
+      "title": "원달러 환율 1320.2원 마감…FOMC 앞두고 5.8원↑",
+      "press": "중기이코노미",
+      "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38824",
+      "timestamp": 1796778679000,
+      "date": "2026.12.09 10:11",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai",
+      "coverage": 28,
+      "scope": "국내",
+      "outlets": [
+        "중기이코노미",
+        "Chosunbiz",
+        "라디오코리아",
+        "뉴스21 통신",
+        "베타뉴스",
+        "자본시장뉴스"
+      ],
+      "rssDate": "2026.12.09 10:11",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aNlBwVFowOTZmaUNLYlk0Z0lpd0hGQzlVbXluc2tLbkhRMERqZ2Q4WmR0RmNyUTdXUkJNWnFyX09kMFJDQUxZLXYzMDBudW0tYXF1bjJMUmlVclIzOGtNdm9BaXBTeUZHNFE?oc=5",
+      "shortUrl": "https://is.gd/QJkNkq"
+    },
+    {
+      "title": "코스피, FOMC 앞두고 관망 심리에 장 초반 약세",
+      "press": "YTN",
+      "url": "https://www.ytn.co.kr/_cs/_ln_0102_202612091151257624_005.html",
+      "timestamp": 1796784660000,
+      "date": "2026.12.09 11:51",
       "tags": [
         "증시"
       ],
       "tagSource": "ai",
-      "coverage": 3,
-      "scope": "해외",
-      "outlets": [
-        "글로벌이코노믹",
-        "제민일보",
-        "매일경제 마켓"
-      ],
-      "rssDate": "2026.12.09 03:00",
-      "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalA2V1JnLWdrbUdkTXBWRUdkX2ZzLUNNeUVpS2FyYXBTVnZTZzNPak1GeEFFTzlueEpkZDgtSWJNRm1xZVNvOFZTRkExVUVmYjljUW5jMVlfTnU5YU1Ud3p0VEZDWjd0LWJiUjI1ZGh1d0p0TzMteldRMVcxS29uYzhXR1A?oc=5",
-      "shortUrl": "https://is.gd/ehSMeq"
-    },
-    {
-      "title": "증시 상승에도 디지털자산은 약세⋯연준 금리 경계감",
-      "press": "블록미디어",
-      "url": "https://www.blockmedia.co.kr/archives/1176481",
-      "timestamp": 1796752537000,
-      "date": "2026.12.09 02:55",
-      "tags": [
-        "대체투자"
-      ],
-      "tagSource": "ai",
-      "coverage": 2,
-      "scope": "해외",
-      "outlets": [
-        "블록미디어",
-        "TradingView"
-      ],
-      "rssDate": "2026.12.09 02:55",
-      "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWM0VHSUpGWHFGemZJUllpc19RTXBxQ0xyVVpNX1Z0aUFyekU3dGZfZ09Da24zQTVLVldIN3lGSzJaQWNGbVBlUmdCOWxJRWJjQTFxOExuYlU?oc=5",
-      "shortUrl": "https://is.gd/S7FDrQ"
-    },
-    {
-      "title": "원·달러 환율, 美 FOMC 경계감에 5.8원 오른 1,320.2원 주간 거래 마감",
-      "press": "뉴스21 통신",
-      "url": "https://www.news21tongsin.co.kr/news/312418",
-      "timestamp": 1796731834000,
-      "date": "2026.12.08 21:10",
-      "tags": [
-        "외환"
-      ],
-      "tagSource": "ai",
-      "coverage": 23,
+      "coverage": 6,
       "scope": "국내",
       "outlets": [
-        "뉴스21 통신",
-        "베타뉴스",
-        "매일경제 마켓",
-        "뉴시스",
-        "직썰",
-        "서울파이낸스"
-      ],
-      "rssDate": "2026.12.08 21:10",
-      "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CVXNxTmdqUV80aUMwRm1mOGdHdWpTWFB2d1RfN0hfS2JiVFpSdEdEN2hKNnRzVU9EV0JJSXdKUWhucUh3blR3cGI0NHF0djZJdkkwbkFR?oc=5",
-      "shortUrl": "https://is.gd/R9CHOD"
-    },
-    {
-      "title": "[외환-마감] FOMC 경계·外人 달러선물 대규모 매수에 1,320원대…5.80원↑",
-      "press": "연합인포맥스",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448592",
-      "timestamp": 1796721197000,
-      "date": "2026.12.08 18:13",
-      "tags": [
-        "외환"
-      ],
-      "tagSource": "ai",
-      "coverage": 2,
-      "scope": "국내",
-      "outlets": [
+        "YTN",
+        "오피니언뉴스",
         "연합인포맥스",
-        "자본시장뉴스"
+        "인더스트리뉴스",
+        "뉴스토마토",
+        "이투데이"
       ],
-      "rssDate": "2026.12.08 18:13",
+      "rssDate": "2026.12.09 11:51",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42WXB5aXZOV3ZOcTUxSXRkV1pGSGFIZTZsOWp5YXNic1JGenhyb2hOaURTOUIwTlZWdjYwMFN0NWwzQ1A0ZHh3dHdSOGlkZzlMY0ZtREw0UXhVc09Dek5NSHVsd1dka05lNUl0LXg5QXQ?oc=5",
-      "shortUrl": "https://is.gd/FSjDWk"
+      "googleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAydG45NkZrNGdWLXZ3Smk3cG1pUkx2TTJRcngtYmttWFd1cWZLdmxxSE4zdTJ6cHEyd2FBX05SZk00c0lmOFlVUHZ2cERUSklSV200cHVyamh6UlpyTS1HMndMVkxJSVZveHh6WHNtRQ?oc=5",
+      "shortUrl": "https://is.gd/XaxUU2"
+    },
+    {
+      "title": "[심층분석] 오전 11시 마이크론도 움직인다…나스닥 23시간 거래, 코스피 반도체주 새 변수",
+      "press": "굿모닝경제",
+      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294332",
+      "timestamp": 1796793415000,
+      "date": "2026.12.09 14:16",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 1,
+      "scope": "국내",
+      "outlets": [
+        "굿모닝경제"
+      ],
+      "rssDate": "2026.12.09 14:16",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ydXU4MUNWTXh2RmNlcTk4ZHd1azY5NDZ5cUExb3EyaktSYVB3ZDZaVi0zZ1N4cTdDUHVfNmVFZGdfQk51N1JvSGJQM1BMMW5LMGU1TmxLWFFFODRCLUN5dVYyNFZSUHpRTTZucw?oc=5",
+      "shortUrl": "https://is.gd/Xqlipc"
     }
   ],
   "assetChecks": {
     "framework": "assets",
-    "generatedAt": "2026-12-08T21:31:58.061Z",
+    "generatedAt": "2026-12-09T06:00:37.532Z",
     "model": "gemini-3.5-flash",
     "cards": [
       {
@@ -400,11 +409,30 @@
             "when": "12/11(금)"
           }
         ],
-        "news": [],
+        "news": [
+          {
+            "title": "코스피, FOMC 앞두고 관망 심리에 장 초반 약세",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAydG45NkZrNGdWLXZ3Smk3cG1pUkx2TTJRcngtYmttWFd1cWZLdmxxSE4zdTJ6cHEyd2FBX05SZk00c0lmOFlVUHZ2cERUSklSV200cHVyamh6UlpyTS1HMndMVkxJSVZveHh6WHNtRQ?oc=5",
+            "press": "YTN",
+            "coverage": 6
+          },
+          {
+            "title": "[심층분석] 오전 11시 마이크론도 움직인다…나스닥 23시간 거래, 코스피 반도체주 새 변수",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ydXU4MUNWTXh2RmNlcTk4ZHd1azY5NDZ5cUExb3EyaktSYVB3ZDZaVi0zZ1N4cTdDUHVfNmVFZGdfQk51N1JvSGJQM1BMMW5LMGU1TmxLWFFFODRCLUN5dVYyNFZSUHpRTTZucw?oc=5",
+            "press": "굿모닝경제",
+            "coverage": 1
+          },
+          {
+            "title": "코스피 하락 속 국고채 금리 혼조…매파 FOMC 경계",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1SmxHaFhnTWxaUjFFbWI4SE16OTNmYzVXMG1MQlNTeUE1TWg2MllqSEZncVdYWkRwMk95UWJhLTlCNkFRcHB4M1JlSjg5SnlkbkVvLTNTYlcxUkQzblFrdFZjdmRYX19hcUlyY0lJdjQ?oc=5",
+            "press": "연합인포맥스",
+            "coverage": 1
+          }
+        ],
         "level": "변동 큼",
-        "headline": "코스피 5,300선 돌파 및 코스닥 급등세 연출",
-        "analysis": "12월 8일 국내 증시는 코스피가 2% 상승한 5,328.41, 코스닥이 3.15% 상승한 729.53을 기록하며 강세를 보였습니다. 주요 지수 만기일과 지수 정기변경을 앞두고 시장 전반의 투자심리가 대폭 개선되었습니다.",
-        "watch": "12월 10일(목) KOSPI200 선물·옵션 동시만기일과 12월 11일(금) 정기변경 적용에 따른 수급 변동성을 관찰할 필요가 있습니다.",
+        "headline": "코스피·코스닥 큰 폭 상승 속 FOMC 경계감과 만기일 부담 공존",
+        "analysis": "12월 8일(화) 코스피는 5,328.41(+2.00%), 코스닥은 729.53(+3.15%)로 크게 상승했습니다. 장 초반에는 미 FOMC를 앞둔 관망 심리와 매파적 결과에 대한 경계감으로 약세를 보이기도 했습니다. 한편 나스닥의 23시간 거래 시스템으로 마이크론 등 미 기술주 움직임이 오전 11시 한국 반도체주의 새로운 변수로 작용했습니다.",
+        "watch": "12월 10일(목) KOSPI200 선물·옵션 동시만기일과 12월 11일(금) 정기변경 적용을 앞두고 수급 변동성을 점검할 필요가 있습니다.",
         "textBy": "ai"
       },
       {
@@ -458,22 +486,16 @@
         ],
         "news": [
           {
-            "title": "美 뉴욕증시, 기술주 강세에 상승 출발",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlVVTjB1cWlGM0RscUhVZU0yQ2k4R3RRVV9qR1hfNl9BWHNGcEk2VU5UeEE4SmU3OHZZR2k0SnFtX05uUjhzeG1mMVVWNG9QNFlWRU0taDNiQnRQbWRMb1ktMU45Q2o4blY0dkl2TDZTOU1NMTVRZGlEdkhfOFdVMFUtS2t4LWtxYUIteDZvYVVNb3I4OFVCYVVYZXNXd9IBsgFBVV95cUxNY3V4U3d4TUV2SEs0V0pZVGtJYkVWUE5GSmkybDFpb3pTbV9UYjUtVlh3b2FpcFlybEJoN1NfVkxmbGhrUjNRZHpOY3gyMGZDZ2c5bERBNzZnbXp2b0lDaEJ4dkR6ZUpsN2EwaXg4aERyWVZoVHE3Y3dIM3Z1RGJmZkFPVXd1U2pDd0ZTWHVMd0pfdDVqNC1aYkYwckRBcXZWYWlobE1aYzYyeHpXdWFGS3VR?oc=5",
-            "press": "Chosunbiz",
+            "title": "뉴욕증시, 기술주 강세에 반등…나스닥 0.84% 상승",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnQ21PbEtzcG8wcGE0YUE0UldGZ1hVQUh1WERNS2hPV21wTFcyZS1tZl9ZN3hLSU5zMFdBblhOakRudG01NWlaNGRTdzB3aHNxeWk1Yk1Bb3pKM09nTkM1SjNLOUN3T0Y2RG5SNERSeVY1MmRQR3fSAWZBVV95cUxOWENKNkp2NlJTd2VzV1FtYWoyejJWSmxrbERLMzduX3VSYTU2WXk3TlY1dzlUUU5Benh4ajJvWWwtazdQdFFKbmt1UzdlQnEtRS1paWZLd1pPVnRiZnZ2aWg0amFfTlE?oc=5",
+            "press": "동아일보",
             "coverage": 19
-          },
-          {
-            "title": "앤스로픽 나스닥100 편입에 美 5개 주 연기 요구",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalA2V1JnLWdrbUdkTXBWRUdkX2ZzLUNNeUVpS2FyYXBTVnZTZzNPak1GeEFFTzlueEpkZDgtSWJNRm1xZVNvOFZTRkExVUVmYjljUW5jMVlfTnU5YU1Ud3p0VEZDWjd0LWJiUjI1ZGh1d0p0TzMteldRMVcxS29uYzhXR1A?oc=5",
-            "press": "글로벌이코노믹",
-            "coverage": 3
           }
         ],
         "level": "주목",
-        "headline": "기술주 강세 속 나스닥 상승, 반도체지수는 하락",
-        "analysis": "간밤 미국 증시는 나스닥이 0.84% 상승한 24,026.11, S&P 500이 0.48% 상승한 7,257.08을 기록했습니다. 반면 필라델피아 반도체 지수는 0.65% 하락하며 기술주 내부에서도 업종별 차별화 양상이 나타났습니다.",
-        "watch": "12월 9일(수) 미국 FOMC 기준금리 결정과 12월 10일(목) 미국 소비자물가지수(CPI) 발표 결과를 확인해야 합니다.",
+        "headline": "간밤 기술주 강세로 나스닥 반등, 반도체 지수는 소폭 하락",
+        "analysis": "간밤(12월 8일) 뉴욕증시는 기술주 강세에 힘입어 S&P 500이 7,257.08(+0.48%), 나스닥이 24,026.11(+0.84%) 상승 반등했습니다. 반면 필라델피아 반도체 지수는 8,933.82(-0.65%)로 하락하며 업종별 차별화 양상을 나타냈습니다.",
+        "watch": "12월 9일(수) 미 FOMC 정례회의 기준금리 결정과 12월 10일(목) 미국 소비자물가지수(CPI) 발표 결과를 지켜볼 필요가 있습니다.",
         "textBy": "ai"
       },
       {
@@ -522,16 +544,28 @@
         ],
         "news": [
           {
-            "title": "美 국채금리 소폭 상승…연준 올해 마지막 금리 결정 앞두고 관망세",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WaF9ZWVVaeDk5NVNmMXo2dzNyLWRoNkFnMG5FSDdpXzM4ZVVYOV9JVHNTcEJDaFNsMVg4S19CMy1lSENRTmhfbTdTRzlrM21RZ2dQZ04xNTM?oc=5",
-            "press": "뉴스1",
-            "coverage": 8
+            "title": "트럼프, 연준 이사진에 금리 인하 요구 이메일…FOMC 앞두고 통화정책 압박",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0OFN4TXRrdkZfZTdtME5XTlRyalFBVVNtLTJ2bnVTNEVqb3VQa1VweGVqVFJEU2JMdlZYVHVwZXNQNTktSDBiclpEWGhMdlRJdHhaUXVsY1psZHFwVWdLTmJhRTJYQQ?oc=5",
+            "press": "제민일보",
+            "coverage": 11
+          },
+          {
+            "title": "내일 새벽 FOMC·엔비디아·브로드컴 '빅데이'…내년 금리 인상 2번이면 매파적[오미주]",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRXo4TTVtbGxnOTdPWjVPaHVndFdhTEZTMGtseHc5OWFzcFhWcXZUQW8xWWhyZ1h1dWwyXy10ZHd5d2ljMUV3eGFpN2dpaWc5bVVZYXBaLXFBLUFFSVJENWtuN0gzUE9j0gFuQVVfeXFMT3BvVmhkQ01BdnlOM1IzcXkxSjBsTHRWaE9famg5MV8ydE03aG5lM2hfbjZRQmwwUkd0VW9GdTRfVmZsVVhOVzVLVWdDcVhmSVVJbzJJOFhuZXhTVXk3Tm9hdmlwVE1VVUNhTzJRYlE?oc=5",
+            "press": "머니투데이",
+            "coverage": 11
+          },
+          {
+            "title": "코스피 하락 속 국고채 금리 혼조…매파 FOMC 경계",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1SmxHaFhnTWxaUjFFbWI4SE16OTNmYzVXMG1MQlNTeUE1TWg2MllqSEZncVdYWkRwMk95UWJhLTlCNkFRcHB4M1JlSjg5SnlkbkVvLTNTYlcxUkQzblFrdFZjdmRYX19hcUlyY0lJdjQ?oc=5",
+            "press": "연합인포맥스",
+            "coverage": 1
           }
         ],
         "level": "주목",
-        "headline": "연준 금리 결정을 앞두고 미 국채금리 관망세",
-        "analysis": "미국 10년물 국채금리는 5.00%로 보합을 유지했고, 5년물 금리는 1bp 상승한 4.85%를 기록했습니다. 올해 마지막 연준 금리 결정을 앞두고 통화정책 향방을 확인하려는 관망세가 짙게 반영되었습니다.",
-        "watch": "12월 9일(수) 미국 FOMC 정례회의 결과와 12월 10일(목) 미국 소비자물가지수(CPI) 발표가 금리에 미칠 영향을 주시해야 합니다.",
+        "headline": "미 10년물 금리 5.00% 보합, FOMC 금리 결정 및 정치적 압박 경계",
+        "analysis": "미 10년물 국채 금리는 5.00%(0bp)로 보합을 기록했고, 5년물 금리는 4.85%(+1bp)로 소폭 상승했습니다. 트럼프가 연준 이사진에 금리 인하 요구 이메일을 보내는 등 압박을 가한 가운데, 내년 금리 인상 가능성 제기 등 매파적 FOMC에 대한 경계감이 금리에 반영되었습니다.",
+        "watch": "12월 9일(수) 미 FOMC 결과와 12월 10일(목) 미국 CPI, 12월 17일(목) ECB 통화정책회의를 통해 주요국 금리 경로를 확인해야 합니다.",
         "textBy": "ai"
       },
       {
@@ -541,22 +575,22 @@
           {
             "key": "USDKRW",
             "name": "원/달러 환율",
-            "priceStr": "1,318.75",
-            "changePct": 0.22,
+            "priceStr": "1,318.94",
+            "changePct": 0.55,
             "unit": ""
           },
           {
             "key": "DXY",
             "name": "달러인덱스",
-            "priceStr": "104.75",
-            "changePct": 0.1,
+            "priceStr": "104.77",
+            "changePct": 0.03,
             "unit": ""
           },
           {
             "key": "USDJPY",
             "name": "엔/달러",
-            "priceStr": "160.77",
-            "changePct": 0.02,
+            "priceStr": "161.11",
+            "changePct": 0.49,
             "unit": "엔"
           }
         ],
@@ -578,22 +612,16 @@
         ],
         "news": [
           {
-            "title": "원·달러 환율, 美 FOMC 경계감에 5.8원 오른 1,320.2원 주간 거래 마감",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CVXNxTmdqUV80aUMwRm1mOGdHdWpTWFB2d1RfN0hfS2JiVFpSdEdEN2hKNnRzVU9EV0JJSXdKUWhucUh3blR3cGI0NHF0djZJdkkwbkFR?oc=5",
-            "press": "뉴스21 통신",
-            "coverage": 23
-          },
-          {
-            "title": "[외환-마감] FOMC 경계·外人 달러선물 대규모 매수에 1,320원대…5.80원↑",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42WXB5aXZOV3ZOcTUxSXRkV1pGSGFIZTZsOWp5YXNic1JGenhyb2hOaURTOUIwTlZWdjYwMFN0NWwzQ1A0ZHh3dHdSOGlkZzlMY0ZtREw0UXhVc09Dek5NSHVsd1dka05lNUl0LXg5QXQ?oc=5",
-            "press": "연합인포맥스",
-            "coverage": 2
+            "title": "원달러 환율 1320.2원 마감…FOMC 앞두고 5.8원↑",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aNlBwVFowOTZmaUNLYlk0Z0lpd0hGQzlVbXluc2tLbkhRMERqZ2Q4WmR0RmNyUTdXUkJNWnFyX09kMFJDQUxZLXYzMDBudW0tYXF1bjJMUmlVclIzOGtNdm9BaXBTeUZHNFE?oc=5",
+            "press": "중기이코노미",
+            "coverage": 28
           }
         ],
         "level": "주목",
-        "headline": "FOMC 경계감과 외국인 매수에 원/달러 환율 상승",
-        "analysis": "달러인덱스가 0.1% 상승한 104.75를 기록한 가운데 원/달러 환율은 0.22% 오른 1,318.75원으로 마감했습니다. 미 FOMC 회의를 앞둔 경계감과 외국인의 달러선물 대규모 매수가 환율 상승 요인으로 작용했습니다.",
-        "watch": "12월 9일(수) 미국 FOMC 금리 결정과 12월 18일(금) 일본은행(BOJ) 금융정책결정회의가 주요 변수로 작용할 예정입니다.",
+        "headline": "FOMC 발표 앞두고 원/달러 및 엔/달러 환율 상승",
+        "analysis": "원/달러 환율은 1,318.94원(+0.55%)으로 상승했으며, 장 마감 기준 1,320.2원(+5.8원)을 기록했습니다. 달러인덱스가 104.77(+0.03%)로 강보합을 보이고 엔/달러 환율도 161.11엔(+0.49%)으로 오르는 등 주요 통화정책 이벤트를 앞두고 달러 선호 심리가 나타났습니다.",
+        "watch": "12월 9일(수) 미 FOMC 정례회의와 12월 18일(금) 일본은행(BOJ) 금융정책결정회의에 따른 통화별 향방을 모니터링해야 합니다.",
         "textBy": "ai"
       },
       {
@@ -604,30 +632,30 @@
             "key": "GOLD",
             "name": "금",
             "priceStr": "3,781.1",
-            "changePct": -0.1,
+            "changePct": -0.42,
             "unit": "달러"
           },
           {
             "key": "WTI",
             "name": "WTI 유가",
-            "priceStr": "82.33",
-            "changePct": 0.91,
+            "priceStr": "82.30",
+            "changePct": 0.01,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [
           {
-            "title": "'국제 금값 나흘째 상승'",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DT3VsQWtreGo0VE9vSllBYzhacUhPZnE3Mm84aGJmaF9mUjJRdmVDX2gwX2NhTjNENTdBM3h2dVJWM3FJQUxqVi1vaw?oc=5",
-            "press": "뉴스1",
-            "coverage": 10
+            "title": "숨 고른 국제 금값…국내 금시세는?",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LR1NmcFI2VV9ZeTFfNGVaVFI4MFlQR1oyNjcwM3cwb0R6VWJfLVFZRldVeElHd3FBRnc0aWRya0tSUjIzbkNFOTl4cHF6cFA0Q0ZxOA?oc=5",
+            "press": "이투데이",
+            "coverage": 7
           }
         ],
         "level": "주목",
-        "headline": "국제유가 상승세 속 금 선물 가격 소폭 조정",
-        "analysis": "WTI 국제유가는 0.91% 상승한 82.33달러를 기록하며 강세를 나타냈습니다. 반면 국제 금 가격은 0.1% 소폭 하락한 3,781.1달러로 마감하며 원자재별로 상이한 흐름을 보였습니다.",
-        "watch": "미국 통화정책 발표에 따른 달러화 변동성과 국제유가의 추가 움직임을 점검할 필요가 있습니다.",
+        "headline": "국제 금값 숨고르기 하락, WTI 유가는 보합세 유지",
+        "analysis": "국제 금 선물 가격은 3,781.1달러(-0.42%)로 하락하며 숨고르기 흐름을 보였습니다. WTI 원유 가격은 82.30달러(+0.01%)로 변동폭이 제한되며 강보합세를 유지했습니다.",
+        "watch": "미 통화정책 결정과 달러화 향방이 원자재 가격에 미칠 영향을 지켜볼 필요가 있습니다.",
         "textBy": "ai"
       },
       {
@@ -637,24 +665,17 @@
           {
             "key": "BTC",
             "name": "비트코인",
-            "priceStr": "47,436",
-            "changePct": 0.07,
+            "priceStr": "47,524",
+            "changePct": 0.25,
             "unit": "달러"
           }
         ],
         "events": [],
-        "news": [
-          {
-            "title": "증시 상승에도 디지털자산은 약세⋯연준 금리 경계감",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWM0VHSUpGWHFGemZJUllpc19RTXBxQ0xyVVpNX1Z0aUFyekU3dGZfZ09Da24zQTVLVldIN3lGSzJaQWNGbVBlUmdCOWxJRWJjQTFxOExuYlU?oc=5",
-            "press": "블록미디어",
-            "coverage": 2
-          }
-        ],
+        "news": [],
         "level": "평이",
-        "headline": "연준 통화정책 경계감 속에 비트코인 보합세",
-        "analysis": "비트코인 가격은 47,436달러로 0.07% 소폭 상승하며 보합권에 머물렀습니다. 증시 상승세에도 불구하고 연준의 금리 결정을 앞둔 경계감이 작용하며 디지털자산 시장의 움직임이 제한되었습니다.",
-        "watch": "12월 9일(수) 미국 FOMC 결과가 디지털자산 등 위험자산 전반의 투자심리에 미칠 영향을 확인할 필요가 있습니다.",
+        "headline": "뚜렷한 신호 없음",
+        "analysis": "비트코인은 47,524달러(+0.25%)로 소폭 상승하며 제한된 범주 내에서 거래되었습니다.",
+        "watch": "주요국 통화정책 발표에 따른 위험자산 전반의 수급 변화 추이를 모니터링할 필요가 있습니다.",
         "textBy": "ai"
       }
     ],
@@ -663,7 +684,7 @@
         "title": "젠슨 황, 34조원 증여세 편법 회피…세금 살인행위 NYT",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrdjUyRnlIVFFQcHdsd3JEYUd5UUVkN1l6VTNXQ1d2Nk1lU1R3SUl5SG5FbmtUMzZsQ2x3YXdwcVBfTnJ2ZlJCcVhycVA4MGNrT2Zz0gFYQVVfeXFMTXRqMU80cGNRdEc3Q2xGRnZRUS1LbGhRRjNyMFdkd3J0VFhuUnVLc01uV1NRczFJbVlxVTIwNUlEMGhhSnZSZUNESWhOYTFlTnNPM1dtbFFIRQ?oc=5",
         "press": "SBS Biz",
-        "coverage": 13
+        "coverage": 14
       }
     ]
   }
