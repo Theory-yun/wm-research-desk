@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-09T23:41:00.392Z",
+  "updatedAt": "2026-12-10T10:19:29.321Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -122,13 +122,13 @@
     {
       "stars": "★★★★☆",
       "category": "대체투자·사모시장",
-      "title": "2경원 규모 미국 퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
-      "desc": "미국 대규모 퇴직연금 시장에서 가상화폐와 사모신용 투자의 문턱이 낮아지고 있습니다.",
+      "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
+      "desc": "미국 퇴직연금 시장에서 가상화폐와 사모신용의 투자 문턱이 낮아집니다.",
       "org": "연합뉴스",
       "date": "2026.12.10",
       "ts": 1796833288000,
       "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rSTVPUjZYRDIyRG5DcU05NFBrNW5SUXF6VU54QVdmMThIRzN1bkU4b2cwMzFCc2I0QTNHMXM4OWdYTEFyZ3g0SW96MFJ2Zkd2RWsteFZ1cm1kTzTSAWBBVV95cUxPdlZCcW42d3NjaU1VWDdRaURmdlNHX0FlZDFUVHZqRlVZQnE0RXNTVS1nNWhhdU9qSmZzOFNlaGpTVUdXU1FFbW1VTndpZkc0eXB2bGZnSGhCRHVYeDdDV3I?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92VkJxbjZ3c2NpTVVYN1FpRGZ2U0dfQWVkMVRUdmpGVVlCcTRFc1NVLWc1aGF1T2pKZnM4U2VoalNVR1dTUUVtbVVOd2lmRzR5cHZsZmdIaEJEdVh4N0NXctIBYEFVX3lxTE92VkJxbjZ3c2NpTVVYN1FpRGZ2U0dfQWVkMVRUdmpGVVlCcTRFc1NVLWc1aGF1T2pKZnM4U2VoalNVR1dTUUVtbVVOd2lmRzR5cHZsZmdIaEJEdVh4N0NXcg?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -142,6 +142,32 @@
       "ts": 1796807478000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VUTJDajY5bFJoc1psWlFTV1E0X1JjSFdEX2ROZDZ2WTYyRmUwaGxKanpOYmZzWFFhSHpRREJFMlVyZ1B3UmN4ZUdsUFl3UUdw?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "15년 운영한 회사, 가업상속공제 300억 불가능해진다",
+      "desc": "가업상속공제 300억 원 적용과 관련된 제도적 제약 사항을 다룹니다.",
+      "org": "중기이코노미",
+      "date": "2026.12.09",
+      "ts": 1796796300000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TWERnekMydmd1dDc5SFVVSHYtT3ItQ0dmcUhyTHZnZnVKSXdQVDg3cFpaVm5vT0tYLVZXWlVudnlOYU9vZk90eFNYcTlRb1BPR1lRc3UtVTNGNTJUUF9lX3VtaUd1d2d5R3c?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "승계·세무·신탁",
+      "title": "[전문가 칼럼] 가업승계 요건이 안 되는 법인, 우회승계 전략",
+      "desc": "가업승계 요건이 충족되지 않는 법인을 위한 우회승계 전략을 다룹니다.",
+      "org": "조세금융신문",
+      "date": "2026.12.09",
+      "ts": 1796780580000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VR3MxZk9BRkFJMlhBM2djYTVSZWVyM0lIZXV6Z05YZWpKcFdhUHlWSVViZXhLQzRRZjg5ZEdwdXdabTJKM2xTU3ZZaTFVU1BCMG1HMllva2xwOE1nUndETTFNMA?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -615,6 +641,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "평생 모은 부동산, 자녀에게 온전히 물려주려면",
+      "desc": "부동산 자산을 자녀에게 온전히 이전하기 위한 상속·증여 방안을 다룹니다.",
+      "org": "한국경제",
+      "date": "2026.12.01",
+      "ts": 1796076781000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DNXRzNjRtMUhHQmdPSmFCLWIyV3lGRlRuWGJxUXFrSVIxdmxaX0xrY2o5a3Jzd2NJaEwzQWRrTDQxYVY3QVdHd3RoQ2hOVEJUOHRJdXRPYkFfQQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
       "title": "CIO 투자 전망 2027 - 진전에 가격을 매길 수 있는가?",
       "desc": "최고투자책임자(CIO)들의 2027년 종합 자산배분 및 투자 전망입니다.",
@@ -859,45 +898,6 @@
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1UWVGRUtzaGVMbU9VVHEtam91V2JPVWN5enQ5VURKNS1jaEJybTZoWFpWdGdEY3FmQWFjQmszNHhFZ0twd0E?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★☆☆",
-      "category": "대체투자·사모시장",
-      "title": "증시 피하려 담은 금·비트코인도 하락…좁아진 대체투자 선택지",
-      "desc": "대체투자 자산의 가격 변동성과 선택지 축소에 대한 시장 동향이다.",
-      "org": "대한데일리",
-      "date": "2026.11.24",
-      "ts": 1795507457000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51X1pjakNLRUQ2Y01PZ2J6bWFpa3c1WGMzSVlySGgyeTVjRkhuNmRvZXRTN0tGOS1jNy1kR3FyNkNlVVQ1RXpmOEdsS1dMUWRKUENBckxtY1RXZFRDZXpydjRISGZKelZ5aThv?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "10억 집 물려받으면 상속세 9000만원 육박…중산층 속앓이",
-      "desc": "부동산 상속에 따른 세금 부담과 상속세 관련 이슈를 다루고 있습니다.",
-      "org": "동아일보",
-      "date": "2026.11.24",
-      "ts": 1795507200000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrMGRCMm41aHV2T3JVN3hkSXI0STZINHVBeWdKRDRNcnZDXy12dUN4QjZCUGlVa25rME5HcmVVSUJld1N3OTV6Y3VYeGc0X0g3ZEE0N29qdGF3NTItRDJ2bkNDaEgxZWJuUGtUUS1pM3JiNnV4UEHSAWZBVV95cUxQYzVZWjdCek5sNlZWaVRLUzdGaUxlbjZZUVQxdkwzZHhFRGNtdEtZbUxSR2d0UDcwM0VOTFItS3FENkl4NEhaekhqREgxNU1FdWthUzZSeVZnS2xxTl9ybjRTTW10RWc?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "전문가들, 가업승계 지원 공감.. 상장주식평가방법은 이견",
-      "desc": "가업승계 세제 개편 논의의 핵심 쟁점을 파악하여 고객의 승계 전략 수립에 도움을 줍니다.",
-      "org": "조세일보",
-      "date": "2026.11.23",
-      "ts": 1795428396000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43N3ppNkl5QmF2ckI1WjJmRm12RW5NSkhRLU5OTVE3RGpXMElNbWU5QzJpWTZrN01hTV94UVhNeExpbHpEb0xfZk5vWjNSMzVQb1VfeTE5NU9oOWtIN3lR?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.1-flash-lite)"
     }
   ]
 }
