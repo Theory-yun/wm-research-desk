@@ -1,6 +1,6 @@
 {
   "note": "캘린더 일정의 결과. 대부분 scripts/collect-calendar.mjs가 자동으로 채우며, method가 manual인 항목은 사람이 직접 입력한 것입니다. status가 final이면 다시 덮어쓰지 않습니다.",
-  "updatedAt": "2026-12-10T10:19:21.922Z",
+  "updatedAt": "2026-12-11T01:56:27.327Z",
   "results": {
     "2026-10-22|bok": {
       "status": "final",
@@ -262,6 +262,18 @@
       "sourceName": "BLS — Employment Situation",
       "sourceUrl": "https://www.bls.gov/ces/",
       "collectedAt": "2026-12-04T17:21:12.215Z"
+    },
+    "2026-12-10|cpi_us": {
+      "status": "final",
+      "headline": "헤드라인 CPI 전년비 +3.7% · 근원 CPI 전년비 +2.9%",
+      "details": [
+        "전월비(계절조정): 헤드라인 -0.1%, 근원 +0.2%",
+        "2026년 11월 지표 · BLS 공식 지수로 계산(발표 수치와 반올림 차이가 있을 수 있음)"
+      ],
+      "method": "official",
+      "sourceName": "BLS — Consumer Price Index",
+      "sourceUrl": "https://www.bls.gov/cpi/",
+      "collectedAt": "2026-12-11T01:56:27.327Z"
     }
   }
 }

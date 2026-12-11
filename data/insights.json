@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-10T10:19:29.321Z",
+  "updatedAt": "2026-12-11T01:56:34.364Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -121,14 +121,27 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "KKR, 2027년 전망서 자본지출보다 현금흐름 중시",
+      "desc": "KKR의 2027년 전망에서 자본지출보다 현금흐름을 중시해야 한다고 제시했습니다.",
+      "org": "Investing.com 한국어",
+      "date": "2026.12.11",
+      "ts": 1796917200000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PVDF2b0VBNlE4cWNFbVE0ZmpJTk5HVnRYZWpES3FNSmVLdG9EX0lFbS1YSngwdVZObTNITlZIRTBxblJ1dWtsYlpTRXFTWDFIbTVycWdlaVpSVUgta1cxQ181T3VtZUF4RHc?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "대체투자·사모시장",
       "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
-      "desc": "미국 퇴직연금 시장에서 가상화폐와 사모신용의 투자 문턱이 낮아집니다.",
+      "desc": "대규모 미국 퇴직연금에 가상화폐와 사모신용 투자의 문턱이 낮아집니다.",
       "org": "연합뉴스",
       "date": "2026.12.10",
       "ts": 1796833288000,
       "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92VkJxbjZ3c2NpTVVYN1FpRGZ2U0dfQWVkMVRUdmpGVVlCcTRFc1NVLWc1aGF1T2pKZnM4U2VoalNVR1dTUUVtbVVOd2lmRzR5cHZsZmdIaEJEdVh4N0NXctIBYEFVX3lxTE92VkJxbjZ3c2NpTVVYN1FpRGZ2U0dfQWVkMVRUdmpGVVlCcTRFc1NVLWc1aGF1T2pKZnM4U2VoalNVR1dTUUVtbVVOd2lmRzR5cHZsZmdIaEJEdVh4N0NXcg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rSTVPUjZYRDIyRG5DcU05NFBrNW5SUXF6VU54QVdmMThIRzN1bkU4b2cwMzFCc2I0QTNHMXM4OWdYTEFyZ3g0SW96MFJ2Zkd2RWsteFZ1cm1kTzTSAWBBVV95cUxPdlZCcW42d3NjaU1VWDdRaURmdlNHX0FlZDFUVHZqRlVZQnE0RXNTVS1nNWhhdU9qSmZzOFNlaGpTVUdXU1FFbW1VTndpZkc0eXB2bGZnSGhCRHVYeDdDV3I?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -159,6 +172,19 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "상증세법, 신문사는 공제 제외… 승계 앞둔 매체들 타격 입나",
+      "desc": "상증세법상 신문사가 공제에서 제외되면서 승계를 앞둔 매체들에 영향이 예상됩니다.",
+      "org": "한국기자협회",
+      "date": "2026.12.09",
+      "ts": 1796792414000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxVFBraWRoRGRZR2R1RkNWSmtfMzNnU29xbGxDYkVZUGtJWnRiTkhTeTJQMEUzc1A4RVViMFJmZm5Lb1FPMURlSEtDUjB5a09JZ1ZFVFYxSHhiLXJNQUJyX013?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★★",
       "category": "승계·세무·신탁",
       "title": "[전문가 칼럼] 가업승계 요건이 안 되는 법인, 우회승계 전략",
@@ -181,6 +207,19 @@
       "ts": 1796742670000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtX2cwcFA5Q1ZlbFlUbzA0dlpfQzBZWmd3Sm1RZnVGclpoT3NGeEZwVVhXWS0zYzQ2RmNpc1Nna1lYcEdRVklrYm1jSG5ZYXVZ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "국내 부자·웰스 리포트",
+      "title": "2026년 한국 부자보고서 뜯어보니…10억 이상 부자 이만큼 늘었다",
+      "desc": "KB금융의 '2026 한국 부자 보고서'를 통해 10억 이상 부자의 증가 추이를 확인할 수 있습니다.",
+      "org": "네이버 프리미엄콘텐츠",
+      "date": "2026.12.08",
+      "ts": 1796720460000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDJvTElxb0VhMWNNVnVCVHBiczFlQ2tmd2JJZGpFSzJPV3RJVHdrd0dfR1lPNHJsdndfQlNmc2ZFWGdRa1B1dDcxQjBhZURteW5OQWkxaEdxTjd1azhJTzRUYVRPY3kxZWlxbnRNUWtxeUNFa01RT0YtUDh1V3haN3d0bzBfUQ?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -858,45 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkVVSWVMeDRDbmtIQWd4WDNVVHZZbERKLVFzNnpNcEpsRzRxbE5kZWFibU9MaWg4MzNMUGNJZExaLTBrQW1oUzZaQk5xa2czZkcxXzRjVENJcWxCNFhjMUhhcHFtMTU5OFhJeTdZNWZQWmc1UGFlTXJ6NjByM182d21oTmYzYlJEMzRLRFctb2dnZjVKLS1GczJYSG9NWnAySlRzQmh5emo?oc=5",
       "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "대체투자·사모시장",
-      "title": "JP모건이 내년 채권·사모신용을 더욱 낙관하는 이유",
-      "desc": "글로벌 투자은행의 시장 분석을 통해 대체투자 내 사모신용 자산의 비중 확대 근거를 제시합니다.",
-      "org": "KB Think",
-      "date": "2026.11.25",
-      "ts": 1795566935000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NaFNmUDh5eDgydnUyM2pNS3U2OThKNVVkWkpCVV8yX0tLZjBhQ1E3TGlpaUpfZVR5RXpIUm81M2N0UTZqclFubjZldWdEcUNleWwza1RyQjlyQ0txT0xkdGEwUHMzNTMyaVp6aHA5X0djQQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.1-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "집 물려줄 때 세금 2억이라고? 60대 상속세 개편, 배우자공제 조건 계산해봤더니",
-      "desc": "60대 상속세 개편과 배우자공제 조건에 따른 세금 계산 사례를 다룬 세법 및 상속 제도 관련 내용입니다.",
-      "org": "Daum",
-      "date": "2026.11.25",
-      "ts": 1795565685000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBYd0tCd2ZOYTBwTTlVZkRqVnNjd3ktN3oycG9qbllMRVNQX29QSEtIYW9mZzIxQUdBa3lpWUxHRmpVc2xrLVE?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "대체투자·사모시장",
-      "title": "현대해상, 대체투자 평가손실 1400억…대응카드는 '대출형 자산'",
-      "desc": "현대해상의 대체투자 평가손실 규모와 이에 대한 대응 카드로 대출형 자산을 활용한다는 시장 동향입니다.",
-      "org": "Daum",
-      "date": "2026.11.24",
-      "ts": 1795508743000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1UWVGRUtzaGVMbU9VVHEtam91V2JPVWN5enQ5VURKNS1jaEJybTZoWFpWdGdEY3FmQWFjQmszNHhFZ0twd0E?oc=5",
-      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
