@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-11T01:56:34.364Z",
+  "updatedAt": "2026-12-11T11:31:33.018Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -122,6 +122,32 @@
     {
       "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
+      "title": "AI 쏠림 피할 곳 '한국·일본'…골드만삭스의 내년 아시아 투자전략",
+      "desc": "골드만삭스가 AI 쏠림 현상을 피할 수 있는 지역으로 한국과 일본을 꼽은 아시아 투자전략입니다.",
+      "org": "m.edaily.co.kr",
+      "date": "2026.12.11",
+      "ts": 1796973603000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEt0a3E2N1Q4VU1QTXRpRzU3c1hHemJYbE5Ga1J0dms4Y2ptWDk4MHdnaWJDZ2gwZ01wWFZKcncyTlZkdG1XMDVvYVlKU1J3NGxmbUptcFIzalNvNDIxMEFSV3Q3dGlOZ2hHWXJqVU1KbUZvZ2oySGZyWDBZWXZDUg?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "승계·세무·신탁",
+      "title": "비상장주식 200억원 자녀 증여...증여세 56억원까지 차이 난다",
+      "desc": "비상장주식 증여 시 방식에 따라 증여세가 수십억 원까지 차이가 날 수 있음을 보여줍니다.",
+      "org": "중기이코노미",
+      "date": "2026.12.11",
+      "ts": 1796973158000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52eElOYlpNa3huZnQxRlV0YkRVY0RvNHdyaFpxZnp3QUN2ZXN1akU0Rktvd2pVRHVjVEFKWmFicFVqZHVEMm9hNjJITGJ1NDdGbnRUVGxnV3kyMEloZDR2ZE1fNWNwTDhqNXc?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
       "title": "KKR, 2027년 전망서 자본지출보다 현금흐름 중시",
       "desc": "KKR의 2027년 전망에서 자본지출보다 현금흐름을 중시해야 한다고 제시했습니다.",
       "org": "Investing.com 한국어",
@@ -168,6 +194,19 @@
       "ts": 1796796300000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TWERnekMydmd1dDc5SFVVSHYtT3ItQ0dmcUhyTHZnZnVKSXdQVDg3cFpaVm5vT0tYLVZXWlVudnlOYU9vZk90eFNYcTlRb1BPR1lRc3UtVTNGNTJUUF9lX3VtaUd1d2d5R3c?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "2경원 규모 美퇴직연금, 대체투자 자유로워진다",
+      "desc": "2경 원 규모의 미국 퇴직연금에서 대체투자 진입 문턱이 낮아지는 규제 변화를 다룹니다.",
+      "org": "매일경제",
+      "date": "2026.12.09",
+      "ts": 1796795652000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rTkJzWDhzMFlLcTNvd1RUbFpYNHdEdkt6OGpuem0zaEpoWjRCY2VPcEczS3FUdmlLWUV4M2hZbmJPMXpRaXBVekw5Yk1MOGRzV2c?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -538,6 +577,19 @@
     {
       "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
+      "title": "2027년 보험 투자 전망: 수익률 추구에서 선별적 접근으로 (인베스코)",
+      "desc": "인베스코가 제시한 2027년 기관 및 자산가들의 선별적인 투자 전략 전망입니다.",
+      "org": "Invesco",
+      "date": "2026.12.02",
+      "ts": 1796198400000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdVYzVUxNM0F6alFKa0MwUzIwTkJxSk45QnpKX2JNRnduYzVUaldkQmtfNzhZYllMNXpSWWFkbUVJNlZzamdOUU5YbmhkLUZRZFcyM1hCeWVYM29ua0ZrNndiZWxpdlBpaXhLV3pRSmc1NnU0R1BXdzBIU1N4aUxKRWd6X0Q5aW4wOGFOdk5sclV6OEdCdVduR1oxSmtXTW0tNnc?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
       "title": "2027년 경제 및 시장 전망 - 피델리티 인베스트먼트",
       "desc": "피델리티 인베스트먼트가 향후 경제 상황과 시장 전망을 담은 리포트를 발표했습니다.",
       "org": "Fidelity Investments",
@@ -845,58 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HNHZEY3RiMEVZSFBuOTY4SWpYYW1ESVJhWDh5OVFkRTZRTW10NVRSRlhaRkp6VjdrRWpQdWRmVG1PUW9GbjlNdThTb3dRMHMwRFVjdlFPb3BmTXkzRHdyOEFNcw?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "NH아문디자산운용, 글로벌 투자 콘퍼런스 개최…내년 자산배분 전략 논의",
-      "desc": "글로벌 투자 콘퍼런스에서 논의된 내년 자산배분 전략을 확인할 수 있습니다.",
-      "org": "Chosunbiz",
-      "date": "2026.11.26",
-      "ts": 1795656240000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDFBNDdjRkxtdVVnSnZPYWFGZlNPVG9pOUtBWnY3Z1E3X3lubUhHV3JObnZjYTgyakV5enFfclRtNjNqOXZoOTJRUFhvSWc1dXhLeEJEbjBVVjBDMnV3YnVIdUNhU05XdU9qX0RVQmZvdzRvcGpNZ1k4eGItYS1renFnb0pvVkRq0gGcAUFVX3lxTE56RzVnYjdOaEFqMUhXTjI0NnlDWF9tbDd6MS01eVpQVzFuLWZqT1hiQXJ0cWdxVkR1Xzlmdkk2SE0xZVRGUUFrV1pSMC1yZFBOTWpLNnNaMk5PSHNWVDN1NkJITm56aG1jY1Q1aGlTLTh0WFFLQzdjMV8tbTBONW54WUV2aWk5NWtGaWZ3TDR6NmZLRjBIOXZZMU1CTQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "AI 투자 사이클·증시 고평가 …NH아문디운용이 바라본 내년 전망은",
-      "desc": "AI 투자 사이클과 증시 고평가에 초점을 맞춘 자산배분 전망입니다.",
-      "org": "뉴스핌",
-      "date": "2026.11.26",
-      "ts": 1795652160000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iV0VBNjZJZGRBc1BNZ0JHNUF0bWFHT1FKblAtOXNObnBKY2dlVWR6R1pRc1JrVVk0eDhmS282SWZQS3JyamVGM3E2QXVVS2NvRGRScjd5bzMxLU91?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-flash-lite-latest)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "‘누더기 법안’ 될 가업상속공제",
-      "desc": "가업상속공제 법안 개정 및 제도 변화에 대한 내용을 다룹니다.",
-      "org": "중앙일보",
-      "date": "2026.11.25",
-      "ts": 1795593600000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54cDhNOFVDcTdncmFKNUh5cG5xamF4NmZQb2RvVHNKTnZ1RDJVTEh4bFhQSmFjXzZ5SFZPZmZnY29qcUN6M2hGdGN4WlpVc2dVYzFvb0dR?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "케이맨 제도에서 패밀리오피스를 견인하는 국제 세무 압박",
-      "desc": "국제적인 세무 압박이 케이맨 제도의 패밀리오피스 설립에 영향을 미치고 있다는 분석입니다.",
-      "org": "Cayman Compass",
-      "date": "2026.11.25",
-      "ts": 1795593600000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkVVSWVMeDRDbmtIQWd4WDNVVHZZbERKLVFzNnpNcEpsRzRxbE5kZWFibU9MaWg4MzNMUGNJZExaLTBrQW1oUzZaQk5xa2czZkcxXzRjVENJcWxCNFhjMUhhcHFtMTU5OFhJeTdZNWZQWmc1UGFlTXJ6NjByM182d21oTmYzYlJEMzRLRFctb2dnZjVKLS1GczJYSG9NWnAySlRzQmh5emo?oc=5",
-      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
