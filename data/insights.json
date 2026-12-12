@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-11T11:31:33.018Z",
+  "updatedAt": "2026-12-12T01:51:40.443Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -121,6 +121,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "60대 창업주 \"저평가된 회사 주식, 자녀에게 미리 증여할까요\"",
+      "desc": "저평가된 회사 주식의 자녀 사전 증여에 대한 세무적 고민을 다루고 있습니다.",
+      "org": "파이낸셜뉴스",
+      "date": "2026.12.12",
+      "ts": 1797030000000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40X2hycEk2ZnVxSWwxX1Q1OXBIQnJDRmJ3anJSdW1OckI0cHI5TXZ2ZEVmeUZXbkE4WkppdFF1cndob1laOVJQMjczZElfNnlyTTVaVE44ZG9TUQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
       "title": "AI 쏠림 피할 곳 '한국·일본'…골드만삭스의 내년 아시아 투자전략",
       "desc": "골드만삭스가 AI 쏠림 현상을 피할 수 있는 지역으로 한국과 일본을 꼽은 아시아 투자전략입니다.",
@@ -160,6 +173,32 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "부유한 가문들이 사모펀드를 우회하여 직접 더 많은 거래를 수행하고 있다",
+      "desc": "고액자산가 가문들이 사모펀드를 거치지 않고 직접 투자 거래를 늘리고 있습니다.",
+      "org": "Bloomberg",
+      "date": "2026.12.10",
+      "ts": 1796904015000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa1NGamd0b0d4RW9pTm9qemJFdG1NSU9Od01DT2t3Rlhac0puTlY0T05ENzhLNEJ1a1RDXzVWeHlZOFVXZmhlVE9idlRfY0p4NzRGdVVVSHNZSFNtcGtQOTZpOElpeWtudHZMZ01jbXd0Mk9yb0tjTGdIRDdHLTRmN1FUbjN4WWp6R3h6WmhGcjBLUW9feWNhMUFQczQwNVc4ZGpOdUUzZGhqSVE2VTg4am03eXFVVmdOcGxoRFB1U1E2UVJMdkM0TnVB?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "누빈운용 “내년 부동산 투자 적기…AI 2차 수혜 분야 주목”",
+      "desc": "누빈운용이 내년 부동산 투자가 적기이며 AI 2차 수혜 분야에 주목해야 한다고 밝혔습니다.",
+      "org": "한국경제",
+      "date": "2026.12.10",
+      "ts": 1796882608000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45ZGpsRXQ4bVV5UVRHLXBEQ3k2TWZjZjJGVWs5M1VvZ25oVTBWbmdhMDFmNklGQnU2b0Y3RTNTbWFkVnozUURmTE5qOUtxaEphaUpMUlotMUlhUQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "대체투자·사모시장",
       "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
       "desc": "대규모 미국 퇴직연금에 가상화폐와 사모신용 투자의 문턱이 낮아집니다.",
@@ -169,6 +208,19 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rSTVPUjZYRDIyRG5DcU05NFBrNW5SUXF6VU54QVdmMThIRzN1bkU4b2cwMzFCc2I0QTNHMXM4OWdYTEFyZ3g0SW96MFJ2Zkd2RWsteFZ1cm1kTzTSAWBBVV95cUxPdlZCcW42d3NjaU1VWDdRaURmdlNHX0FlZDFUVHZqRlVZQnE0RXNTVS1nNWhhdU9qSmZzOFNlaGpTVUdXU1FFbW1VTndpZkc0eXB2bGZnSGhCRHVYeDdDV3I?oc=5",
       "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "자산배분·시장 전망",
+      "title": "투자자들이 2027년 포트폴리오에서 '균형'을 추구해야 하는 이유",
+      "desc": "골드만삭스가 2027년 포트폴리오 구성 시 균형의 필요성을 강조했습니다.",
+      "org": "Goldman Sachs",
+      "date": "2026.12.10",
+      "ts": 1796832260000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWEhQVUpNMlVkTG44X2k2VEg0ZXBlQ1d1UWZ1bENUOFZIWHJWVlk3WHd1NmhvX0w1ejVINGhxcl8tWU1YaHJTWW5wZDJPc1NyQ2lsd3kwVDc3SFU3cEtQSExHZVZVYkNBUGs4alNnWHFCemZHcXhDOWRUbnJnT1poT0VWM0o4QWJTbTNxcUIzcDhCVDFCMHlfNlV4OUFfZ1VHdDhFUDVyRU43Y0s0YjQ5Y3J3?oc=5",
+      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
@@ -252,6 +304,19 @@
     {
       "stars": "★★★★★",
       "category": "국내 부자·웰스 리포트",
+      "title": "KB금융, '2026 한국 부자 보고서' 발간···\"부자는 어떻게 자산 관리할까?\"",
+      "desc": "KB금융이 한국 부자들의 자산관리와 투자 생각을 담은 2026 한국 부자 보고서를 발간했습니다.",
+      "org": "글로벌E",
+      "date": "2026.12.08",
+      "ts": 1796721468000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZQWtBcFZWMGhRb3E5R3BiUkZKT01oT1FRc21PU1Q1RzhzRWtoZ01mZHpFZFBzc3F1MFp0bEoxSlRXcTFLTUhKOHNZeVFrUzhpdUxkckVCb0VMU3dEQThPLXdzdEFQY0duSVIw?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "국내 부자·웰스 리포트",
       "title": "2026년 한국 부자보고서 뜯어보니…10억 이상 부자 이만큼 늘었다",
       "desc": "KB금융의 '2026 한국 부자 보고서'를 통해 10억 이상 부자의 증가 추이를 확인할 수 있습니다.",
       "org": "네이버 프리미엄콘텐츠",
@@ -272,19 +337,6 @@
       "ts": 1796630100000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53QVVpR3pMbkRPbTVuZTc3NDhrRUR5dTRleHZIV0hTUnVPcTk0TWFOYmlRLXU5Z29TSEVkSkJNSW4wOU9YMTI0eTJ2TmFrb3R4LUd6UHhveXlRNkRTU0RySTFQcVNlVF9o0gFuQVVfeXFMUEdqeTQySjRzMFBXcmF3Ums0aXdJRENBdF9LZEp6NXhXSnkteXZsaTV3WWNicWU3d29WSlVRVDhqYk4wa1hsTFo3NjRiTEpwaWhjTWFIc3BjR3YyY1FqNXZ2Wmo5T2Fubml3WUFTeHc?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "국내 부자·웰스 리포트",
-      "title": "KB금융, '2026 한국 부자 보고서' 발간…한국 부자 54만 5000명 돌파",
-      "desc": "국내 초고액자산가 규모 및 자산관리 트렌드를 파악할 수 있는 최신 통계 보고서입니다.",
-      "org": "일간투데이",
-      "date": "2026.12.07",
-      "ts": 1796605717000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZVTd3YlROcUZ6TmJBSUFKLU93Sjc0NjQwS2duR3FZZzJVV1RvZjV4MkZNelN3cUxaV2NJTHRyUWJkT2NkSkNYYUdrckxjUGZxaUF6dkxTTzhpbGdlR1hVYjBQdHpWek1SeWJV?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -844,58 +896,6 @@
       "ts": 1796004000000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlNDdVV1h6VHY1R3QxbnhEWGYtc0ZuV0xfM192cDBvZThHQkNaWEx5T25yQlk2TUJfU2cyM2tILWExVlpvWFlydmREYmFxZm0ydGhQWXR3YldOQlk4Z0hpSVd5OXJ1MXdGYlF5Y3RIVGhpVWF2QjZ0RXkxdHlPcWc?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "승계·세무·신탁",
-      "title": "머스크·젠슨 황도 영향권…美 민주당, 신탁 통한 상속세 회피 차단 추진",
-      "desc": "미국 민주당이 신탁을 활용한 상속세 회피를 차단하는 입법을 추진하여 관련 과세 제도 변화를 예고합니다.",
-      "org": "Chosunbiz",
-      "date": "2026.11.30",
-      "ts": 1796003040000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUZOMGpwY0xZU2duTDlWbDRvdUZNQ3pGSjFMbXRRMzlqWi11UmFGZzNpRDJFQnpPelA2cEtaYVFYSWhTZ2M2d1hvWkpIdlkyYXd6UjY5WXlRX01GTllCTVl5QUpsZ3VodW9BZ25SZXlnb1BmUnFIdU4zRkNQWVIxYzR6Ym9rZzFmSnlDeFlwYXVlVmxDc2EtemFhbVVQQdIBsgFBVV95cUxPcy1RdlNMc0xHY2pqaTVoNGltdW9TR2haUXgtWG13SVJ3X050NEgtbFQzZnJPc0lRNjBnQmNaYkl1UGxLVXFabWJDc2FMNmc1Z09HTi1WOXZQd2FWQk0yM29IVkFKQ3JrMHNnNXd0b2lPM1o4V3NBSUJTSWZ1NUY5aFZqVFdmM1ZQaVg2V1pHdlFuV0I1N0Q4eWRQbDJkb29nQUtGRGM0MlhUWE1sOXVPS0ZB?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-flash-lite-latest)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "주식 더 담고 현금 줄여라… 자산배분 키워드는 '한국·미국·인프라'[2027년 대전망]",
-      "desc": "2027년 대전망에 따른 자산배분 키워드로 주식을 더 담고 현금을 줄이며 한국, 미국, 인프라를 주목하라는 전망입니다.",
-      "org": "한국경제",
-      "date": "2026.11.28",
-      "ts": 1795824012000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4TUd2OFFvZXk3RUNYa1NRN1dGLXcxTXZjWmlvNFdZNlN1cVNiMTdaMFVTbml5ZkxqT2F0cS1Fd3d0YnFzdl8yZU9EdEFjV2tRVGhhX215cjlKUQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★☆☆",
-      "category": "대체투자·사모시장",
-      "title": "토큰화, 기관 거래부터 확산…채권·사모펀드 개인투자 문턱 낮아질 수도",
-      "desc": "채권 및 사모펀드 등의 토큰화를 통한 투자 문턱 변화 가능성을 다룹니다.",
-      "org": "뉴시안",
-      "date": "2026.11.27",
-      "ts": 1795768793000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iSXlLUEswVkx6c3p6VEV1Y0RyVWc5OVhBVjdTZ2JqcHkzaU1lZ0tIV2xKQUkxWDFPemxSRVBhSFN6T3B5MmNEWnZOSy1oaE82YmtmMEZtckg4RnVweTZXdzJhQ1hzYjRsR0hqSA?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "승계·세무·신탁",
-      "title": "증여특례로 넘긴 주식, 상속 때 끝난 게 아니다",
-      "desc": "증여특례를 통해 이전한 주식이 상속 시점에 미치는 세무적 영향에 대한 전문가 칼럼입니다.",
-      "org": "조세금융신문",
-      "date": "2026.11.26",
-      "ts": 1795671204000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HNHZEY3RiMEVZSFBuOTY4SWpYYW1ESVJhWDh5OVFkRTZRTW10NVRSRlhaRkp6VjdrRWpQdWRmVG1PUW9GbjlNdThTb3dRMHMwRFVjdlFPb3BmTXkzRHdyOEFNcw?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
