@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-12T01:51:40.443Z",
+  "updatedAt": "2026-12-12T11:49:17.391Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -173,6 +173,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "홍콩, 펀드·패밀리 오피스에 대한 암호화폐 세제 혜택 통과",
+      "desc": "홍콩이 펀드와 패밀리 오피스를 대상으로 한 암호화폐 세제 혜택을 통과시켰습니다.",
+      "org": "CoinMarketCap",
+      "date": "2026.12.10",
+      "ts": 1796913900000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObU52RDNLcmt4eTV0amdiNEI0R0RaWlN5RzJhajk4b1ZFQWxKVjhlSmdJTGo3V2ZxSUhtWWF4Nk9FUHJ4X1luUFdmdWRld19XdFc4bk4xWU5vdWlqLTRCVHdhMDZvQ0V4SHpmV1RGZTBudGFNNGZISkNQMS1wck1iWFJyTVc2alZsaElNblhqVEtQMWluVWNQRzZpbjJ0ZkVma0F5R0pNQmx1N1Y3?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "글로벌 F/O 동향",
       "title": "부유한 가문들이 사모펀드를 우회하여 직접 더 많은 거래를 수행하고 있다",
       "desc": "고액자산가 가문들이 사모펀드를 거치지 않고 직접 투자 거래를 늘리고 있습니다.",
@@ -200,13 +213,13 @@
     {
       "stars": "★★★★☆",
       "category": "대체투자·사모시장",
-      "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
-      "desc": "대규모 미국 퇴직연금에 가상화폐와 사모신용 투자의 문턱이 낮아집니다.",
-      "org": "연합뉴스",
+      "title": "2경 원 규모 미국 퇴직 연금에 가상화폐·사모 신용 문턱 낮아져",
+      "desc": "미국 퇴직 연금에서 가상화폐와 사모 신용의 투자 문턱이 낮아졌습니다.",
+      "org": "YTN",
       "date": "2026.12.10",
-      "ts": 1796833288000,
+      "ts": 1796836620000,
       "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rSTVPUjZYRDIyRG5DcU05NFBrNW5SUXF6VU54QVdmMThIRzN1bkU4b2cwMzFCc2I0QTNHMXM4OWdYTEFyZ3g0SW96MFJ2Zkd2RWsteFZ1cm1kTzTSAWBBVV95cUxPdlZCcW42d3NjaU1VWDdRaURmdlNHX0FlZDFUVHZqRlVZQnE0RXNTVS1nNWhhdU9qSmZzOFNlaGpTVUdXU1FFbW1VTndpZkc0eXB2bGZnSGhCRHVYeDdDV3I?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGd2pJRXdJRjY4eThkVW82MmExXzRCVTBIbTRoMnM5V2pvRDdEN1A4eXJyOExSdmZ3SmlxSWFOUTJYbzRQamttOTEwZ1FDa3M0aWFlWnZOM256NXZ4eUE?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -221,19 +234,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWEhQVUpNMlVkTG44X2k2VEg0ZXBlQ1d1UWZ1bENUOFZIWHJWVlk3WHd1NmhvX0w1ejVINGhxcl8tWU1YaHJTWW5wZDJPc1NyQ2lsd3kwVDc3SFU3cEtQSExHZVZVYkNBUGs4alNnWHFCemZHcXhDOWRUbnJnT1poT0VWM0o4QWJTbTNxcUIzcDhCVDFCMHlfNlV4OUFfZ1VHdDhFUDVyRU43Y0s0YjQ5Y3J3?oc=5",
       "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "홍콩, 펀드·패밀리오피스 세제 혜택에 디지털자산 포함 추진",
-      "desc": "홍콩이 펀드와 패밀리오피스 세제 혜택 대상에 디지털자산을 포함하는 방안을 추진합니다.",
-      "org": "블루밍비트",
-      "date": "2026.12.09",
-      "ts": 1796807478000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VUTJDajY5bFJoc1psWlFTV1E0X1JjSFdEX2ROZDZ2WTYyRmUwaGxKanpOYmZzWFFhSHpRREJFMlVyZ1B3UmN4ZUdsUFl3UUdw?oc=5",
-      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
@@ -836,6 +836,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "머스크·젠슨 황도 영향권…美 민주당, 신탁 통한 상속세 회피 차단 추진",
+      "desc": "미국 민주당이 신탁을 통한 상속세 회피를 차단하는 입법을 추진하고 있습니다.",
+      "org": "Chosunbiz",
+      "date": "2026.11.30",
+      "ts": 1796025600000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUZOMGpwY0xZU2duTDlWbDRvdUZNQ3pGSjFMbXRRMzlqWi11UmFGZzNpRDJFQnpPelA2cEtaYVFYSWhTZ2M2d1hvWkpIdlkyYXd6UjY5WXlRX01GTllCTVl5QUpsZ3VodW9BZ25SZXlnb1BmUnFIdU4zRkNQWVIxYzR6Ym9rZzFmSnlDeFlwYXVlVmxDc2EtemFhbVVQQdIBsgFBVV95cUxPcy1RdlNMc0xHY2pqaTVoNGltdW9TR2haUXgtWG13SVJ3X050NEgtbFQzZnJPc0lRNjBnQmNaYkl1UGxLVXFabWJDc2FMNmc1Z09HTi1WOXZQd2FWQk0yM29IVkFKQ3JrMHNnNXd0b2lPM1o4V3NBSUJTSWZ1NUY5aFZqVFdmM1ZQaVg2V1pHdlFuV0I1N0Q4eWRQbDJkb29nQUtGRGM0MlhUWE1sOXVPS0ZB?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
       "title": "노던 트러스트의 2027년 자산 계획 전망, 가족 부채 관리 수요 변화 검토",
       "desc": "가족 자산 관리에 대한 요구 변화를 다룬 노던 트러스트의 2027년 자산 계획 전망 보고서입니다.",
@@ -883,19 +896,6 @@
       "ts": 1796008996000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBteUgwb1NmaFRMc1lLMS1PZU5zbkMzZ1JReVZnNEt6YUlCS0FfdDd5WVBmNHY0THU4WmRHWVZDZGRJMjNPV1JHWHc4cjNnRjJyYVhncGs2aHc?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "“국내 주식 덜고, 미국·채권으로 ‘잃을 때 덜 잃는’ 판 짜라”",
-      "desc": "국내 주식을 축소하고 미국과 채권 중심으로 포트폴리오를 조정하는 자산배분 전략을 제시합니다.",
-      "org": "economychosun.com",
-      "date": "2026.11.30",
-      "ts": 1796004000000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlNDdVV1h6VHY1R3QxbnhEWGYtc0ZuV0xfM192cDBvZThHQkNaWEx5T25yQlk2TUJfU2cyM2tILWExVlpvWFlydmREYmFxZm0ydGhQWXR3YldOQlk4Z0hpSVd5OXJ1MXdGYlF5Y3RIVGhpVWF2QjZ0RXkxdHlPcWc?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
