@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-13T00:29:28.624Z",
+  "updatedAt": "2026-12-13T09:35:43.409Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -850,6 +850,19 @@
     {
       "stars": "★★★★☆",
       "category": "승계·세무·신탁",
+      "title": "[기고] 부모 사망 전 현금 인출·가족 간 계좌이체… 상속세 신고 시 소명자료 확보 중요",
+      "desc": "상속세 신고 시 사전 현금 인출 및 가족 간 계좌이체에 대한 소명자료 확보의 중요성을 다뤘습니다.",
+      "org": "경상일보",
+      "date": "2026.11.30",
+      "ts": 1796025600000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MdUl0S2oxTFNMcHhSUFFlZUtBTXAtRmdnRHMwakl5eUFMZWFoQTBKZkRRSVE5UXdObHdaXzdSaXdmbTF0THZJMnoyYU5DMFpTMnZBSFczc2lHMkVyUEw5dkdJR1ZXM0VCQ3FCRg?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-flash-lite-latest)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
       "title": "머스크·젠슨 황도 영향권…美 민주당, 신탁 통한 상속세 회피 차단 추진",
       "desc": "미국 민주당이 신탁을 통한 상속세 회피를 차단하는 입법을 추진하고 있습니다.",
       "org": "Chosunbiz",
@@ -884,19 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UdGE0SEM4TXphbkdWcVlzQ1NJZ0RYdzNuemUyYmpPeVl6UVVMb2hSY0VpVnFDd01XaktqNWkxek5kS2JzWFVuYXphTzBVaTBzcXZKWWpoRzdfRGVMNWpXelJVbnI1MEYySExaVmdlajg5SkJ1SEpTQtIBeEFVX3lxTE42QTlQNGFlMnEtTU1Xbk1VU3FJLTZHYUxBR0VXeFZJZ25RdWJtRU5QaUhCZXN0d1JtQnFMVTJEZTZGd3FlTDM0SV9jbkZFbThVTG1yX2pKZGZDVWlYOUxUR1FTNWNBY3hEQkZfQ1A2T19yNUdJYndCTg?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "홍콩이 다세대 가문의 미래 지향적 구조화 패밀리오피스 설립을 지원하는 방법",
-      "desc": "다세대 가족을 위한 구조화된 패밀리오피스 설립 및 운영 동향을 다루고 있습니다.",
-      "org": "South China Morning Post",
-      "date": "2026.11.30",
-      "ts": 1796011213000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRzUzc250Z2lISldKUXlnT2xwdFU0WHdhRjM3RXQzSlg5Mkh5S1BCTzNvQmxNMWxRTzBDTDdUci1ua0YybVpqbjUtUWMtUWdlNHZ1bVVOYU5fTVZYYUs5TTRjYlI1WWlFaXI5c1V2LU9MMlUwMmQ4ZzgtMC10d1VTb1hpeUVjNTMzTXVnYUYyX2VfYmdkQ2VtRkpoRzItMlNFZ3Vka3VldmR6T19mdWcyc0h2YU9PbGxQUzZ1S3FjZHNyTm91VlJkU0FUWm04R1VMazhGakhla0pHclA2ZDJzMWd1bnpmbHNqajk3eEU3OFY3ZGpsNVYxbXJneXlIU2xIUXFmelIzWmhCSVRHZVE?oc=5",
-      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
