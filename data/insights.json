@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-12T11:49:17.391Z",
+  "updatedAt": "2026-12-13T00:29:28.624Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -155,6 +155,19 @@
       "ts": 1796973158000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52eElOYlpNa3huZnQxRlV0YkRVY0RvNHdyaFpxZnp3QUN2ZXN1akU0Rktvd2pVRHVjVEFKWmFicFVqZHVEMm9hNjJITGJ1NDdGbnRUVGxnV3kyMEloZDR2ZE1fNWNwTDhqNXc?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "KKR, 韓 증시 매력 높아졌지만…과거 투자수익률 기대 어려워",
+      "desc": "KK르는 한국 증시의 매력도가 높아졌으나 과거와 같은 투자수익률을 기대하기는 어렵다고 분석했습니다.",
+      "org": "글로벌이코노믹",
+      "date": "2026.12.11",
+      "ts": 1796965971000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjV2UHczZ0xxTVFYa25JbnJhN3k0Q08zR0dFbEVoUFJQNnhHNmRsNlpNU3ptLXZLODl6Y254VElhUnIwNWVFR3JTaG5GWV9XdTFfQm9lSnE0YlpWUHoxWndQWXNIVG5vc0xndFY2cnFsZ0NFMWNON3BXVV9SM1FrS1ZLM3g?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -884,19 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRzUzc250Z2lISldKUXlnT2xwdFU0WHdhRjM3RXQzSlg5Mkh5S1BCTzNvQmxNMWxRTzBDTDdUci1ua0YybVpqbjUtUWMtUWdlNHZ1bVVOYU5fTVZYYUs5TTRjYlI1WWlFaXI5c1V2LU9MMlUwMmQ4ZzgtMC10d1VTb1hpeUVjNTMzTXVnYUYyX2VfYmdkQ2VtRkpoRzItMlNFZ3Vka3VldmR6T19mdWcyc0h2YU9PbGxQUzZ1S3FjZHNyTm91VlJkU0FUWm04R1VMazhGakhla0pHclA2ZDJzMWd1bnpmbHNqajk3eEU3OFY3ZGpsNVYxbXJneXlIU2xIUXFmelIzWmhCSVRHZVE?oc=5",
       "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "승계·세무·신탁",
-      "title": "美민주, 억만장자 상속세 회피 '구멍' 막는다…머스크 등 정조준",
-      "desc": "미국의 신탁 등을 통한 상속세 회피 차단 관련 제도 변화 움직임입니다.",
-      "org": "뉴스1",
-      "date": "2026.11.30",
-      "ts": 1796008996000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBteUgwb1NmaFRMc1lLMS1PZU5zbkMzZ1JReVZnNEt6YUlCS0FfdDd5WVBmNHY0THU4WmRHWVZDZGRJMjNPV1JHWHc4cjNnRjJyYVhncGs2aHc?oc=5",
-      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
