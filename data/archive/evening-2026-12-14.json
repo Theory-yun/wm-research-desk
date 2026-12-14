@@ -1,0 +1,688 @@
+{
+  "edition": "EVENING",
+  "generatedAt": "2026-12-14T07:02:33.873Z",
+  "generatedAtKST": "2026.12.14 16:02",
+  "sourceStatus": {
+    "market": "ok",
+    "news": "ok",
+    "summary": "ai-gemini",
+    "summaryModel": "gemini-3.5-flash"
+  },
+  "market": [
+    {
+      "key": "KOSPI",
+      "name": "코스피",
+      "group": "domestic",
+      "priceStr": "5,131.24",
+      "diffStr": "▲ +66.92",
+      "changePct": 1.32,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.14 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-14T07:00:47.459Z"
+    },
+    {
+      "key": "KOSDAQ",
+      "name": "코스닥",
+      "group": "domestic",
+      "priceStr": "734.17",
+      "diffStr": "▲ +26.29",
+      "changePct": 3.71,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.14 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-14T07:00:47.459Z"
+    },
+    {
+      "key": "SP500",
+      "name": "S&P 500",
+      "group": "global",
+      "priceStr": "7,066.17",
+      "diffStr": "▲ +19.60",
+      "changePct": 0.28,
+      "asOfLocal": "현지 12.11 16:00 마감",
+      "asOfKst": "한국 12.12 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-14T07:00:47.459Z"
+    },
+    {
+      "key": "NASDAQ",
+      "name": "나스닥",
+      "group": "global",
+      "priceStr": "23,587.96",
+      "diffStr": "▲ +253.62",
+      "changePct": 1.09,
+      "asOfLocal": "현지 12.11 16:00 마감",
+      "asOfKst": "한국 12.12 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-14T07:00:47.459Z"
+    },
+    {
+      "key": "SOX",
+      "name": "필라델피아 반도체",
+      "group": "global",
+      "priceStr": "9,167.84",
+      "diffStr": "▲ +372.89",
+      "changePct": 4.24,
+      "asOfLocal": "현지 12.11 16:00 마감",
+      "asOfKst": "한국 12.12 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-14T07:00:47.459Z"
+    },
+    {
+      "key": "USDKRW",
+      "name": "원/달러 환율",
+      "group": "fx",
+      "priceStr": "1,320.27",
+      "diffStr": "▼ -5.64",
+      "changePct": -0.43,
+      "asOfLocal": "집계 기준 확인 중",
+      "asOfKst": "집계 기준 확인 중",
+      "stale": false,
+      "updatedAt": "2026-12-14T07:00:47.459Z"
+    }
+  ],
+  "extraMarket": [
+    {
+      "key": "US10Y",
+      "name": "미 10년물 금리",
+      "unit": "%",
+      "priceStr": "4.88",
+      "changePct": -0.93,
+      "diff": -0.046,
+      "chgStr": "-5bp",
+      "stale": false
+    },
+    {
+      "key": "US5Y",
+      "name": "미 5년물 금리",
+      "unit": "%",
+      "priceStr": "4.73",
+      "changePct": -0.86,
+      "diff": -0.041,
+      "chgStr": "-4bp",
+      "stale": false
+    },
+    {
+      "key": "DXY",
+      "name": "달러인덱스",
+      "unit": "",
+      "priceStr": "105.54",
+      "changePct": 0.03,
+      "diff": 0.033,
+      "stale": false
+    },
+    {
+      "key": "USDJPY",
+      "name": "엔/달러",
+      "unit": "엔",
+      "priceStr": "161.59",
+      "changePct": 0.02,
+      "diff": 0.029,
+      "stale": false
+    },
+    {
+      "key": "GOLD",
+      "name": "금",
+      "unit": "달러",
+      "priceStr": "3,729.3",
+      "changePct": -0.38,
+      "diff": -14.4,
+      "stale": false
+    },
+    {
+      "key": "WTI",
+      "name": "WTI 유가",
+      "unit": "달러",
+      "priceStr": "78.00",
+      "changePct": 1.04,
+      "diff": 0.8,
+      "stale": false
+    },
+    {
+      "key": "BTC",
+      "name": "비트코인",
+      "unit": "달러",
+      "priceStr": "47,421",
+      "changePct": -0.38,
+      "diff": -181,
+      "stale": false
+    }
+  ],
+  "issues": [
+    {
+      "cat": "증시/반도체",
+      "tag": "코스피 5,131.24 (+1.32%) · 필라델피아 반도체 (+4.24%)",
+      "title": "미 기술주·반도체 반등 온기에 코스피·코스닥 동반 상승 마감",
+      "desc": "12월 14일(월) 국내 증시는 직전 거래일 미국 필라델피아 반도체 지수의 4.24% 급등과 기술주 반등 영향으로 코스피가 1.32% 오른 5,131.24, 코스닥이 3.71% 상승한 734.17에 장을 마쳤습니다. 외환시장에서도 기술주 반등과 연말 달러 매도세가 이어지며 환율 안정에 기여했습니다."
+    },
+    {
+      "cat": "외환/매크로",
+      "tag": "원/달러 1,320.27원 (-0.43%) · 미 10년물 4.88%",
+      "title": "연말 달러 매도 및 미국 국채 금리 하락 속 원/달러 환율 내림세",
+      "desc": "원/달러 환율은 전 거래일 대비 5.64원 내린 1,320.27원에 마감했습니다. 미국 10년물 국채 금리가 4.88%로 5bp 하락하고 연말 달러 매도 물량이 유입되면서 외환시장의 원화 강세 흐름을 뒷받침했습니다."
+    },
+    {
+      "cat": "조세/세제",
+      "tag": "OECD 1위 · 거래세·상속세 편중",
+      "title": "한국 재산 관련 세수 비중 3년 연속 OECD 1위 기록",
+      "desc": "한국의 재산 관련 세수 비중이 3년 연속 OECD 회원국 중 가장 높은 수치를 기록했습니다. 자산의 보유 및 이전 단계에서 발생하는 거래세와 상속세 편중 현상이 뚜렷하게 나타나 자산가들의 세무 리스크 관리에 주요 변수로 부각되고 있습니다."
+    }
+  ],
+  "talkingPoint": "12월 14일(월) 코스피는 전 거래일 대비 66.92포인트(1.32%) 상승한 5,131.24에 마감했으며 코스닥 지수 역시 26.29포인트(3.71%) 오른 734.17로 장을 마쳤습니다. 서울 외환시장에서 원/달러 환율은 5.64원 내린 1,320.27원에 거래를 끝냈습니다. 직전 거래일인 12월 11일(금) 뉴욕증시는 나스닥이 1.09% 오른 23,587.96, S&P 500이 0.28% 상승한 7,066.17을 기록했고 필라델피아 반도체 지수는 4.24% 급등한 9,167.84로 마감했습니다.\n\n이번 국내 증시의 상승은 12월 11일(금) 뉴욕증시에서 보여준 미국 반도체주와 주요 기술주의 반등 온기가 국내 시장으로 전해진 점이 핵심 배경으로 작용했습니다. 미국 10년물 국채 금리가 4.88%로 5bp 하락하고 5년물 금리도 4.73%로 4bp 낮아지며 금리 부담이 완화되었고 연말 달러 매도세가 결합되어 환율 하락을 이끌었습니다. 다만 시장 내부적으로는 외국인이 하루 만에 1.8조 원을 순매도하는 등 수급 변동성이 관찰되었으며 AI 해킹 우려에 따른 보안주 강세처럼 개별 테마별 차별화 장세도 함께 나타났습니다.\n\n이번 주 시장은 12월 17일(목) 예정된 유럽중앙은행(ECB) 통화정책회의와 12월 18일(금) 일본은행(BOJ) 금융정책결정회의를 통해 주요국 통화정책 기조를 확인할 예정입니다. 아울러 12월 18일(금) 미국 증시의 분기 동시 만기일인 쿼드러플 위칭데이가 다가옴에 따라 대형 기술주 중심의 수급 변동성 확대 여부를 지켜볼 필요가 있습니다. 세제 면에서는 한국의 재산 관련 세수 비중이 3년 연속 OECD 1위를 차지하여 거래세와 상속세 부담 편중이 확인된 만큼 보유 자산의 평가 변화와 관련 법안 동향을 지속적으로 파악하는 것이 중요합니다.",
+  "topNews": [
+    {
+      "title": "코스피, 美반도체주 반등에 1.96%↑…5160선 회복",
+      "press": "뉴시안",
+      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103154",
+      "timestamp": 1797208703000,
+      "date": "2026.12.14 09:38",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 20,
+      "scope": "국내",
+      "outlets": [
+        "뉴시안",
+        "녹색경제신문",
+        "서울파이낸스",
+        "한국경제",
+        "업코리아",
+        "경북매일"
+      ],
+      "rssDate": "2026.12.14 09:38",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pNTNZbUFyVFMwMnhJVFljWnVWQmFWbXI0eTVxMTZUQkhEVkdEYTBUd2huOXY4STJ3SllibTRhZkV0bE9GYW15ZkhLZGp3aFVESTlKTE50QzNhUnEyTnNjNDFKR2ZXUk95YkZvag?oc=5",
+      "shortUrl": "https://is.gd/JHatkV"
+    },
+    {
+      "title": "한국 재산 관련 세수 비중 3년 연속 OECD 1위…거래세·상속세 편중 뚜렷",
+      "press": "와이드경제",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306351",
+      "timestamp": 1797225959000,
+      "date": "2026.12.14 14:25",
+      "tags": [
+        "TAX"
+      ],
+      "tagSource": "ai",
+      "coverage": 19,
+      "scope": "국내",
+      "outlets": [
+        "와이드경제",
+        "더나은미래",
+        "재경일보",
+        "이데일리",
+        "서울뉴스통신",
+        "한국경제"
+      ],
+      "rssDate": "2026.12.14 14:25",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zc3QwNVMxY3FMWEJGT2JJQmhqU05tQlNBSGpPeWVOT1BGQVpXSHVGLUhOM3RXYlpIbjNwRWkzVEpaSDY3dFg1MVAwcVJZVU1laTdYMVNuSnA5RmgyaUlsZndteFRDQlo5Ylpvcg?oc=5",
+      "shortUrl": "https://is.gd/KyO5qy"
+    },
+    {
+      "title": "외국인들 하루 만에 1.8조 던졌다…삼전닉스 '운명의 한 주'",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121479317",
+      "timestamp": 1797206400000,
+      "date": "2026.12.14 09:00",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 5,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "파이낸셜뉴스",
+        "이투데이",
+        "데일리25",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.14 10:38",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/KLJNHU"
+    },
+    {
+      "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주…2조4350억원 규모",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/realestate/12233698",
+      "timestamp": 1797231334000,
+      "date": "2026.12.14 15:55",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 4,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "연합뉴스",
+        "우먼컨슈머",
+        "한국경제"
+      ],
+      "rssDate": "2026.12.14 15:55",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/vAyzDm"
+    },
+    {
+      "title": "대신자산신탁, 문래두산아파트 재건축 추진위와 MOU",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214044700008",
+      "timestamp": 1797209198000,
+      "date": "2026.12.14 09:46",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "한국경제",
+        "디벨로퍼뉴스"
+      ],
+      "rssDate": "2026.12.14 09:46",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/ns1nAb"
+    },
+    {
+      "title": "LX하우시스, 단열 성능 높이고 두께 줄인 PF단열재 출시",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/202612147772i",
+      "timestamp": 1797206400000,
+      "date": "2026.12.14 09:00",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "연합뉴스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.14 10:08",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/eofbUq"
+    },
+    {
+      "title": "국제유가 급락에 날개 단 항공주…대한항공 7%·제주항공 11% 급등",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/202612148211i",
+      "timestamp": 1797206400000,
+      "date": "2026.12.14 09:00",
+      "tags": [
+        "증시",
+        "원자재"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "한국경제"
+      ],
+      "rssDate": "2026.12.14 11:50",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/6vkj8c"
+    },
+    {
+      "title": "가구 느는 익산, 2035년 장기 주택 공급 '시동'",
+      "press": "익산열린신문",
+      "url": "https://www.iksanopennews.com/news/articleView.html?idxno=600094",
+      "timestamp": 1797217372000,
+      "date": "2026.12.14 12:02",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "익산열린신문",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.14 12:02",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnMUNES1hrSDlleTcxa2JKWnhhV19pZmhraXhqSk02dEp1S0Y0OWtDZDlxdlhHQ3djbHVzMjczSDlsaDN3ZnV4ZG5wRld1UFI4WXV6Mm50WklXTUhYRzRDUVpwMWY2akUzU21SX2h2cFJNZw?oc=5",
+      "shortUrl": "https://is.gd/RhsHPc"
+    }
+  ],
+  "assetChecks": {
+    "framework": "assets",
+    "generatedAt": "2026-12-14T07:02:33.873Z",
+    "model": "gemini-3.5-flash",
+    "cards": [
+      {
+        "key": "kr_equity",
+        "name": "국내 주식",
+        "market": [
+          {
+            "key": "KOSPI",
+            "name": "코스피",
+            "priceStr": "5,131.24",
+            "changePct": 1.32,
+            "unit": ""
+          },
+          {
+            "key": "KOSDAQ",
+            "name": "코스닥",
+            "priceStr": "734.17",
+            "changePct": 3.71,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-25",
+            "kind": "kr_holiday",
+            "dday": 11,
+            "label": "국내 증시 휴장일",
+            "when": "12/25(금)"
+          }
+        ],
+        "news": [
+          {
+            "title": "코스피, 美반도체주 반등에 1.96%↑…5160선 회복",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pNTNZbUFyVFMwMnhJVFljWnVWQmFWbXI0eTVxMTZUQkhEVkdEYTBUd2huOXY4STJ3SllibTRhZkV0bE9GYW15ZkhLZGp3aFVESTlKTE50QzNhUnEyTnNjNDFKR2ZXUk95YkZvag?oc=5",
+            "press": "뉴시안",
+            "coverage": 20
+          },
+          {
+            "title": "외국인들 하루 만에 1.8조 던졌다…삼전닉스 '운명의 한 주'",
+            "url": "https://www.hankyung.com/article/2026121479317",
+            "press": "한국경제",
+            "coverage": 5
+          },
+          {
+            "title": "국제유가 급락에 날개 단 항공주…대한항공 7%·제주항공 11% 급등",
+            "url": "https://www.hankyung.com/article/202612148211i",
+            "press": "한국경제",
+            "coverage": 2
+          },
+          {
+            "title": "[특징주] AI 해킹 우려에 보안주 강세 마감…일부 상한가(종합)",
+            "url": "https://www.yna.co.kr/view/AKR20261214063651008",
+            "press": "연합뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "변동 큼",
+        "headline": "美 반도체 반등에 국내 증시 상승, 외인은 순매도",
+        "analysis": "12월 14일(월) 코스피는 5,131.24(+1.32%), 코스닥은 734.17(+3.71%)로 상승 마감했습니다. 12월 11일(금) 미국 반도체주 반등 영향과 국제유가 급락에 따른 항공주(대한항공 7%, 제주항공 11%) 급등이 지수를 견인했습니다. 반면 외국인이 하루 만에 1.8조 원을 순매도하고 AI 해킹 우려로 보안주가 강세를 보이는 등 업종별 차별화가 나타났습니다.",
+        "watch": "12월 25일(금) 휴장일을 앞두고 대형 반도체주에 대한 외국인 수급 향방을 주시할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "us_equity",
+        "name": "해외 주식",
+        "market": [
+          {
+            "key": "SP500",
+            "name": "S&P 500",
+            "priceStr": "7,066.17",
+            "changePct": 0.28,
+            "unit": ""
+          },
+          {
+            "key": "NASDAQ",
+            "name": "나스닥",
+            "priceStr": "23,587.96",
+            "changePct": 1.09,
+            "unit": ""
+          },
+          {
+            "key": "SOX",
+            "name": "필라델피아 반도체",
+            "priceStr": "9,167.84",
+            "changePct": 4.24,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-18",
+            "kind": "us_quad",
+            "dday": 4,
+            "label": "미국 쿼드러플 위칭 (분기 동시만기)",
+            "when": "12/18(금)"
+          },
+          {
+            "date": "2026-12-24",
+            "kind": "us_early_close",
+            "dday": 10,
+            "label": "미국 증시 조기 폐장",
+            "when": "12/24(목)"
+          },
+          {
+            "date": "2026-12-25",
+            "kind": "us_holiday",
+            "dday": 11,
+            "label": "미국 증시 휴장일",
+            "when": "12/25(금)"
+          }
+        ],
+        "news": [],
+        "level": "변동 큼",
+        "headline": "필라델피아 반도체 지수 급등 속 나스닥 1.09% 상승",
+        "analysis": "12월 11일(금) 뉴욕증시는 필라델피아 반도체 지수가 9,167.84(+4.24%)로 급등하며 기술주 강세를 이끌었습니다. 이에 힘입어 나스닥은 23,587.96(+1.09%), S&P 500은 7,066.17(+0.28%)로 각각 상승 마감했습니다. 반도체 업종의 강력한 반등이 지수 전반의 투자심리를 개선시킨 것으로 분석됩니다.",
+        "watch": "12월 18일(금) 미국 쿼드러플 위칭(분기 동시만기)에 따른 시장 변동성 확대 여부를 확인할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "bonds",
+        "name": "채권·금리",
+        "market": [
+          {
+            "key": "US10Y",
+            "name": "미 10년물 금리",
+            "priceStr": "4.88",
+            "changePct": -0.93,
+            "unit": "%",
+            "chgStr": "-5bp"
+          },
+          {
+            "key": "US5Y",
+            "name": "미 5년물 금리",
+            "priceStr": "4.73",
+            "changePct": -0.86,
+            "unit": "%",
+            "chgStr": "-4bp"
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-17",
+            "kind": "ecb",
+            "dday": 3,
+            "label": "유럽중앙은행(ECB) 통화정책회의",
+            "when": "12/17(목)"
+          },
+          {
+            "date": "2026-12-18",
+            "kind": "boj",
+            "dday": 4,
+            "label": "일본은행(BOJ) 금융정책결정회의",
+            "when": "12/18(금)"
+          }
+        ],
+        "news": [
+          {
+            "title": "공정위, 대형 건설사 9곳 동시 조사…담합·리베이트 의혹",
+            "url": "https://www.yna.co.kr/view/AKR20261214117600002",
+            "press": "연합뉴스",
+            "coverage": 2
+          },
+          {
+            "title": "현대건설, 불가리아 원전 추가 설계 계약",
+            "url": "https://www.hankyung.com/article/2026121367941",
+            "press": "한국경제",
+            "coverage": 2
+          },
+          {
+            "title": "LH 조직분리 신중론…이성훈 사장 “검토 덜 돼”",
+            "url": "https://www.mk.co.kr/news/realestate/12233626",
+            "press": "매일경제",
+            "coverage": 1
+          },
+          {
+            "title": "한은 \"정년 65세 상향 시 근로자·은퇴자 후생 늘고 국가부채 부담 줄어\"",
+            "url": "https://www.fnnews.com/news/202612141532283794",
+            "press": "파이낸셜뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "주목",
+        "headline": "미 국채 10년물 금리 4.88%로 하락하며 안정세",
+        "analysis": "12월 11일(금) 미 국채 10년물 금리는 4.88%(-5bp), 5년물 금리는 4.73%(-4bp)로 하락했습니다. 글로벌 금리 하락 안정세 속에서 국내에서는 한국은행이 정년 65세 상향 시 국가부채 부담 감소 효과를 발표하는 등 경제 구조적 변수가 논의되었습니다. 건설업계 조사 및 사업 계약 소식이 이어진 가운데 채권 시장은 진정세를 보였습니다.",
+        "watch": "12월 17일(목) 유럽중앙은행(ECB) 및 12월 18일(금) 일본은행(BOJ) 회의 결과에 주목할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "fx",
+        "name": "외환",
+        "market": [
+          {
+            "key": "USDKRW",
+            "name": "원/달러 환율",
+            "priceStr": "1,320.27",
+            "changePct": -0.43,
+            "unit": ""
+          },
+          {
+            "key": "DXY",
+            "name": "달러인덱스",
+            "priceStr": "105.54",
+            "changePct": 0.03,
+            "unit": ""
+          },
+          {
+            "key": "USDJPY",
+            "name": "엔/달러",
+            "priceStr": "161.59",
+            "changePct": 0.02,
+            "unit": "엔"
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-18",
+            "kind": "boj",
+            "dday": 4,
+            "label": "일본은행(BOJ) 금융정책결정회의",
+            "when": "12/18(금)"
+          }
+        ],
+        "news": [
+          {
+            "title": "환율, 미국 기술주 반등·연말 달러 매도에 하락…1,322.3원",
+            "url": "https://www.yna.co.kr/view/AKR20261214132800002",
+            "press": "연합뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "평이",
+        "headline": "미 기술주 반등 및 연말 매도에 원/달러 환율 하락",
+        "analysis": "12월 14일(월) 원/달러 환율은 미국 기술주 반등과 연말 달러 매도 물량 유입의 영향으로 1,320.27원(-0.43%)으로 하락했습니다. 같은 날 달러인덱스는 105.54(+0.03%), 엔/달러 환율은 161.59엔(+0.02%)으로 소폭 상승하며 제한적인 보합세를 보였습니다. 위험선호 심리 회복이 원화 강수 요인으로 작용했습니다.",
+        "watch": "12월 18일(금) 일본은행(BOJ) 금융정책결정회의가 엔화 및 환율 시장에 미칠 영향을 점검할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "commodities",
+        "name": "원자재",
+        "market": [
+          {
+            "key": "GOLD",
+            "name": "금",
+            "priceStr": "3,729.3",
+            "changePct": -0.38,
+            "unit": "달러"
+          },
+          {
+            "key": "WTI",
+            "name": "WTI 유가",
+            "priceStr": "78.00",
+            "changePct": 1.04,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "국제유가 급락에 날개 단 항공주…대한항공 7%·제주항공 11% 급등",
+            "url": "https://www.hankyung.com/article/202612148211i",
+            "press": "한국경제",
+            "coverage": 2
+          }
+        ],
+        "level": "평이",
+        "headline": "WTI 유가 78달러로 소폭 반등 및 금 가격 하락",
+        "analysis": "WTI 유가는 78.00달러(+1.04%)로 소폭 상승했으나, 최근 유가 급락 여파로 국내 항공주가 강세를 보이는 등 시장 영향이 이어졌습니다. 금 선물 가격은 3,729.3달러(-0.38%)로 하락하며 약보합세를 나타냈습니다. 유가 변동성 축소 여부와 금속 가격 조정이 원자재 시장의 주 원인으로 파악됩니다.",
+        "watch": "글로벌 에너지를 둘러싼 수급 불균형 가속 여부와 유가 방향성을 지속적으로 지켜볼 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "alternatives",
+        "name": "부동산·대체투자",
+        "market": [
+          {
+            "key": "BTC",
+            "name": "비트코인",
+            "priceStr": "47,421",
+            "changePct": -0.38,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주…2조4350억원 규모",
+            "url": "https://www.mk.co.kr/news/realestate/12233698",
+            "press": "매일경제",
+            "coverage": 4
+          },
+          {
+            "title": "대신자산신탁, 문래두산아파트 재건축 추진위와 MOU",
+            "url": "https://www.yna.co.kr/view/AKR20261214044700008",
+            "press": "연합뉴스",
+            "coverage": 3
+          },
+          {
+            "title": "LX하우시스, 단열 성능 높이고 두께 줄인 PF단열재 출시",
+            "url": "https://www.hankyung.com/article/202612147772i",
+            "press": "한국경제",
+            "coverage": 3
+          },
+          {
+            "title": "가구 느는 익산, 2035년 장기 주택 공급 '시동'",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnMUNES1hrSDlleTcxa2JKWnhhV19pZmhraXhqSk02dEp1S0Y0OWtDZDlxdlhHQ3djbHVzMjczSDlsaDN3ZnV4ZG5wRld1UFI4WXV6Mm50WklXTUhYRzRDUVpwMWY2akUzU21SX2h2cFJNZw?oc=5",
+            "press": "익산열린신문",
+            "coverage": 2
+          }
+        ],
+        "level": "평이",
+        "headline": "비트코인 약보합 속 대규모 재건축 수주 소식",
+        "analysis": "비트코인은 47,421달러(-0.38%)로 소폭 하락하며 숨고르기 양상을 보였습니다. 부동산 분야에서는 대우건설이 목동8단지 및 신월시영 재건축(2조 4,350억 원 규모)을 동시 수주하고 대신자산신탁이 재건축 MOU를 체결하는 등 정비사업 중심의 움직임이 두드러졌습니다.",
+        "watch": "가상자산 시장의 거래량 변화와 함께 국내 대형 재건축 사업 추진 경과를 관망할 필요가 있습니다.",
+        "textBy": "ai"
+      }
+    ],
+    "taxNews": [
+      {
+        "title": "한국 재산 관련 세수 비중 3년 연속 OECD 1위…거래세·상속세 편중 뚜렷",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zc3QwNVMxY3FMWEJGT2JJQmhqU05tQlNBSGpPeWVOT1BGQVpXSHVGLUhOM3RXYlpIbjNwRWkzVEpaSDY3dFg1MVAwcVJZVU1laTdYMVNuSnA5RmgyaUlsZndteFRDQlo5Ylpvcg?oc=5",
+        "press": "와이드경제",
+        "coverage": 19
+      },
+      {
+        "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주…2조4350억원 규모",
+        "url": "https://www.mk.co.kr/news/realestate/12233698",
+        "press": "매일경제",
+        "coverage": 4
+      }
+    ]
+  }
+}
