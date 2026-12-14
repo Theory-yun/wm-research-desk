@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-14T00:05:03.681Z",
+  "updatedAt": "2026-12-14T09:58:52.055Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -121,6 +121,32 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "서해염전서 일군 '가문의 돈' 수천억 운용, 블랙스톤에도 투자",
+      "desc": "가문의 자산을 체계적으로 관리하고 글로벌 사모펀드인 블랙스톤 등을 활용하는 실질적인 자산 운용 사례를 확인할 수 있습니다.",
+      "org": "아시아경제",
+      "date": "2026.12.14",
+      "ts": 1797207204000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aX0cwR2w2cTVjSXNKVFpjbzIzM25FRFlQaFAyTzBmdXdmczJhMVdZNnFGNFdmRGFwZC1IOGQwSFNPVURhcUxuMlBHRnNXS0pXZnJWVTJraFQtNXRKYXBPNw?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.1-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "승계·세무·신탁",
+      "title": "[2027 경제전망 포럼] 불어나는 상속세 부담…“자산 10~15% 현금 보유해야”",
+      "desc": "상속세 재원 마련을 위한 적정 유동성 관리 전략으로서 현금 보유 비중을 제시할 수 있습니다.",
+      "org": "딜사이트",
+      "date": "2026.12.14",
+      "ts": 1797205915000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZZ2lLWEl2UDZNSU1vaFhBYUJCYXotaVEwMjZJaHhlQXFmR2lzTEp1WXhrX1ctTllhcGQtMkpXY2FHTjd4YWpBUDNGXy0xLU0?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.1-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
       "title": "AI 다음은 채권과 헬스케어…월가 2027년 자산 배분",
       "desc": "월가에서 AI 다음 투자처로 채권과 헬스케어를 지목하며 2027년 자산 배분 방향을 제시함.",
@@ -174,6 +200,19 @@
     {
       "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
+      "title": "KKR “韓증시 반도체 쏠림 경계…亞에너지서 기회”",
+      "desc": "글로벌 운용사의 시장 견해를 통해 포트폴리오 리밸런싱 및 대체투자 대안을 제시할 수 있습니다.",
+      "org": "매일경제 마켓",
+      "date": "2026.12.11",
+      "ts": 1796967443000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qUnJONXVoT2Q5bk5EYWlUV2Vhdk9Cd3QzdURha1Z1Y2lxNlNUNnlkWVlLa3FsVDlSVlQ2NjhlaVZQaGFXZmdqbVRpOFBlYjV6WHc?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.1-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
       "title": "KKR, 韓 증시 매력 높아졌지만…과거 투자수익률 기대 어려워",
       "desc": "KK르는 한국 증시의 매력도가 높아졌으나 과거와 같은 투자수익률을 기대하기는 어렵다고 분석했습니다.",
       "org": "글로벌이코노믹",
@@ -187,15 +226,15 @@
     {
       "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
-      "title": "KKR \"韓증시 매력 커져…AI·반도체 쏠림은 경계해야\"",
-      "desc": "한국 증시의 매력이 커진 한편 AI와 반도체로의 쏠림 현상은 경계해야 한다는 의견이 제기됨.",
-      "org": "뉴시스",
+      "title": "한국투자공사, 내년 아시아 증시 전망 논의…골드만삭스 “韓·日 비중 확대”",
+      "desc": "기관 투자자의 시각을 통해 향후 아시아 증시의 투자 비중 조절에 관한 참고 자료가 됩니다.",
+      "org": "헤럴드경제",
       "date": "2026.12.11",
-      "ts": 1796954018000,
+      "ts": 1796949999000,
       "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85c1N0d0loeldneVpqNGhvSkc5N2pFUXVzVndiSzcteXkwX2diVHgxUnUxTF9KUlNMT0ZkMEh4Y2QzSi1nVVF4YVlVNVdTVUlsQWxtU1I2Q0EtRzhfUkN5MFlXUmg4anBqTC1Pd1lfRDdyVDVHVkNpRNIBeEFVX3lxTE85c1N0d0loeldneVpqNGhvSkc5N2pFUXVzVndiSzcteXkwX2diVHgxUnUxTF9KUlNMT0ZkMEh4Y2QzSi1nVVF4YVlVNVdTVUlsQWxtU1I2Q0EtRzhfUkN5MFlXUmg4anBqTC1Pd1lfRDdyVDVHVkNpRA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FUVlRb1pEOE9LOWw0OVMyaFN0MVE1cFZyaHVKOFZVVGhVNDZnOEhnVndYZVlNQno3cWR6U1pUc2FLUFd4dkhadFZEMWZwSGRTSTdpaFVERQ?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+      "classifiedBy": "AI(gemini-3.1-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -235,6 +274,19 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa1NGamd0b0d4RW9pTm9qemJFdG1NSU9Od01DT2t3Rlhac0puTlY0T05ENzhLNEJ1a1RDXzVWeHlZOFVXZmhlVE9idlRfY0p4NzRGdVVVSHNZSFNtcGtQOTZpOElpeWtudHZMZ01jbXd0Mk9yb0tjTGdIRDdHLTRmN1FUbjN4WWp6R3h6WmhGcjBLUW9feWNhMUFQczQwNVc4ZGpOdUUzZGhqSVE2VTg4am03eXFVVmdOcGxoRFB1U1E2UVJMdkM0TnVB?oc=5",
       "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "홍콩, 비트코인·이더리움 투자 수익 세금 혜택…글로벌 큰손 끌어들인다",
+      "desc": "디지털 자산에 대한 세제 혜택이 글로벌 자산가들의 투자 유입을 촉진하는 새로운 시장 환경 변화를 보여줍니다.",
+      "org": "디지털투데이",
+      "date": "2026.12.10",
+      "ts": 1796883576000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fSkFFTEg4WlZpaDRvOXhfdHlyMzlDZ19kalo5OWIxdG1WcEp0cGdtYVgyYWdaV2ZjVlNBVmlVMzBKR04tUUEwVUJ1elNxajdUYUVTMFFiMmJBRnh1MEtCQ2Q5TDFDRHZHbTRRR056UEdvVms?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.1-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -365,6 +417,19 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDJvTElxb0VhMWNNVnVCVHBiczFlQ2tmd2JJZGpFSzJPV3RJVHdrd0dfR1lPNHJsdndfQlNmc2ZFWGdRa1B1dDcxQjBhZURteW5OQWkxaEdxTjd1azhJTzRUYVRPY3kxZWlxbnRNUWtxeUNFa01RT0YtUDh1V3haN3d0bzBfUQ?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "국내 부자·웰스 리포트",
+      "title": "예·적금서 주식으로 옮긴 부자들…고점엔 73% '현금 대기'",
+      "desc": "부자들의 자산 배분 전략 중 주식 시장 대응과 현금 보유 비중 변화를 상담에 활용할 수 있습니다.",
+      "org": "뉴시안",
+      "date": "2026.12.08",
+      "ts": 1796680146000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NSDhIVzdlLTJYcXJmVmx0WjBMUlpGd1gxMl9ZdDYtdFM1SVhITmVxRXpmVVRnZWJ4SGJDSW9KMENMZHJPNlRKUGNYMVQ1cnU5R1U3TzFHQzN1SHA3Z3FTVnlwVjRlMUt5NDRVNg?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.1-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -831,71 +896,6 @@
       "ts": 1796076781000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DNXRzNjRtMUhHQmdPSmFCLWIyV3lGRlRuWGJxUXFrSVIxdmxaX0xrY2o5a3Jzd2NJaEwzQWRrTDQxYVY3QVdHd3RoQ2hOVEJUOHRJdXRPYkFfQQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "CIO 투자 전망 2027 - 진전에 가격을 매길 수 있는가?",
-      "desc": "최고투자책임자(CIO)들의 2027년 종합 자산배분 및 투자 전망입니다.",
-      "org": "Coutts",
-      "date": "2026.11.30",
-      "ts": 1796036971000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnV2JQUnZPVDVFdnY5NzA2S01kQUhORVlqNTJKZFdRLU1XNWltUGJVYW9DUGVkNlJhSGgwWkVLbXVHN0t0SmoxQTN2QkV4a0ZRYXI0dVpOQVVXR0NMLU5MV3Zvcnk3X3dUbjduTnN2LWVVWl9TZEhleVpfU1dtRVU?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "'주가누르기 방지법' 통과 … 低PBR기업 상속세 크게 늘듯",
-      "desc": "저PBR 기업의 상속세 부담 증가가 예상됨에 따라 관련 가업승계 및 주가 관리 전략 점검이 필요합니다.",
-      "org": "매일경제 마켓",
-      "date": "2026.11.30",
-      "ts": 1796036831000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNTGdTOHkxekM2NTlvZ1RHNDA3WlZndmdVZ2x2VU00dlBFT0pweGE0enN6V1F3WWZKUmpndVQyMHNPZDZRYXBVUlk3MG84ZHhXb2c?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "승계·세무·신탁",
-      "title": "'주가 누르기' 과세 2028년으로...상속·증여 주식 평가 바꾼다",
-      "desc": "주가 누르기 과세가 2028년으로 미뤄지며 상속 및 증여 주식 평가 방식에 변화가 생깁니다.",
-      "org": "뉴스핌",
-      "date": "2026.11.30",
-      "ts": 1796034480000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2TEdOamFaaTlSNGJBU1pWcWNmdnJBdlliMjVkREFSYWdaMFIyLWpHaWFYTkkyUzBmNWpYQTh3aWdUOW9JTW80TWMydTk2UTJCZmhvZVlrQXZ2ak5N?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "[기고] 부모 사망 전 현금 인출·가족 간 계좌이체… 상속세 신고 시 소명자료 확보 중요",
-      "desc": "상속세 신고 시 사전 현금 인출 및 가족 간 계좌이체에 대한 소명자료 확보의 중요성을 다뤘습니다.",
-      "org": "경상일보",
-      "date": "2026.11.30",
-      "ts": 1796025600000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MdUl0S2oxTFNMcHhSUFFlZUtBTXAtRmdnRHMwakl5eUFMZWFoQTBKZkRRSVE5UXdObHdaXzdSaXdmbTF0THZJMnoyYU5DMFpTMnZBSFczc2lHMkVyUEw5dkdJR1ZXM0VCQ3FCRg?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-flash-lite-latest)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "머스크·젠슨 황도 영향권…美 민주당, 신탁 통한 상속세 회피 차단 추진",
-      "desc": "미국 민주당이 신탁을 통한 상속세 회피를 차단하는 입법을 추진하고 있습니다.",
-      "org": "Chosunbiz",
-      "date": "2026.11.30",
-      "ts": 1796025600000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUZOMGpwY0xZU2duTDlWbDRvdUZNQ3pGSjFMbXRRMzlqWi11UmFGZzNpRDJFQnpPelA2cEtaYVFYSWhTZ2M2d1hvWkpIdlkyYXd6UjY5WXlRX01GTllCTVl5QUpsZ3VodW9BZ25SZXlnb1BmUnFIdU4zRkNQWVIxYzR6Ym9rZzFmSnlDeFlwYXVlVmxDc2EtemFhbVVQQdIBsgFBVV95cUxPcy1RdlNMc0xHY2pqaTVoNGltdW9TR2haUXgtWG13SVJ3X050NEgtbFQzZnJPc0lRNjBnQmNaYkl1UGxLVXFabWJDc2FMNmc1Z09HTi1WOXZQd2FWQk0yM29IVkFKQ3JrMHNnNXd0b2lPM1o4V3NBSUJTSWZ1NUY5aFZqVFdmM1ZQaVg2V1pHdlFuV0I1N0Q4eWRQbDJkb29nQUtGRGM0MlhUWE1sOXVPS0ZB?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
