@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-13T09:35:43.409Z",
+  "updatedAt": "2026-12-14T00:05:03.681Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -121,6 +121,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "AI 다음은 채권과 헬스케어…월가 2027년 자산 배분",
+      "desc": "월가에서 AI 다음 투자처로 채권과 헬스케어를 지목하며 2027년 자산 배분 방향을 제시함.",
+      "org": "뉴스핌",
+      "date": "2026.12.14",
+      "ts": 1797192000000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rNllYQkkwU3FIZWtIRE1yMnFSLUc2VHBxeUNGSWloeDhSQXVoSy0wbWNwRkI3LW83OEc3N2tEdExJUTZGNEZHTkRCXzI2VkVjQllycDZ0T2wzaXh0?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "승계·세무·신탁",
       "title": "60대 창업주 \"저평가된 회사 주식, 자녀에게 미리 증여할까요\"",
       "desc": "저평가된 회사 주식의 자녀 사전 증여에 대한 세무적 고민을 다루고 있습니다.",
@@ -168,6 +181,19 @@
       "ts": 1796965971000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjV2UHczZ0xxTVFYa25JbnJhN3k0Q08zR0dFbEVoUFJQNnhHNmRsNlpNU3ptLXZLODl6Y254VElhUnIwNWVFR3JTaG5GWV9XdTFfQm9lSnE0YlpWUHoxWndQWXNIVG5vc0xndFY2cnFsZ0NFMWNON3BXVV9SM1FrS1ZLM3g?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "KKR \"韓증시 매력 커져…AI·반도체 쏠림은 경계해야\"",
+      "desc": "한국 증시의 매력이 커진 한편 AI와 반도체로의 쏠림 현상은 경계해야 한다는 의견이 제기됨.",
+      "org": "뉴시스",
+      "date": "2026.12.11",
+      "ts": 1796954018000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85c1N0d0loeldneVpqNGhvSkc5N2pFUXVzVndiSzcteXkwX2diVHgxUnUxTF9KUlNMT0ZkMEh4Y2QzSi1nVVF4YVlVNVdTVUlsQWxtU1I2Q0EtRzhfUkN5MFlXUmg4anBqTC1Pd1lfRDdyVDVHVkNpRNIBeEFVX3lxTE85c1N0d0loeldneVpqNGhvSkc5N2pFUXVzVndiSzcteXkwX2diVHgxUnUxTF9KUlNMT0ZkMEh4Y2QzSi1nVVF4YVlVNVdTVUlsQWxtU1I2Q0EtRzhfUkN5MFlXUmg4anBqTC1Pd1lfRDdyVDVHVkNpRA?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -870,32 +896,6 @@
       "ts": 1796025600000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUZOMGpwY0xZU2duTDlWbDRvdUZNQ3pGSjFMbXRRMzlqWi11UmFGZzNpRDJFQnpPelA2cEtaYVFYSWhTZ2M2d1hvWkpIdlkyYXd6UjY5WXlRX01GTllCTVl5QUpsZ3VodW9BZ25SZXlnb1BmUnFIdU4zRkNQWVIxYzR6Ym9rZzFmSnlDeFlwYXVlVmxDc2EtemFhbVVQQdIBsgFBVV95cUxPcy1RdlNMc0xHY2pqaTVoNGltdW9TR2haUXgtWG13SVJ3X050NEgtbFQzZnJPc0lRNjBnQmNaYkl1UGxLVXFabWJDc2FMNmc1Z09HTi1WOXZQd2FWQk0yM29IVkFKQ3JrMHNnNXd0b2lPM1o4V3NBSUJTSWZ1NUY5aFZqVFdmM1ZQaVg2V1pHdlFuV0I1N0Q4eWRQbDJkb29nQUtGRGM0MlhUWE1sOXVPS0ZB?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "노던 트러스트의 2027년 자산 계획 전망, 가족 부채 관리 수요 변화 검토",
-      "desc": "가족 자산 관리에 대한 요구 변화를 다룬 노던 트러스트의 2027년 자산 계획 전망 보고서입니다.",
-      "org": "Yahoo Finance",
-      "date": "2026.11.30",
-      "ts": 1796025600000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDktNjZpZS1zMzFiVHdKWEo3enRZNDlFNWNLb0pFMXEtRzhuVE9CT0dOX1pxTmtQeVhyZG83TUo4eVh6S21SZ3ZEQ2VuUkxqWUE2UGh1eVI5YlZaQVJIQWJhYm51ZkhsTzB5Z3E1ajhnZWFHc0ZlbTJGTEhxbV9SaENZU0swZ3N4NWhvLV9QWkx3aGhJWUNWeVJEQ2lBanhJWkRV?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "재경위 조세소위, '주가 누르기 방지법' 등 의결",
-      "desc": "주가 누르기 방지법 관련 세법 제도 변화가 상속 및 증여 설계에 미치는 영향을 점검해야 합니다.",
-      "org": "MBC 뉴스",
-      "date": "2026.11.30",
-      "ts": 1796015636000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UdGE0SEM4TXphbkdWcVlzQ1NJZ0RYdzNuemUyYmpPeVl6UVVMb2hSY0VpVnFDd01XaktqNWkxek5kS2JzWFVuYXphTzBVaTBzcXZKWWpoRzdfRGVMNWpXelJVbnI1MEYySExaVmdlajg5SkJ1SEpTQtIBeEFVX3lxTE42QTlQNGFlMnEtTU1Xbk1VU3FJLTZHYUxBR0VXeFZJZ25RdWJtRU5QaUhCZXN0d1JtQnFMVTJEZTZGd3FlTDM0SV9jbkZFbThVTG1yX2pKZGZDVWlYOUxUR1FTNWNBY3hEQkZfQ1A2T19yNUdJYndCTg?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
