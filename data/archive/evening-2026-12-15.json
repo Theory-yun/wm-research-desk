@@ -1,0 +1,683 @@
+{
+  "edition": "EVENING",
+  "generatedAt": "2026-12-15T03:25:18.375Z",
+  "generatedAtKST": "2026.12.15 12:25",
+  "sourceStatus": {
+    "market": "ok",
+    "news": "ok",
+    "summary": "ai-gemini",
+    "summaryModel": "gemini-3.5-flash"
+  },
+  "market": [
+    {
+      "key": "KOSPI",
+      "name": "코스피",
+      "group": "domestic",
+      "priceStr": "5,131.24",
+      "diffStr": "▲ +66.92",
+      "changePct": 1.32,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.14 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-15T03:24:02.196Z"
+    },
+    {
+      "key": "KOSDAQ",
+      "name": "코스닥",
+      "group": "domestic",
+      "priceStr": "734.17",
+      "diffStr": "▲ +26.29",
+      "changePct": 3.71,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.14 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-15T03:24:02.196Z"
+    },
+    {
+      "key": "SP500",
+      "name": "S&P 500",
+      "group": "global",
+      "priceStr": "6,984.58",
+      "diffStr": "▼ -81.59",
+      "changePct": -1.15,
+      "asOfLocal": "현지 12.14 16:00 마감",
+      "asOfKst": "한국 12.15 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-15T03:24:02.196Z"
+    },
+    {
+      "key": "NASDAQ",
+      "name": "나스닥",
+      "group": "global",
+      "priceStr": "23,308.75",
+      "diffStr": "▼ -279.21",
+      "changePct": -1.18,
+      "asOfLocal": "현지 12.14 16:00 마감",
+      "asOfKst": "한국 12.15 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-15T03:24:02.196Z"
+    },
+    {
+      "key": "SOX",
+      "name": "필라델피아 반도체",
+      "group": "global",
+      "priceStr": "8,886.08",
+      "diffStr": "▼ -281.76",
+      "changePct": -3.07,
+      "asOfLocal": "현지 12.14 16:00 마감",
+      "asOfKst": "한국 12.15 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-15T03:24:02.196Z"
+    },
+    {
+      "key": "USDKRW",
+      "name": "원/달러 환율",
+      "group": "fx",
+      "priceStr": "1,334.67",
+      "diffStr": "▲ +11.35",
+      "changePct": 0.86,
+      "asOfLocal": "집계 기준 확인 중",
+      "asOfKst": "집계 기준 확인 중",
+      "stale": false,
+      "updatedAt": "2026-12-15T03:24:02.196Z"
+    }
+  ],
+  "extraMarket": [
+    {
+      "key": "US10Y",
+      "name": "미 10년물 금리",
+      "unit": "%",
+      "priceStr": "4.86",
+      "changePct": -0.49,
+      "diff": -0.024,
+      "chgStr": "-2bp",
+      "stale": false
+    },
+    {
+      "key": "US5Y",
+      "name": "미 5년물 금리",
+      "unit": "%",
+      "priceStr": "4.71",
+      "changePct": -0.61,
+      "diff": -0.029,
+      "chgStr": "-3bp",
+      "stale": false
+    },
+    {
+      "key": "DXY",
+      "name": "달러인덱스",
+      "unit": "",
+      "priceStr": "105.95",
+      "changePct": 0.02,
+      "diff": 0.025,
+      "stale": false
+    },
+    {
+      "key": "USDJPY",
+      "name": "엔/달러",
+      "unit": "엔",
+      "priceStr": "161.73",
+      "changePct": 0.2,
+      "diff": 0.323,
+      "stale": false
+    },
+    {
+      "key": "GOLD",
+      "name": "금",
+      "unit": "달러",
+      "priceStr": "3,716.0",
+      "changePct": 0.72,
+      "diff": 26.4,
+      "stale": false
+    },
+    {
+      "key": "WTI",
+      "name": "WTI 유가",
+      "unit": "달러",
+      "priceStr": "77.40",
+      "changePct": -0.15,
+      "diff": -0.12,
+      "stale": false
+    },
+    {
+      "key": "BTC",
+      "name": "비트코인",
+      "unit": "달러",
+      "priceStr": "45,422",
+      "changePct": -4.55,
+      "diff": -2163.9,
+      "stale": false
+    }
+  ],
+  "issues": [
+    {
+      "cat": "증시/수급",
+      "tag": "코스피 +1.32% · 코스닥 +3.71%",
+      "title": "저가 매수세 유입에 국내 증시 반등... 코스피 5130선 회복",
+      "desc": "12월 14일(월) 국내 증시는 저가 매수세가 유입되며 코스피가 1.32% 상승한 5,131.24, 코스닥이 3.71% 오른 734.17로 마감했습니다. 외국인의 순매도 기조가 지속되었으나 개인과 기관의 매수세가 하단을 지지했습니다. 반면 12월 14일(월) 뉴욕증시는 나스닥이 1.18%, 필라델피아 반도체 지수가 3.07% 하락하며 약세를 보였습니다."
+    },
+    {
+      "cat": "자산/매크로",
+      "tag": "금 3,716.0달러 (+0.72%)",
+      "title": "한국은행 13년 만에 금 매입... 사상 첫 국내산 매입",
+      "desc": "한국은행이 13년 만에 금 매입에 나서며 사상 첫 국내산 금을 사들인 것으로 확인되었습니다. 최근 글로벌 자산 시장 내 안전자산 선호 심리와 금 가격 상승세(3,716.0달러) 속에서 외환보유액 다변화 움직임이 주목받고 있습니다. 달러 인덱스는 105.95를 기록하며 강보합세를 나타냈습니다."
+    },
+    {
+      "cat": "세제/자산관리",
+      "tag": "OECD 1위 · 거래세·상속세 편중",
+      "title": "한국 재산 관련 세수 비중 3년 연속 OECD 1위",
+      "desc": "한국의 재산 관련 세수 비중이 3년 연속 OECD 회원국 중 1위를 기록한 것으로 나타났습니다. 부동산 거래세 및 상속세에 대한 편중이 뚜렷한 구조로 확인되어 초고액자산가의 자산 승계 및 부동산 거래 관련 세무 환경 파악이 중요해지고 있습니다."
+    }
+  ],
+  "talkingPoint": "12월 14일(월) 국내 정규장에서 코스피는 전 거래일 대비 66.92포인트 오른 5,131.24(1.32%)로 마감했으며 코스닥은 26.29포인트 상승한 734.17(3.71%)로 장을 마쳤습니다. 반면 12월 14일(월) 뉴욕증시에서 S&P 500은 81.59포인트 내린 6,984.58(-1.15%), 나스닥은 279.21포인트 내린 23,308.75(-1.18%)를 기록했고 필라델피아 반도체 지수는 3.07% 하락한 8,886.08로 마감했습니다. 원/달러 환율은 11.35원 상승한 1,334.67원(0.86%)을 기록하며 원화 약세 흐름을 나타냈습니다.\n\n국내 증시는 저가 매수세 유입에 힘입어 반등에 성공했으나 외국인의 순매도 기조는 이어졌습니다. 글로벌 시장에서는 미 10년물 국채 금리가 4.86%로 2bp 하락하고 5년물 금리도 4.71%로 3bp 낮아졌음에도 달러인덱스가 105.95(+0.02%)로 강보합을 유지하면서 기술주에 대한 부담이 지속되었습니다. 한편 한국은행의 금 매입 소식 속에서 금 가격은 3,716.0달러(+0.72%)로 오르고 WTI 유가는 77.40달러(-0.15%)로 소폭 하락했으며 비트코인은 45,422달러(-4.55%)로 약세를 보였습니다.\n\n주요 일정으로는 12월 17일(목) 유럽중앙은행(ECB) 통화정책회의와 12월 18일(금) 일본은행(BOJ) 금융정책결정회의가 예정되어 있어 각국 통화정책 행보가 주목됩니다. 아울러 12월 18일(금) 미국 쿼드러플 위칭을 앞두고 있어 외국인 수급 변동성과 증시 변동성이 확대될 수 있습니다. 연말을 앞두고 조세 환경 변수와 주요국 통화정책 이벤트가 맞물리는 만큼 글로벌 금리 향방과 외환 시장 동향을 지속 관찰할 필요가 있습니다.",
+  "topNews": [
+    {
+      "title": "코스피 3%대 급락 5000선 붕괴...美 증시 약세에 외국인 1조원 넘게 순매도",
+      "press": "위키리크스한국",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196336",
+      "timestamp": 1797303786000,
+      "date": "2026.12.15 12:03",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 18,
+      "scope": "국내",
+      "outlets": [
+        "위키리크스한국",
+        "제주교통복지신문",
+        "톱스타뉴스",
+        "애드뉴스인천",
+        "스페셜타임스",
+        "뉴스21 통신"
+      ],
+      "rssDate": "2026.12.15 12:03",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCajZfSFJoX04yZWpDdWhfT09fZC1vSDBJT1liM2J2czJqclgzaWppU056emVETGQxVmRQY2dLOGNoOGd1Z09EN001NGd1ZnQwNzRBR3hWVjNsQm1SRnAySEFWeVgxZUNUTWhoZTMybUc?oc=5",
+      "shortUrl": "https://is.gd/VDxZbd"
+    },
+    {
+      "title": "저가매수 유입에 코스피 5130선 회복…외국인 매도세는 지속",
+      "press": "내외뉴스통신",
+      "url": "http://www.nbnnews.co.kr/news/articleView.html?idxno=1077909",
+      "timestamp": 1797295344000,
+      "date": "2026.12.15 09:42",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 18,
+      "scope": "국내",
+      "outlets": [
+        "내외뉴스통신",
+        "신문고뉴스",
+        "뉴시안",
+        "산경투데이",
+        "뉴스웍스",
+        "헤럴드경제"
+      ],
+      "rssDate": "2026.12.15 09:42",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JWm5TSkViVFlzWGVWWHRUcFMzaFFYR3ZwZXlyQXZXTzZkU1lzVVVSMmV2LXlVRVEyQjFEME1pREsyNHlLRFRYT3NYaUk0ZTBDNk1ZbVgwRTlYZkVGM3JjRENoMFVvVHRlTUozZ9IBcEFVX3lxTE9qUVNDTmZwUV9CRk84ejBMMjZvS0s4ckl2V3g5bnkyWjhaaTI2MF9vTXJLaW9fT0ZrYWlxZlV4RE82TjRRRnRKSjNHMTNDUWxaYkdTRlJnMnNRQVBLMDV1eGFGTk5HYnpxcHlDZkNkQTA?oc=5",
+      "shortUrl": "https://is.gd/Xn6Nt2"
+    },
+    {
+      "title": "한국 재산 관련 세수 비중 3년 연속 OECD 1위…거래세·상속세 편중 뚜렷",
+      "press": "와이드경제",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306351",
+      "timestamp": 1797225959000,
+      "date": "2026.12.14 14:25",
+      "tags": [
+        "TAX"
+      ],
+      "tagSource": "ai",
+      "coverage": 6,
+      "scope": "국내",
+      "outlets": [
+        "데일리저널",
+        "더나은미래",
+        "문화일보",
+        "와이드경제",
+        "서울뉴스통신",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.14 14:25",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zc3QwNVMxY3FMWEJGT2JJQmhqU05tQlNBSGpPeWVOT1BGQVpXSHVGLUhOM3RXYlpIbjNwRWkzVEpaSDY3dFg1MVAwcVJZVU1laTdYMVNuSnA5RmgyaUlsZndteFRDQlo5Ylpvcg?oc=5",
+      "shortUrl": "https://is.gd/KyO5qy"
+    },
+    {
+      "title": "대우건설, 목동8·신월시영 … 2.4조원 규모 시공권 수주",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/realestate/12233799",
+      "timestamp": 1797235174000,
+      "date": "2026.12.14 16:59",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 5,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "동아일보",
+        "뉴스웍스",
+        "여성소비자신문",
+        "영등포신문"
+      ],
+      "rssDate": "2026.12.14 16:59",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/G6wBFL"
+    },
+    {
+      "title": "공정위, 현대건설 등 대형건설사 9곳 현장조사...담합·리베이트 혐의",
+      "press": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612141840052106",
+      "timestamp": 1797241377000,
+      "date": "2026.12.14 18:42",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "파이낸셜뉴스",
+        "메디컬투데이",
+        "매일일보"
+      ],
+      "rssDate": "2026.12.14 18:42",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/MC4eR4"
+    },
+    {
+      "title": "집 사려고 퇴직연금 중도인출…작년 3만9천명 역대 최대",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215093400002",
+      "timestamp": 1797303602000,
+      "date": "2026.12.15 12:00",
+      "tags": [
+        "부동산",
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "파이낸셜뉴스"
+      ],
+      "rssDate": "2026.12.15 12:00",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/go3CZc"
+    },
+    {
+      "title": "한은, 13년 만에 금 사들였다 … 사상 첫 ‘국내산’ 매입, 왜 지금?",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/stock/12234460",
+      "timestamp": 1797301132000,
+      "date": "2026.12.15 11:18",
+      "tags": [
+        "원자재",
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "파이낸셜뉴스"
+      ],
+      "rssDate": "2026.12.15 11:18",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/7LXYHG"
+    },
+    {
+      "title": "내년 단독주택 공시가 2.83% 상승…성동구 9%대 급등",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/202612150487i",
+      "timestamp": 1797292800000,
+      "date": "2026.12.15 09:00",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.15 11:00",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/y1pDNA"
+    }
+  ],
+  "assetChecks": {
+    "framework": "assets",
+    "generatedAt": "2026-12-15T03:25:18.375Z",
+    "model": "gemini-3.5-flash",
+    "cards": [
+      {
+        "key": "kr_equity",
+        "name": "국내 주식",
+        "market": [
+          {
+            "key": "KOSPI",
+            "name": "코스피",
+            "priceStr": "5,131.24",
+            "changePct": 1.32,
+            "unit": ""
+          },
+          {
+            "key": "KOSDAQ",
+            "name": "코스닥",
+            "priceStr": "734.17",
+            "changePct": 3.71,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-25",
+            "kind": "kr_holiday",
+            "dday": 10,
+            "label": "국내 증시 휴장일",
+            "when": "12/25(금)"
+          }
+        ],
+        "news": [
+          {
+            "title": "코스피 3%대 급락 5000선 붕괴...美 증시 약세에 외국인 1조원 넘게 순매도",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCajZfSFJoX04yZWpDdWhfT09fZC1vSDBJT1liM2J2czJqclgzaWppU056emVETGQxVmRQY2dLOGNoOGd1Z09EN001NGd1ZnQwNzRBR3hWVjNsQm1SRnAySEFWeVgxZUNUTWhoZTMybUc?oc=5",
+            "press": "위키리크스한국",
+            "coverage": 18
+          },
+          {
+            "title": "저가매수 유입에 코스피 5130선 회복…외국인 매도세는 지속",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JWm5TSkViVFlzWGVWWHRUcFMzaFFYR3ZwZXlyQXZXTzZkU1lzVVVSMmV2LXlVRVEyQjFEME1pREsyNHlLRFRYT3NYaUk0ZTBDNk1ZbVgwRTlYZkVGM3JjRENoMFVvVHRlTUozZ9IBcEFVX3lxTE9qUVNDTmZwUV9CRk84ejBMMjZvS0s4ckl2V3g5bnkyWjhaaTI2MF9vTXJLaW9fT0ZrYWlxZlV4RE82TjRRRnRKSjNHMTNDUWxaYkdTRlJnMnNRQVBLMDV1eGFGTk5HYnpxcHlDZkNkQTA?oc=5",
+            "press": "내외뉴스통신",
+            "coverage": 18
+          },
+          {
+            "title": "삼성전자 0.2% 하락·SK하이닉스 2.2% 상승…외국인·기관 교차매매",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wZHgzUkxNUkVzdzVHS2stWjlNa3BVeU5TS3pYelA5MnJtVHB2TzVKQXZvb1dBS0FQdnBsaHMybXNQX0xDMmd1M0NYV0RaVVpsZnhXLWVIUGYyV3oybHJXX1RmeERDRmVLNlJDX0RwNWtQS1k?oc=5",
+            "press": "스페셜타임스",
+            "coverage": 2
+          },
+          {
+            "title": "김성주 국민연금 이사장 \"국내 주식 리벨런싱 소모적 논쟁 끝낼 때\"",
+            "url": "https://www.fnnews.com/news/202612151206302822",
+            "press": "파이낸셜뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "변동 큼",
+        "headline": "저가매수 유입에 코스피 5,130선 회복",
+        "analysis": "12월 14일(월) 국내 증시는 저가매수세 유입으로 코스피가 1.32% 상승한 5,131.24, 코스닥이 3.71% 상승한 734.17을 기록했습니다. 이전 미국 증시 약세 여파로 외국인이 1조 원 넘게 순매도하며 변동성이 이어졌으나 반등에 성공했으며, 삼성전자(0.2% 하락)와 SK하이닉스(2.2% 상승) 간 외국인과 기관의 교차매매가 관측되었습니다.",
+        "watch": "12월 25일(금) 증시 휴장일을 앞두고 외국인 매도세 지속 여부와 국민연금의 국내 주식 리밸런싱 관련 논의 향방을 주시할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "us_equity",
+        "name": "해외 주식",
+        "market": [
+          {
+            "key": "SP500",
+            "name": "S&P 500",
+            "priceStr": "6,984.58",
+            "changePct": -1.15,
+            "unit": ""
+          },
+          {
+            "key": "NASDAQ",
+            "name": "나스닥",
+            "priceStr": "23,308.75",
+            "changePct": -1.18,
+            "unit": ""
+          },
+          {
+            "key": "SOX",
+            "name": "필라델피아 반도체",
+            "priceStr": "8,886.08",
+            "changePct": -3.07,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-18",
+            "kind": "us_quad",
+            "dday": 3,
+            "label": "미국 쿼드러플 위칭 (분기 동시만기)",
+            "when": "12/18(금)"
+          },
+          {
+            "date": "2026-12-24",
+            "kind": "us_early_close",
+            "dday": 9,
+            "label": "미국 증시 조기 폐장",
+            "when": "12/24(목)"
+          },
+          {
+            "date": "2026-12-25",
+            "kind": "us_holiday",
+            "dday": 10,
+            "label": "미국 증시 휴장일",
+            "when": "12/25(금)"
+          }
+        ],
+        "news": [],
+        "level": "변동 큼",
+        "headline": "반도체주 약세에 뉴욕증시 주요 지수 하락",
+        "analysis": "12월 14일(월) 뉴욕증시는 필라델피아 반도체 지수가 3.07% 급락하며 기술주 전반의 하락세를 이끌었습니다. 이에 따라 S&P 500 지수는 1.15% 하락한 6,984.58, 나스닥 지수는 1.18% 하락한 23,308.75로 마감했습니다.",
+        "watch": "12월 18일(금) 예정된 미국 쿼드러플 위칭(분기 동시만기)을 앞두고 수급 변동성 확대 여부를 확인할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "bonds",
+        "name": "채권·금리",
+        "market": [
+          {
+            "key": "US10Y",
+            "name": "미 10년물 금리",
+            "priceStr": "4.86",
+            "changePct": -0.49,
+            "unit": "%",
+            "chgStr": "-2bp"
+          },
+          {
+            "key": "US5Y",
+            "name": "미 5년물 금리",
+            "priceStr": "4.71",
+            "changePct": -0.61,
+            "unit": "%",
+            "chgStr": "-3bp"
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-17",
+            "kind": "ecb",
+            "dday": 2,
+            "label": "유럽중앙은행(ECB) 통화정책회의",
+            "when": "12/17(목)"
+          },
+          {
+            "date": "2026-12-18",
+            "kind": "boj",
+            "dday": 3,
+            "label": "일본은행(BOJ) 금융정책결정회의",
+            "when": "12/18(금)"
+          }
+        ],
+        "news": [
+          {
+            "title": "집 사려고 퇴직연금 중도인출…작년 3만9천명 역대 최대",
+            "url": "https://www.yna.co.kr/view/AKR20261215093400002",
+            "press": "연합뉴스",
+            "coverage": 2
+          },
+          {
+            "title": "한은, 13년 만에 금 사들였다 … 사상 첫 ‘국내산’ 매입, 왜 지금?",
+            "url": "https://www.mk.co.kr/news/stock/12234460",
+            "press": "매일경제",
+            "coverage": 2
+          },
+          {
+            "title": "산업장관, 미국 과잉생산 관세 방침에 \"오해 풀어야\"",
+            "url": "https://www.yna.co.kr/view/AKR20261215069900003",
+            "press": "연합뉴스",
+            "coverage": 2
+          },
+          {
+            "title": "10월 통화량 4.4조원 늘어…은행채 발행·수출대금 유입 영향",
+            "url": "https://www.yna.co.kr/view/AKR20261215076000002",
+            "press": "연합뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "주목",
+        "headline": "미 국채 금리 소폭 하락 및 통화량 증가",
+        "analysis": "12월 14일(월) 미 국채 10년물 금리는 4.86%로 2bp 하락했고, 5년물 금리는 4.71%로 3bp 하락했습니다. 국내에서는 은행채 발행 및 수출대금 유입 영향으로 10월 통화량이 4.4조 원 늘어난 가운데, 한국은행이 13년 만에 사상 첫 국내산 금을 매입한 점이 확인되었습니다.",
+        "watch": "12월 17일(목) 유럽중앙은행(ECB) 통화정책회의와 12월 18일(금) 일본은행(BOJ) 금융정책결정회의 결과를 주시할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "fx",
+        "name": "외환",
+        "market": [
+          {
+            "key": "USDKRW",
+            "name": "원/달러 환율",
+            "priceStr": "1,334.67",
+            "changePct": 0.86,
+            "unit": ""
+          },
+          {
+            "key": "DXY",
+            "name": "달러인덱스",
+            "priceStr": "105.95",
+            "changePct": 0.02,
+            "unit": ""
+          },
+          {
+            "key": "USDJPY",
+            "name": "엔/달러",
+            "priceStr": "161.73",
+            "changePct": 0.2,
+            "unit": "엔"
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-18",
+            "kind": "boj",
+            "dday": 3,
+            "label": "일본은행(BOJ) 금융정책결정회의",
+            "when": "12/18(금)"
+          }
+        ],
+        "news": [
+          {
+            "title": "산업장관, 미국 과잉생산 관세 방침에 \"오해 풀어야\"",
+            "url": "https://www.yna.co.kr/view/AKR20261215069900003",
+            "press": "연합뉴스",
+            "coverage": 2
+          }
+        ],
+        "level": "주목",
+        "headline": "원/달러 환율 1,334원대로 상승",
+        "analysis": "12월 14일(월) 원/달러 환율은 0.86% 상승한 1,334.67원으로 마감하며 상승세를 나타냈습니다. 달러인덱스는 105.95(+0.02%), 엔/달러 환율은 161.73엔(+0.2%)을 기록하며 소폭 상승 흐름을 보였습니다.",
+        "watch": "12월 18일(금) 일본은행(BOJ) 금융정책결정회의 발표 결과가 엔화 및 원/달러 환율에 미칠 영향을 주시할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "commodities",
+        "name": "원자재",
+        "market": [
+          {
+            "key": "GOLD",
+            "name": "금",
+            "priceStr": "3,716.0",
+            "changePct": 0.72,
+            "unit": "달러"
+          },
+          {
+            "key": "WTI",
+            "name": "WTI 유가",
+            "priceStr": "77.40",
+            "changePct": -0.15,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [],
+        "level": "평이",
+        "headline": "금 가격 0.72% 상승, WTI 유가 소폭 하락",
+        "analysis": "12월 14일(월) 금 가격은 0.72% 상승한 3,716.0달러를 기록하며 강세를 이어갔습니다. 반면 WTI 유가는 0.15% 하락한 77.40달러로 소폭 내림세를 나타냈습니다.",
+        "watch": "미 국채 금리 하락세 지속 여부와 주요국 중앙은행의 금 매입 동향을 계속해서 살필 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "alternatives",
+        "name": "부동산·대체투자",
+        "market": [
+          {
+            "key": "BTC",
+            "name": "비트코인",
+            "priceStr": "45,422",
+            "changePct": -4.55,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "대우건설, 목동8·신월시영 … 2.4조원 규모 시공권 수주",
+            "url": "https://www.mk.co.kr/news/realestate/12233799",
+            "press": "매일경제",
+            "coverage": 5
+          },
+          {
+            "title": "공정위, 현대건설 등 대형건설사 9곳 현장조사...담합·리베이트 혐의",
+            "url": "https://www.fnnews.com/news/202612141840052106",
+            "press": "파이낸셜뉴스",
+            "coverage": 3
+          },
+          {
+            "title": "내년 단독주택 공시가 2.83% 상승…성동구 9%대 급등",
+            "url": "https://www.hankyung.com/article/202612150487i",
+            "press": "한국경제",
+            "coverage": 2
+          },
+          {
+            "title": "현대건설, 주거 넘어 자산관리까지…디에이치 서비스 확대",
+            "url": "https://www.mk.co.kr/news/realestate/12234395",
+            "press": "매일경제",
+            "coverage": 2
+          }
+        ],
+        "level": "주목",
+        "headline": "비트코인 4.55% 하락 및 건설업계 이슈",
+        "analysis": "12월 14일(월) 비트코인은 4.55% 하락한 45,422달러를 기록하며 조정을 받았습니다. 부동산 시장에서는 내년 단독주택 공시가격이 평균 2.83%(성동구 9%대) 상승 발표된 가운데 대우건설의 2.4조 원 규모 수주와 공정위의 대형건설사 9곳 현장조사 소식이 전해졌습니다.",
+        "watch": "공정위의 건설사 조사 진행 경과와 내년 공시가격 조정에 따른 부동산 보유세 부담 변화를 살펴볼 필요가 있습니다.",
+        "textBy": "ai"
+      }
+    ],
+    "taxNews": [
+      {
+        "title": "한국 재산 관련 세수 비중 3년 연속 OECD 1위…거래세·상속세 편중 뚜렷",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zc3QwNVMxY3FMWEJGT2JJQmhqU05tQlNBSGpPeWVOT1BGQVpXSHVGLUhOM3RXYlpIbjNwRWkzVEpaSDY3dFg1MVAwcVJZVU1laTdYMVNuSnA5RmgyaUlsZndteFRDQlo5Ylpvcg?oc=5",
+        "press": "와이드경제",
+        "coverage": 6
+      },
+      {
+        "title": "대우건설, 목동8·신월시영 … 2.4조원 규모 시공권 수주",
+        "url": "https://www.mk.co.kr/news/realestate/12233799",
+        "press": "매일경제",
+        "coverage": 5
+      }
+    ]
+  }
+}
