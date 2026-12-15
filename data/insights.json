@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-14T09:58:52.055Z",
+  "updatedAt": "2026-12-15T05:35:40.463Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,45 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "非인가 외국은행 예금, \"상속세 금융재산공제 대상 아냐”",
+      "desc": "비인가 외국은행 예금이 상속세 금융재산공제 대상에서 제외된다는 세법 및 제도적 유의사항을 다룹니다.",
+      "org": "법치뉴스",
+      "date": "2026.12.15",
+      "ts": 1797288244000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hNV9wZURUY3VmYXVzRi1uQ0ZGdUlBYVFCX1pWcjNXV0RuakZjOEpEbkNWTW9iWUQ2OUd3TFZvWEwyQlpDdzJ0Rm85d29ZM2lUYjd5a2NFb3Ntak1mMVhCVDlkYUY?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "월마트 가문 22조 운용하니…슈퍼리치에 줄 선 글로벌 PE",
+      "desc": "월마트 가문의 대규모 운용 사례를 통해 글로벌 사모펀드들이 슈퍼리치 패밀리오피스를 주목하는 배경을 보여줍니다.",
+      "org": "아시아경제",
+      "date": "2026.12.15",
+      "ts": 1797286620000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZN2R1SUd2OXJ0M0F0Q194c2tKYzFTNTU5Szk3czNSWl9CNmFJSHI1NGxpREpUR19EcElvbTNlY2FqZGl4RWVMNFl5azAxZDFVQlJGMW9lV3lIOFl6N0MzYQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "국내 부자·웰스 리포트",
+      "title": "한국 부자 1% 시대 개막",
+      "desc": "한국 부자 현황에 대한 통계 데이터를 제공하여 국내 자산가 규모를 가늠하게 합니다.",
+      "org": "웰스매니지먼트",
+      "date": "2026.12.14",
+      "ts": 1797223744000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTWVJMTE5vWTVaa3JYZ3Q4WUZMWC1rdHVpNUlEMjA0ZWdDQnZhTWt4elBubGlaRWY2cWk1azJPTzVRZlRsOTRTZlp1MFRUaVdoX0xjTWc2YkRwbWwxVkYzd1VJNlZmSU12aXfSAW5BVV95cUxQQV9pQXF4NzJEQUtOd0c3LW5kOGtjZnNhYjRfQ1pNamhWUTNOMmtETloxQlN3S3lNOXFfYWN0MURUMlAzamx1ZG1NRk81UU5LME5HcWdnWmxvRzJvWkY2V291aWtpcnhVRkFNd1BYdw?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -382,6 +421,19 @@
     {
       "stars": "★★★★☆",
       "category": "대체투자·사모시장",
+      "title": "미국, 401(k) 대체투자 확대 확정…가상자산 펀드 포함",
+      "desc": "미국 퇴직연금 제도의 대체투자 및 가상자산 펀드 포함 확정으로 글로벌 대체투자 동향을 보여줍니다.",
+      "org": "블루밍비트",
+      "date": "2026.12.09",
+      "ts": 1796750765000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxZXV1OUpINTRnMGNQM29oY0o1UWF4VU5xUXpPbF9rbm1nam43ZTFPcm8zb3k3UVZ3RFdMaGoxWXkwcy1FTEExVkFfY3FxY3V6?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
       "title": "트럼프 행정부, 15조달러 퇴직연금 대체투자 확대 규정 확정",
       "desc": "미국 트럼프 행정부에서 거대 규모의 퇴직연금 대체투자 확대 규정이 확정되었습니다.",
       "org": "블루밍비트",
@@ -616,6 +668,19 @@
     {
       "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
+      "title": "Simple's Looking Ahead to 2027 report brings strategic foresight to the year ahead for family offices",
+      "desc": "패밀리오피스를 위한 전략적 자산배분과 시장 전망을 담은 보고서입니다.",
+      "org": "The Detroit News",
+      "date": "2026.12.03",
+      "ts": 1796297830000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR2VjWTNmc0sxRXJKLTV1VFBSZ2N6ZTRtSUsxLWdrY3RSekJuTS04ZnZkUDk5cU5BOXNRM1dyVklJZjVZYnNvRlNYcThSQjNHLU5DcloyLXRDVDlEaDVZMzFhcFZBTG9Bd3JaemxheUwyaHE5aWVOT0NBWGxhbDc1Ui11MTVsa3pNT3VLX3dEWUczdmwzeEtCSk15YXJSTFFiWnZxSjhvcEJZem1CODloM1lrOFZLbW5MUnFGeVFGUWlXTFFveDJpdjduT1dPWjAwZUIyMl9XY1VRRG1CRU9nN3dnZFFIWUNvbkZXcA?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
       "title": "JP모건·골드만삭스운용…내년 투자 키워드는 분산",
       "desc": "주요 글로벌 운용사들이 향후 투자 키워드로 분산을 제시하며 리스크 관리의 중요성을 강조했습니다.",
       "org": "매일경제 마켓",
@@ -832,71 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWWMyZks2NEhMSVJvcHVrLVZqS1Q5ME8wcXBVLTBsS0ZmZWRQRUU0WU13U1I1VHNTdHV6MFpCSUVJUDJpZFVybFhSSzVqOUJTbDloaFlWSmJLUGFoT0J3dmNxZDBLYndXMEJTdXNTRTdpZWRhbkM5UVNSNGNxbGtVamMxeUNWXzZYb0tWVm5uVHZjenFSTUNSeXVMZXFtRHAwNDFtVXFCb0tTVjNEUjNRTGNNdFRlaXlGNkJGYjFPRFRfdTQ5?oc=5",
       "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "대체투자·사모시장",
-      "title": "국민연금, 대체투자 여력 확보…프로젝트펀드 비중 산정 제외",
-      "desc": "국민연금의 대체투자 여력 확보와 프로젝트펀드 비중 산정 제외 소식이 대체투자 시장 동향에 영향을 미칩니다.",
-      "org": "뉴시스",
-      "date": "2026.12.01",
-      "ts": 1796116021000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNbGlKa3BmVFU3dzM2dXQ3SU9La1FaX0Zza2NxS0V6TGRTbjJOZmRXZEk2OE45d1MwRGxQNE42NUpYYnQ3MHo3dVpFdWx4MXhVemRVWUI5UEVSa0tQR0dfatIBeEFVX3lxTE1hMGFnb2c1R0EydmFjZl9STndZUmFST3dQSDdBSmlPRmMzclRRYzNIRDBqNFZVdElLb1FUdEhJRDY2NnFDNlBHLUdEQ2NmazJrclZnd3g1NHY4WHBlTEQ1MTJIUjJBdGNJaGU4T3VLQUhQcHJraFBEZA?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "의료기관 가업상속공제 다시 포함…필수의료 조건부 유지",
-      "desc": "의료기관이 가업상속공제 대상에 다시 포함되며 필수의료 조건부로 유지됩니다.",
-      "org": "의협신문",
-      "date": "2026.12.01",
-      "ts": 1796106780000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CTjI2YmhZYU1PODFtZW0tV1I1YmR5LWRjNjJmcUZ5MlVpbTVlc0ZtOTBmZVlPUVpFQ2Nvb3hHaG9ZcS1zbENOQzhlTW5mYXhPQjNsS1ZQaFFNUHh2S2hXS3BNQ05SQ1g5NGV5VF9HelhTUQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "승계·세무·신탁",
-      "title": "주가 눌러 상속세 줄이기 제동…저PBR 기업 긴장",
-      "desc": "주가를 눌러 상속세를 줄이는 방식에 제동이 걸리면서 저PBR 기업들이 영향을 받을 것으로 보입니다.",
-      "org": "엠에스투데이",
-      "date": "2026.12.01",
-      "ts": 1796094412000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kQkVNNXVZOTF3c0FEclpqdURyemh5ZXFJa0VYempsYjlpRkczVGNVNHQyZkpKakZFOXluVFFLdzZBYjhJNGJFT1N0U1dPUHpYOWlhZWppZzYxdEZRVTRfbkhPbnZ3VTlUV2xzcdIBcEFVX3lxTE03NGFiQURjV1UwN2lLLTVFSE5oNWR5WjBKb1IwaW5QNHNqYlNDQWR3dk1KRkFZc2tWZUpFZHNBYnJCVjhwalBuVEVoMGNuRmZnMXZZNnp3Nzl0Q2RtaV9OMkRpaWxjYUdrdDJLMkRLMGE?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "'VIP'만 집중 관리하는 전문가 조언 \"주식 줄이기보다 분산할 때\"",
-      "desc": "고액자산가 전담 전문가들은 주식을 줄이기보다는 분산 투자를 할 시점이라고 조언했습니다.",
-      "org": "한국경제",
-      "date": "2026.12.01",
-      "ts": 1796077804000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52S1QwV2k1amtpQlRlMU9MeTFIWjdsbC1pYmNwQ2owU3FnSnJieE15WE04UWVySXNscFFzY0Zxc2dLRWFSQkdHWEJfNEJVa1U1SWsxY3AtbnV5UQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "평생 모은 부동산, 자녀에게 온전히 물려주려면",
-      "desc": "부동산 자산을 자녀에게 온전히 이전하기 위한 상속·증여 방안을 다룹니다.",
-      "org": "한국경제",
-      "date": "2026.12.01",
-      "ts": 1796076781000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DNXRzNjRtMUhHQmdPSmFCLWIyV3lGRlRuWGJxUXFrSVIxdmxaX0xrY2o5a3Jzd2NJaEwzQWRrTDQxYVY3QVdHd3RoQ2hOVEJUOHRJdXRPYkFfQQ?oc=5",
-      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
