@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-16T03:55:14.401Z",
+  "updatedAt": "2026-12-16T09:46:56.173Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,19 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "미래에셋자산운용, 2027 투자전략 제시…AI 성장주·인컴 자산 병행",
+      "desc": "향후 자산배분 전략 수립 시 AI 성장주와 인컴 자산 중심의 투자 방향성을 참고할 수 있습니다.",
+      "org": "https://www.moneystorm.kr/",
+      "date": "2026.12.16",
+      "ts": 1797402103000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9odGdOVXB0YlBYWUprbURNcG9aWXRCQ25tQko5M3dyaTBoaV9YVUVIbmwybnVzZHlfU1BlWUFNdzhEMWNVaVF5UkY5VkJzTzFRdFVWX3BrQnlEVExQLWlYNlYyazRIRjl0Wmc?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -259,6 +272,19 @@
       "ts": 1797192000000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rNllYQkkwU3FIZWtIRE1yMnFSLUc2VHBxeUNGSWloeDhSQXVoSy0wbWNwRkI3LW83OEc3N2tEdExJUTZGNEZHTkRCXzI2VkVjQllycDZ0T2wzaXh0?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "“집 한 채 물려받아도 세금 폭탄”… 30년 묶인 상속세, '중산층·다자녀 완화'로 물꼬 트나",
+      "desc": "상속세 제도 변화 논의와 관련하여 세무 및 상속 설계 상담 시 이슈 점검 자료로 활용할 수 있습니다.",
+      "org": "위키트리",
+      "date": "2026.12.13",
+      "ts": 1797147480000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16NlN4dEt1aFdDSFN1S2F2NXlUSkxncDlucG82LWZPYlRHeGZwLUlPaDdYTmxCRHRUNlc4dWpDQWRLUHp0cWw2Z2hfaFZiR1BLOW92R3hR?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -870,32 +896,6 @@
       "ts": 1796276051000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9US1U3NVJzejlCU0ZWQUUtV05YX0libkctXzgySmYyZndvT0N1bkZRZVhhMW1KNVRBdTluQ2JCMmNNN2lXQy1fMUxKdVNFbHdYTWc?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "한화운용·JP모간 “AI가 생산성 견인...분산투자로 변동성 대응”",
-      "desc": "AI가 생산성을 견인하는 가운데 변동성 대응을 위해 분산투자가 필요하다는 전망입니다.",
-      "org": "투데이신문",
-      "date": "2026.12.03",
-      "ts": 1796269426000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3eDZyck5QZG5lb1o0aVFMd0pKaDRSd0haWG5mVVRuSEEyaUVtZXhPVXRfR2d4VjVzRVltMUhleFFZejlkaEVHVHdIT25ZX1p6ZF9vYlYyeW5FX1cyR0xzSVA3Y0hZTnBEWEJoNU9OY9IBb0FVX3lxTFA3eDZyck5QZG5lb1o0aVFMd0pKaDRSd0haWG5mVVRuSEEyaUVtZXhPVXRfR2d4VjVzRVltMUhleFFZejlkaEVHVHdIT25ZX1p6ZF9vYlYyeW5FX1cyR0xzSVA3Y0hZTnBEWEJoNU9OYw?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "시가로 발행한 전환우선주, 보통주 전환 차익에 증여세 못 매겨",
-      "desc": "시가로 발행한 전환우선주의 보통주 전환 차익에 대해 증여세를 부과할 수 없다는 판결 내용입니다.",
-      "org": "법치뉴스",
-      "date": "2026.12.03",
-      "ts": 1796262232000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZQUZGZDBiOTFxeE1VOVpYYV9CUFdKaHhvZzZweDFJRGZILUxoSnNWamZrZTJqQ0Z0UnNMWkRuTnVqRzBXM3hhN0RBRTl3V01CWmtnSnNUWmNfWGdHY1k5Y3N1bUluVDZG?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
