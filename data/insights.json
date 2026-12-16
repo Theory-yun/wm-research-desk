@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-16T09:46:56.173Z",
+  "updatedAt": "2026-12-16T19:06:39.856Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,19 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "도이치은행 설문조사에 따르면 금리가 패밀리오피스 자금 조달의 가장 큰 동인이다",
+      "desc": "금리 환경이 패밀리오피스의 자금 운용 및 조달 전략에 미치는 영향을 파악할 수 있다.",
+      "org": "Private Banker International",
+      "date": "2026.12.16",
+      "ts": 1797417526000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVNCZFpobDNBczRZR2F5Y0swQjNXOVdxbjRFS2taYTBWcE1VenJIeGczUXdvSlhzc24ycXJKcEpuZHdRLTNjeXVVbHdseUtfeTVLeWdocUNybDFMSHJWWTZQX0pfbGhXYU5wSHE1ekdJTUhWaUxUOS02TGJaS3o4MzBpSXU1eGNPVm9NQVJDM0RxWXB4MlE?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -883,19 +896,6 @@
       "ts": 1796276951000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tWVRJOWROQUZPbV9tc1BHUWZlb0VuM0hKX1JmaXRCWVBoaTkxcGRzZDU0bUdxelBVS1RBZFdLNjBfbVA2U3E0WDBKN3phc1Z0WF9wMQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "“미국 대형주 오를 때 한국 주식은?”…JP모간과 한화운용이 본 향후 10년",
-      "desc": "JP모간과 한화운용이 향후 10년 동안의 미국 대형주와 한국 주식의 전망을 분석했습니다.",
-      "org": "매일경제 마켓",
-      "date": "2026.12.03",
-      "ts": 1796276051000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9US1U3NVJzejlCU0ZWQUUtV05YX0libkctXzgySmYyZndvT0N1bkZRZVhhMW1KNVRBdTluQ2JCMmNNN2lXQy1fMUxKdVNFbHdYTWc?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
