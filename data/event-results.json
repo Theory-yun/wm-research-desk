@@ -1,6 +1,6 @@
 {
   "note": "캘린더 일정의 결과. 대부분 scripts/collect-calendar.mjs가 자동으로 채우며, method가 manual인 항목은 사람이 직접 입력한 것입니다. status가 final이면 다시 덮어쓰지 않습니다.",
-  "updatedAt": "2026-12-17T02:15:18.682Z",
+  "updatedAt": "2026-12-17T15:21:19.320Z",
   "results": {
     "2026-10-22|bok": {
       "status": "final",
@@ -274,6 +274,19 @@
       "sourceName": "BLS — Consumer Price Index",
       "sourceUrl": "https://www.bls.gov/cpi/",
       "collectedAt": "2026-12-11T01:56:27.327Z"
+    },
+    "2026-12-17|ecb": {
+      "status": "final",
+      "headline": "기준금리 인상 — 2.75%",
+      "details": [
+        "유럽중앙은행(ECB)은 2026년 12월 17일 회의에서 금리를 인상하여 핵심 금리를 2.75%로 올렸습니다.",
+        "근거 헤드라인 5건 · 예: \"ECB raises interest rates again under \"cloud of uncertainty\"\" (Reuters)"
+      ],
+      "method": "ai-news",
+      "model": "gemini-flash-lite-latest",
+      "sourceName": "Reuters 외 뉴스",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5",
+      "collectedAt": "2026-12-17T15:21:19.320Z"
     }
   }
 }

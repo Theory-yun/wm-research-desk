@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-17T02:15:25.568Z",
+  "updatedAt": "2026-12-17T15:21:48.017Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -121,6 +121,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "일본·호주, 아시아 사모펀드 시장 회복 주도…상장기업 인수 5년 만에 최대 전망",
+      "desc": "일본과 호주가 아시아 사모펀드 시장의 회복을 주도하며 상장기업 인수가 5년 만에 최대를 기록할 것으로 전망됩니다.",
+      "org": "뉴스워커",
+      "date": "2026.12.17",
+      "ts": 1797487017000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MOE92NTM3YkhfbjVucUdHbGFwSEZGSGdqRXc3U3BESm8yUmlVVUkxc0pYWFk5Y0t1MW5fVjRVZk14eVpLQVFOX1VVOXhrV0ZiYnRGdGQzeUdBNnl1M3JFSW9jeG1UaG54UmxIM2JFNWjSAXRBVV95cUxOYWttVjNNM0otOEI0dmpSYlZLVVlOeEpxcktpajd2TGE4OWRfWEVHRDUtLXFjaVo3MEdUU1V5WlZNZ0IzZFVnbEJnTDRtbEdCbkg4ZnltY2FCeHJYWHNwQjV6SmQ2UzRDVEpYY1JrZTZkdG5RWQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-flash-lite-latest)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "글로벌 F/O 동향",
       "title": "도이치은행 설문조사에 따르면 금리가 패밀리오피스 자금 조달의 가장 큰 동인이다",
       "desc": "금리 환경이 패밀리오피스의 자금 운용 및 조달 전략에 미치는 영향을 파악할 수 있다.",
@@ -183,6 +196,19 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSks1RXBURVJxazFuNDhONFhSLW1zQ2NGNGNpZl9KS2h6MEY5RjFmMjJ2S0wta21MZ2JOa1dBbnhqNDlSU3M2V29Sbkx6TVdTQlAwemFGQXBBRVRrd0Ryd3VWQmhES0hqTExHUzZySGFrNHp1dGFNNVhuZDkzTmlYcGxBMk85dWVfbl9UbG1WZ0dTSEE5bzJvamJ0Z1dKMUljRHNwTUVB?oc=5",
       "lang": "en",
       "classifiedBy": "AI(gemini-3.1-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "2027년 전망: AI가 결정적 단계에 진입",
+      "desc": "2027년에는 인공지능(AI)이 결정적인 단계에 진입할 것으로 전망됩니다.",
+      "org": "Vanguard Research",
+      "date": "2026.12.15",
+      "ts": 1797310800000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEZ4R3FESGZOTU5QM0tIcENiOWhxNEt3VkN1dUhYd2s0ajh1Y3V3dzVVcEJmZXBOMWNrZHFjVHdZYmthaUlhU21DZkY1RXFXQ1o1RnRKX0ZxTngwR0F1ajJLS0k5X0tDLUNieHoxUFlOOGZoYWVCcHYxdTQzM2w2MzRjOERsRkdZNkdUUG5zSTFTbElPRDJKb3F4dGltVUdXYUVyRC1zTWdUQmQ2bGQ3aTRB?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-flash-lite-latest)"
     },
     {
       "stars": "★★★★☆",
@@ -471,6 +497,19 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
+      "stars": "★★★★★",
+      "category": "승계·세무·신탁",
+      "title": "2026년 상속세 및 증여세법·조세특례제한법 개정: 저PBR 상장주식 평가 특례 및 가업승계 세제 개편",
+      "desc": "2026년 상속세 및 증여세법과 조세특례제한법에서 저PBR 상장주식 평가 특례 및 가업승계 세제가 개편되었습니다.",
+      "org": "법률신문",
+      "date": "2026.12.10",
+      "ts": 1796866347000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55SElpdEQ3V2NNVlVLTWxNV2RmSndibUVxT3BqVXBTMGY4YzB4bmJTVUFhanNnLS1mTzhTUTdCaGN0RjJYenJBdUM1ak5mdDNtSXJKSDlLNlM1Wm53MURLR3FNZ3JTWkxQWDUzYlp30gFyQVVfeXFMTVhxR3FmY1psZ1NnNWIxcGt4UVpDRXpFTmg3SF9ZUlRtbk5UYmNoSVFUdmdkcnB0bWpHd19fQW9GZGltY2FERHlIQW5IQkxkeXdud1dCTnBfaWROUlZ6MjJqY2hkMjhGS2FDbkpxcktrZjl3?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-flash-lite-latest)"
+    },
+    {
       "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
       "title": "한국 싸지만 미국이 낫다…美 4분기 이익 29.5%↑ 전망",
@@ -705,6 +744,19 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
+      "stars": "★★★★★",
+      "category": "자산배분·시장 전망",
+      "title": "예금서 증시로 옮겨간 뭉칫돈…부자들, 내년에도 주식·ETF 주목",
+      "desc": "부자들이 예금에서 증시로 자산을 옮기며 주식과 ETF에 주목하고 있습니다.",
+      "org": "이투데이",
+      "date": "2026.12.06",
+      "ts": 1796534460000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vVzE4bnhncW4xZ1d4UlFCd0JLeE9relV5SEtTakhyaTNhd1cyYUQ4bW8xMVNXSEgzTTRDamhYVWxyem1rSW8tejZ4b0czOEp0OVItcA?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-flash-lite-latest)"
+    },
+    {
       "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
       "title": "초저금리 시대의 종말…부자들이 자산 70%를 미국채에 넣는 이유",
@@ -846,58 +898,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sNjZmeFRjTExOb2xPT0N1bVlTeTVERGwxcno2bE5RUkMtNmpFeEtUbzVKd3I0cEltenZ1THhkcGlLbk5zbk83dlphNzJ2UnpHekE?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-flash-lite-latest)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "상속·증여세 줄이려는 ‘주가 누르기’ 제동… 관건은 ‘예외’ 요건",
-      "desc": "상속·증여세 절세를 위한 주가 누르기 행위에 제동이 걸리면서 예외 요건에 대한 관심이 높아집니다.",
-      "org": "시사위크",
-      "date": "2026.12.03",
-      "ts": 1796286107000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oMVdsWk9mQkROTFZXbG5ZclNHMDNLa2o1dlVaejJmSmgyZ0hCM0UzaEZjS0VWNnRpNXBNZnFQRm5IS0RGVTBfX1VVbm5nQlJvSHVucldhSjNJbjlyYjJINW95U0pLTFRnWlo40gFvQVVfeXFMTXpnQzJ4RHNvbWt4bTNDQjZyMERqdjBUdF9XMXFycjI1LTI5VnpaMTFpaFIxS29ENVMtbVlZbktLOFdSUDNZN2VycGczNzRWVjNuZzE1SnR6VGFIS0ROcnVvVEN1RnB2Ujd4QkJMZ0NJ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-flash-lite-latest)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "JP모건 'AI 투자 아직 초기 단계', '향후 10년 미국 대형종목 연평균 기대 수익률은 7.5%'",
-      "desc": "AI 투자가 초기 단계이며 향후 10년간 미국 대형종목의 연평균 기대 수익률을 전망했습니다.",
-      "org": "비즈니스포스트",
-      "date": "2026.12.03",
-      "ts": 1796281508000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UN2NiUEVqYzlXYjNoU01CQm93VG1BZ1F1eU1CZVZqd0t5T01EdHhrakpkLXpYNDlBY21FV0RzVF9TbjNhWXlkbHE0eVBKRG1mMDJScUdUaWQtemwwdWV1T0tPZmZ1NjZlT0hsUnRSaEhaTEk?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "\"주식·채권만으론 부족\"…JP모간이 제시한 AI 시대 투자 전략",
-      "desc": "AI 시대에 주식과 채권 외의 추가적인 투자 전략이 필요하다는 제언입니다.",
-      "org": "머니투데이",
-      "date": "2026.12.03",
-      "ts": 1796281061000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wWURFRW9HaG5wTVZWTjhJVkpMQ3hHNUlqdlJJeDRCZkw3eDNFM3BvTGxNcHFVVWpfRDhQcElMRmRhXzhYS2VBaHdoWDZUdUpjSFVWLUhWUlQ0UnpBREptak4tRWowUlhI0gFuQVVfeXFMT3NhRnV0TmNBV3lNV1lFbVk0Ql9BUVZCeU1zTFJ6RVhuU3d2ZGhkak1WXzBVX0ZtbGdpbVY1VnNDSXloVVlaRXFIOEZRb3dVdWh0OVFCZDg5YmliV2FBbWd1UzdUUDViVEwxVzBNelE?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "AI가 높일 생산성, 투자수익률도 끌어올린다…JP모건의 전망",
-      "desc": "JP모건은 AI가 가져올 생산성 향상이 투자수익률을 끌어올릴 것이라는 전망을 제시했습니다.",
-      "org": "비즈워치",
-      "date": "2026.12.03",
-      "ts": 1796277722000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sajhkc1VsNmZZMi1XbTlFQUExSjRJMmhFcGVtZWtEcXpCQS1BSVNBZFR6MWRPcUJnMjdjcUVJRm5USGRjV0NzRVhhWHNrQUZBbU05TW1TTm9hZGx4UjhxYXB1VUNlUzhwNFE?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
 }
