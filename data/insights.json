@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-16T19:06:39.856Z",
+  "updatedAt": "2026-12-17T02:15:25.568Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -220,6 +220,19 @@
       "ts": 1797265156000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TdHZ4R1hCekVFNFdBbEV1ZGtuWjJSYk5UeUM0YTQzSDN4M0M5NUxFb3lBS1hoRl9XWERfSFRXbUpUcnh2Nk8zUnF0ZmFpOTVEalZpNldwMmNqUUk1R0FUUndOT0lmendRaGdPSG8zVzg?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "\"사모대출 받은 기업, 돈줄 마른다…'구조조정 금융' 찾는 곳 늘 것\"",
+      "desc": "사모대출 시장의 동향과 구조조정 금융 수요 증가 전망을 전합니다.",
+      "org": "한국경제",
+      "date": "2026.12.14",
+      "ts": 1797229813000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KNXZlb1dfSl9yaFhsUExkREVBWlZ2a19iR0I1SGpaNXdfSGF4WHZIeXg0TWpneDJScE14c2pKYjhpMmFsUlJGVXZKaGRneC1wWkIwZHI2SDhCdw?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -883,19 +896,6 @@
       "ts": 1796277722000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sajhkc1VsNmZZMi1XbTlFQUExSjRJMmhFcGVtZWtEcXpCQS1BSVNBZFR6MWRPcUJnMjdjcUVJRm5USGRjV0NzRVhhWHNrQUZBbU05TW1TTm9hZGx4UjhxYXB1VUNlUzhwNFE?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "JP모간, 한국 장기 성장률 전망 0.3%p 상향…반도체 이익률은 왜 낮아질까",
-      "desc": "JP모간이 한국의 장기 성장률 전망을 상향 조정한 내용과 반도체 이익률 관련 분석입니다.",
-      "org": "더밸류뉴스",
-      "date": "2026.12.03",
-      "ts": 1796276951000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tWVRJOWROQUZPbV9tc1BHUWZlb0VuM0hKX1JmaXRCWVBoaTkxcGRzZDU0bUdxelBVS1RBZFdLNjBfbVA2U3E0WDBKN3phc1Z0WF9wMQ?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
