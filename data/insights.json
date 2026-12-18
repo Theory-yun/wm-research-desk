@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-18T01:25:18.870Z",
+  "updatedAt": "2026-12-18T15:16:45.231Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -120,6 +120,32 @@
       "curated": true
     },
     {
+      "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "After a year of shocks, family offices rewrite the plan for 2027",
+      "desc": "다양한 충격 이후 글로벌 패밀리오피스들이 2027년 자산배분 계획을 재수립하고 있다는 동향입니다.",
+      "org": "Crain Currency",
+      "date": "2026.12.18",
+      "ts": 1797591600000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHVVRUFlR2VoZjlUaWt0OEZaeVFlR2hkNXdBWmc4Q0FXOWVTZjdOWnRfMEVmR21qUzR3SXlhOGF2cHRCclJ3eXhNWlprYk5MeV90VkVHLWoyTC1BZzVWemxjN1NxY3NOVXE0NWZ3ZjNTU25pQlh3RzhuRE5BZXFYNlozajF6MnY1R3l3MzlIcHdZWVp3RGpjSzViUjk0R1RmNENCSg?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "한방병원·한의원, 가업상속공제 대상에 포함…지역의료 연속성 확보",
+      "desc": "한방병원과 한의원이 가업상속공제 대상에 포함되어 관련 업종 고액자산가 세무 상담 시 적용할 수 있습니다.",
+      "org": "한의신문",
+      "date": "2026.12.18",
+      "ts": 1797568740000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsOHFtTjJFNlVNSTZqZ25JMXo4NnRLSHRyZllHSm9KYnBWTWVxcHN4UUszbnkycFE0S2ppV2c0ZUhyYlRsSGc4SVdUWldQXzhyUkJ1TEU2MmFIRHdna01NNkF0YXBjUlhWdWJsUGx5QmYyQQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★★",
       "category": "글로벌 F/O 동향",
       "title": "Family Offices to Increase Hedge Fund Allocations: Survey",
@@ -142,6 +168,19 @@
       "ts": 1797523200000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hblRxQlJ3RjE3Q2NZNXgyOTFrWUl5djNfeFNTdUFvc2hYZDE3R185S3lMZnhJYVFoUHJNYzlYaUtST0oyNTF3MUlCWFA3dmxydV9CNHFrT3RMdTBrN1c1SNIBeEFVX3lxTE1ETU9Qa2lZSnhXOHUxV0VpSG84NnN3X0RTM1RsLTRvZ3dPbDFRZEt3Xzh5TElLSHdtUjU4MWdtaGk4T3kxVk9yOUVUTkFEOFhhR2duV3BFVWVBbDVhZ2pNdHY5dy1tWVpzLU1EanZEWHNBNDE1Qm5xYQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "사모펀드 보유 기업 미국 IPO 조달액 감소, 2027년 반등 전망",
+      "desc": "사모펀드 포트폴리오 기업의 미국 IPO 조달액 감소 및 2027년 반등 전망을 담아 사모시장 동향 파악에 유용합니다.",
+      "org": "데일리바이트",
+      "date": "2026.12.18",
+      "ts": 1797521111000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZWpWR2tyUHI2SUtkaDJGSEFta0FBay1xZVJEWUtoTGNGOHV3VnlaRkp6ZG9ueVMxSE84SnlzT1BiSWotd0d0UWlfQXlPWHBCT1NrWjNIdzdmSDRUb2N0NW84aU1NenFYSW5IcGJqT0hTUDl5MGUyOVlyNUN3MmRPM0FMNHRURXo5ZTluaEpBZjYyUjRtY2NLMw?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -858,45 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXpCejBpOXAtRURWWnRBWWRjNGVIWXBUM2tpd3YyYU1oN0RlSmRXeVhIZHJndFRIbG5qT2xBTzdra25hZjZRUjJSX0w3LXQtcnYtNUduUzlDeDYxSTBKTkVGc2Q5VmNyUnJKWVRMZFpCSVd5Y2ItLUgtRk1QNW9aejUydUZJZkFPM0wxR1pZb2NXTTFuZlBzRWVwc01KVzlWX3NkUU00SQ?oc=5",
       "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "대체투자·사모시장",
-      "title": "JP모간 '대체투자 30% 담아야…채권 기대수익률 20년래 최고'",
-      "desc": "글로벌 금융사의 자산배분 전망 및 대체투자 권고 비중을 담고 있습니다.",
-      "org": "한국아이닷컴",
-      "date": "2026.12.04",
-      "ts": 1796342006000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tVEJBazJtZnF5YVBubUNaMVlIQVFmZ09HV1FzbXFXZG8zdFpmWF9Va0F3Qy1GZ2lXWW9vN3ZYUGJhU3lPYXBUcGFPWlg3UkprNGUxc2p3NWFrLVJEcmhSdnNvNi1nS3k2cHpR0gFvQVVfeXFMTjVNVHdIUkEyOVREaVZIRTFHQW4ybzFFWVJyUGNacmtRU2d3RUNPaXVLdFJaOEE3RXpqTEltdHZsZjZPYVp3MXFHbGFReF8yb29IeGxuT3RGT010RTkyOElNM0dCZ3A4UmtHSmZwdDlJ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "세룰리, 미국 패밀리오피스가 6조 4000억 달러 이상의 자산을 관리하고 있다고 밝혀",
-      "desc": "미국 패밀리오피스의 총 운용 자산 규모를 보여주는 통계 데이터입니다.",
-      "org": "Cerulli Associates",
-      "date": "2026.12.04",
-      "ts": 1796315717000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkxZRzQ4LWFXMUJlNkpFdV9JbVhiVU5KeVlfQWU4YmM0SWw0MjhNakxkd2pNTjRuVkZvTHQzY3lDWC1zN080X0xRenpYNHN6N3NETnNJZ3RLMEREU3dLSlh3anJwekF2N29TMTNwU19Ka2tlS2RiX3B3MUdxZHl3UlJfWDNnN0NiVzUxc2lOZHItblpmTlNCQUxyWEVFaG9xT2QxTl9LdEFRYXZIVG5Ba2Fn?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "대체투자·사모시장",
-      "title": "고액 자산가들이 사모 신용 시장으로 돌아오고 있다고 전망",
-      "desc": "고액 자산가들의 자금이 다시 사모 신용 시장으로 유입되고 있다는 전망이 나왔습니다.",
-      "org": "TradingView",
-      "date": "2026.12.04",
-      "ts": 1796310985000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tMUpqQkhwaUtmeEJ2TFF5VWpYNWExa0d2Y1V4bzlUU2VkdFVWOGRRYURUcm9yM3BCOEJack5LY2k5WXFsU01OTHlDVjQwTW1xNFRvZUZfQ0NTd3dFX3hXOVpkb0NiSmYtSmhuLTRrajhyLXJ5djh2TQ?oc=5",
-      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
