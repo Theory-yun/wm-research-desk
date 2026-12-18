@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-17T15:21:48.017Z",
+  "updatedAt": "2026-12-18T01:25:18.870Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -120,6 +120,32 @@
       "curated": true
     },
     {
+      "stars": "★★★★★",
+      "category": "글로벌 F/O 동향",
+      "title": "Family Offices to Increase Hedge Fund Allocations: Survey",
+      "desc": "패밀리오피스들이 헤지펀드 할당을 늘릴 계획이라는 설문조사 결과이다.",
+      "org": "The Full FX",
+      "date": "2026.12.18",
+      "ts": 1797548489000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0hQWkZlenBFMG92emRpRVhieDR0SktLY01WVXBMVlhodHlSbUJhUGtXT3BxTlRZdTFJTDJuT0RVOU1rRVM5NG92cVg5bTZkaGhSNU9fZzNQMF9YSXZ1Z3BGQlVCUlpVZ2ZOQnVDQy1Db0tncU54Sld4QzY1N0g2dkxRMjNtQQ?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "\"20억 집 물려받으면 세금만 4억\"…30년째 제자리인 상속세",
+      "desc": "장기간 개정되지 않은 상속세 제도로 인해 부동산 상속 시 발생하는 과도한 세금 부담을 다룬 기사이다.",
+      "org": "뉴시스",
+      "date": "2026.12.18",
+      "ts": 1797523200000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hblRxQlJ3RjE3Q2NZNXgyOTFrWUl5djNfeFNTdUFvc2hYZDE3R185S3lMZnhJYVFoUHJNYzlYaUtST0oyNTF3MUlCWFA3dmxydV9CNHFrT3RMdTBrN1c1SNIBeEFVX3lxTE1ETU9Qa2lZSnhXOHUxV0VpSG84NnN3X0RTM1RsLTRvZ3dPbDFRZEt3Xzh5TElLSHdtUjU4MWdtaGk4T3kxVk9yOUVUTkFEOFhhR2duV3BFVWVBbDVhZ2pNdHY5dy1tWVpzLU1EanZEWHNBNDE1Qm5xYQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★☆",
       "category": "대체투자·사모시장",
       "title": "일본·호주, 아시아 사모펀드 시장 회복 주도…상장기업 인수 5년 만에 최대 전망",
@@ -133,6 +159,19 @@
       "classifiedBy": "AI(gemini-flash-lite-latest)"
     },
     {
+      "stars": "★★★★★",
+      "category": "자산배분·시장 전망",
+      "title": "미래에셋자산운용, 2027년 투자전략 제시…AI 성장주·인컴 자산에 주목",
+      "desc": "미래에셋자산운용이 AI 성장주와 인컴 자산을 주목할 핵심 투자처로 제시한 2027년 자산배분 전망이다.",
+      "org": "Korea IT Times",
+      "date": "2026.12.17",
+      "ts": 1797476286000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDaDgzbHZTQWJrOURQX0tLcGVMN3NrdFU2U3hxR29CVGtkWmlJS19rcXB4cnFwWXpieFFQRHFaeUswQkFQQjkzRzB2dVNEbTdqeFA3aVJLZDVEdUVuVnhvNVl4R2ZxaVE0cEpJRWVzUnM?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★☆",
       "category": "글로벌 F/O 동향",
       "title": "도이치은행 설문조사에 따르면 금리가 패밀리오피스 자금 조달의 가장 큰 동인이다",
@@ -143,19 +182,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVNCZFpobDNBczRZR2F5Y0swQjNXOVdxbjRFS2taYTBWcE1VenJIeGczUXdvSlhzc24ycXJKcEpuZHdRLTNjeXVVbHdseUtfeTVLeWdocUNybDFMSHJWWTZQX0pfbGhXYU5wSHE1ekdJTUhWaUxUOS02TGJaS3o4MzBpSXU1eGNPVm9NQVJDM0RxWXB4MlE?oc=5",
       "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "미래에셋자산운용, 2027 투자전략 제시…AI 성장주·인컴 자산 병행",
-      "desc": "향후 자산배분 전략 수립 시 AI 성장주와 인컴 자산 중심의 투자 방향성을 참고할 수 있습니다.",
-      "org": "https://www.moneystorm.kr/",
-      "date": "2026.12.16",
-      "ts": 1797402103000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9odGdOVXB0YlBYWUprbURNcG9aWXRCQ25tQko5M3dyaTBoaV9YVUVIbmwybnVzZHlfU1BlWUFNdzhEMWNVaVF5UkY5VkJzTzFRdFVWX3BrQnlEVExQLWlYNlYyazRIRjl0Wmc?oc=5",
-      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
@@ -199,6 +225,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "주가급락에 사모펀드 투자회수 '비상'",
+      "desc": "주가 급락 현상으로 인해 사모펀드(PEF) 업계의 투자금 회수(Exit) 과정에 비상이 걸렸음을 보여주는 시장 동향이다.",
+      "org": "매일경제",
+      "date": "2026.12.15",
+      "ts": 1797324103000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05eTJDOHYxUUxoZVNUX2J2dU90cmRmZ3VGeVRKZkstb3JJRlhUZzdCTVY0S3pIQVdiU3M4cDNOWGo5Z0ViUGI2OV9iM1k5amU1alE?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
       "title": "2027년 전망: AI가 결정적 단계에 진입",
       "desc": "2027년에는 인공지능(AI)이 결정적인 단계에 진입할 것으로 전망됩니다.",
@@ -233,6 +272,19 @@
       "ts": 1797286620000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZN2R1SUd2OXJ0M0F0Q194c2tKYzFTNTU5Szk3czNSWl9CNmFJSHI1NGxpREpUR19EcElvbTNlY2FqZGl4RWVMNFl5azAxZDFVQlJGMW9lV3lIOFl6N0MzYQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "[세무, 톡!] 멈춰 있는 상속·증여세, 부담은 계속된다",
+      "desc": "제도 변화가 멈춰 있는 상속 및 증여세로 인해 자산가들이 겪는 세부담 지속 문제를 다룬 세무 칼럼이다.",
+      "org": "이투데이",
+      "date": "2026.12.15",
+      "ts": 1797282000000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xcFJJRE5ueDBhX2hzLUt1cXYzSnRfa256NnE2TEZCNnZwLWdPalczWEtSTXE2MUJhVk9NaHJodTdmTVhyRVlTa2UybWJybENlOG5FdA?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -337,6 +389,19 @@
       "ts": 1797147480000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16NlN4dEt1aFdDSFN1S2F2NXlUSkxncDlucG82LWZPYlRHeGZwLUlPaDdYTmxCRHRUNlc4dWpDQWRLUHp0cWw2Z2hfaFZiR1BLOW92R3hR?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★☆☆",
+      "category": "글로벌 F/O 동향",
+      "title": "패밀리오피스 CEO, 비트코인 건너뛴 이유 설명할 날 온다",
+      "desc": "패밀리오피스 최고경영자들이 비트코인 투자를 건너뛴 이유에 대해 설명해야 할 시점이 온다는 글로벌 시장 시각을 다룬다.",
+      "org": "BeInCrypto",
+      "date": "2026.12.12",
+      "ts": 1797057919000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtSzdDNmEyWDdjMjUyZ20yYy1tUG5QNU1OU2thY29FZ2NTaGZ6YmZpYk1tTWJiZHNhRWtmS00yNEVkcEI4RHJoV1F1X0FEQzY0WkhJQVZKUE41aTRSMGhMNTZRc21DLU84QjdFaXdudWZYSE51RkE?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -833,71 +898,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tMUpqQkhwaUtmeEJ2TFF5VWpYNWExa0d2Y1V4bzlUU2VkdFVWOGRRYURUcm9yM3BCOEJack5LY2k5WXFsU01OTHlDVjQwTW1xNFRvZUZfQ0NTd3dFX3hXOVpkb0NiSmYtSmhuLTRrajhyLXJ5djh2TQ?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "318명 패밀리오피스 임원 보수 공개: 2026년, 100만 달러 연봉은 이제 '기본선'?",
-      "desc": "패밀리오피스 임원 보수와 관련된 글로벌 설문 및 통계 데이터입니다.",
-      "org": "PANews",
-      "date": "2026.12.03",
-      "ts": 1796308950000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lUW5MdFBGODRyTURJMVNobTUxNDBoOEJUc0VmbDF4ek5IVmhDQUV1Y2I4V2lkLVJIZGt2VjV5a1BzZENkVGpKcmQ2RGxJV1ZoRkZCUG5IOFUtQklqTDNwY1g2X21nang3U1hMaVExSUpQTlhGVHlaSWJvR3EyMm8?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "여성 억만장자 증가율이 남성 추월; '문샷'을 주목하라 – UBS 연구",
-      "desc": "억만장자 트렌드 및 자산가 동향을 분석한 UBS 연구 보고서 발표입니다.",
-      "org": "Family Wealth Report",
-      "date": "2026.12.03",
-      "ts": 1796301266000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMjZET0xkVlRxSmdkcVNjZXotLXdiUEVReUlHMk90MGNKbW1NUjMzTFJSQ2poVzl2QkNwOTh6WW9QNk5tNEZOY0VwQ01sTWg5ZVJVWTVQQjdMUU1CYjN3TVFUaGd0WkFpblVEYlRQRFdlZEFHUm9uc2pSUTdwcU9kVEdYUjNjc25jcEpYbmdXcGRaaVRsdGZBYWxKZjRDMUpMV2QxOFRYYllvM0MwdjBMelg3Q2hTTDIxbDFYRTZyTEZiU1VNOFZSYnRnRzNrdHJ2V2Vudnp3cGI2cl83eE9GaFF0T3dSS0xYN1Y1YlRQeDgwQjIxQ3hkQWxEamRFT2hZS0cycUJ4cw?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "패밀리 오피스를 위한 다가오는 해의 전략적 선견지명을 담은 보고서 발간",
-      "desc": "패밀리 오피스의 다가오는 해를 위한 전략적 전망 보고서가 발간되었습니다.",
-      "org": "Detroit Free Press",
-      "date": "2026.12.03",
-      "ts": 1796298191000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNmFMZDY2dFY2NGQ3UHFzSi01Si0zSUl3eXluN01hbldtZTQ2QVhPNVB5dzJEZmhOWHJ2bDE0WWdFTHFPRkdySkRPN2FjSkc0MDVfLVA4aEFtZ0U2ZUphcHdUcW1tX29DTWtudk1FbTJUaXMwaVhxSmZvYk5yNjJsazNCZEtmTVY5SGJ1MTZ6UnpYQzc2bXRybEt4QldtUlRmaHZRSGZqN2c2YnFPUjJ5eXFEY1JPUjFkZVJxZDZNMjVKQ2tMUjZXUVFBWUY4U090RTZYblV3MkJNMHZBeGhwRWY0Vnc?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "Simple's Looking Ahead to 2027 report brings strategic foresight to the year ahead for family offices",
-      "desc": "패밀리오피스를 위한 전략적 자산배분과 시장 전망을 담은 보고서입니다.",
-      "org": "The Detroit News",
-      "date": "2026.12.03",
-      "ts": 1796297830000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR2VjWTNmc0sxRXJKLTV1VFBSZ2N6ZTRtSUsxLWdrY3RSekJuTS04ZnZkUDk5cU5BOXNRM1dyVklJZjVZYnNvRlNYcThSQjNHLU5DcloyLXRDVDlEaDVZMzFhcFZBTG9Bd3JaemxheUwyaHE5aWVOT0NBWGxhbDc1Ui11MTVsa3pNT3VLX3dEWUczdmwzeEtCSk15YXJSTFFiWnZxSjhvcEJZem1CODloM1lrOFZLbW5MUnFGeVFGUWlXTFFveDJpdjduT1dPWjAwZUIyMl9XY1VRRG1CRU9nN3dnZFFIWUNvbkZXcA?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "JP모건·골드만삭스운용…내년 투자 키워드는 분산",
-      "desc": "주요 글로벌 운용사들이 향후 투자 키워드로 분산을 제시하며 리스크 관리의 중요성을 강조했습니다.",
-      "org": "매일경제 마켓",
-      "date": "2026.12.03",
-      "ts": 1796286844000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sNjZmeFRjTExOb2xPT0N1bVlTeTVERGwxcno2bE5RUkMtNmpFeEtUbzVKd3I0cEltenZ1THhkcGlLbk5zbk83dlphNzJ2UnpHekE?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-flash-lite-latest)"
     }
   ]
 }
