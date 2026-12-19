@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-19T01:12:08.744Z",
+  "updatedAt": "2026-12-19T14:34:56.431Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -159,6 +159,19 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
+      "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "직접투자를 통한 스튜어드십 재조명",
+      "desc": "패밀리오피스의 직접투자 및 자산 운용 방식 동향입니다.",
+      "org": "Family Wealth Report",
+      "date": "2026.12.18",
+      "ts": 1797564810000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdTFJczRyRnpUUldrZDZYM3ZmNVBxN1hfQ0l1SEZUUjFsakhHVXNPODJnb3FBY084RjJrbmpLMHhjWFRuckZPYlRsZXNyQ0syemRXZWtKRF9lM2lmMFVDUkNEaUg1VDJCWl9lekxySVItMG5CbzM5SDVlR3BhUnJsV1dxRW9DdFpvNXhEaG9rUW5pWnZoLXQzemE3cVdtUQ?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★★",
       "category": "글로벌 F/O 동향",
       "title": "Family Offices to Increase Hedge Fund Allocations: Survey",
@@ -199,6 +212,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "포트폴리오를 넘어: 현대적 패밀리오피스 구축하기",
+      "desc": "현대적인 패밀리오피스의 구조와 운영에 대한 리서치 내용입니다.",
+      "org": "Marex",
+      "date": "2026.12.17",
+      "ts": 1797515209000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmRoUUhObnpDbUUxbloyNHpzamVJLUwwSUlhbXVCU19KQU5JM1pOOGpPZUo3NVNwQ2pPdHJpbVZXcHYzZmkzOC00SWhTbkd2ZEFDWkhhWWhTSEpQVWFTN1RJQ3dzODRHakVkeEJwblZyNmxLNGJQNTNZSXkyTXpXOE45UFVsc19YMlphY2NBcldRQQ?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "대체투자·사모시장",
       "title": "일본·호주, 아시아 사모펀드 시장 회복 주도…상장기업 인수 5년 만에 최대 전망",
       "desc": "일본과 호주가 아시아 사모펀드 시장의 회복을 주도하며 상장기업 인수가 5년 만에 최대를 기록할 것으로 전망됩니다.",
@@ -226,6 +252,19 @@
     {
       "stars": "★★★★☆",
       "category": "글로벌 F/O 동향",
+      "title": "사우디 은행 가문, 글로벌 개편의 일환으로 런던 패밀리오피스 확장",
+      "desc": "글로벌 가문의 패밀리오피스 조직 및 거점 확장 동향입니다.",
+      "org": "Bloomberg",
+      "date": "2026.12.16",
+      "ts": 1797428104000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY1JkTnV4RXZzMnZuYk5DYTl1bHo5V0V6OHBLYjJNRVVPXzlmY2tPVE5lR2lXSDBkZGFQc0w5Q1FJN3k0OHhFazVONmdhamtUNTgySHZhN19VRnVnSHNKTUNEWG1xdVQtTTRjRmRIN0VaQm5NOEk5SXIyU1Fra05WNGJtekh4cWl1NEdlMnhkbVpZSWxvLWVlclBwT3padHlIcmFXd0hwTXJGTzl3NnRHcWVoYTFrQQ?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
       "title": "도이치은행 설문조사에 따르면 금리가 패밀리오피스 자금 조달의 가장 큰 동인이다",
       "desc": "금리 환경이 패밀리오피스의 자금 운용 및 조달 전략에 미치는 영향을 파악할 수 있다.",
       "org": "Private Banker International",
@@ -234,6 +273,19 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVNCZFpobDNBczRZR2F5Y0swQjNXOVdxbjRFS2taYTBWcE1VenJIeGczUXdvSlhzc24ycXJKcEpuZHdRLTNjeXVVbHdseUtfeTVLeWdocUNybDFMSHJWWTZQX0pfbGhXYU5wSHE1ekdJTUhWaUxUOS02TGJaS3o4MzBpSXU1eGNPVm9NQVJDM0RxWXB4MlE?oc=5",
       "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "[윤성민 칼럼] 대통령과 비서실장의 '상속세 18억 공제안'",
+      "desc": "상속세 제도 변화와 관련된 세법 이슈를 다루고 있습니다.",
+      "org": "한국경제",
+      "date": "2026.12.16",
+      "ts": 1797410647000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RSVNTc3dxVUkySzlXWUVRMEJqQm1qOUJuUTcyXzExT2FXRE4taWdrekhLcFR1UEtyQ3BxX1RIOXZuNkE0RUVFUDZDR3gxaE9oZ3RWUHBhRkxadw?oc=5",
+      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
@@ -602,6 +654,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
+      "desc": "대체투자 시장과 사모신용 제도의 변화를 보여주는 동향입니다.",
+      "org": "연합뉴스",
+      "date": "2026.12.10",
+      "ts": 1796889600000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rSTVPUjZYRDIyRG5DcU05NFBrNW5SUXF6VU54QVdmMThIRzN1bkU4b2cwMzFCc2I0QTNHMXM4OWdYTEFyZ3g0SW96MFJ2Zkd2RWsteFZ1cm1kTzTSAWBBVV95cUxPdlZCcW42d3NjaU1VWDdRaURmdlNHX0FlZDFUVHZqRlVZQnE0RXNTVS1nNWhhdU9qSmZzOFNlaGpTVUdXU1FFbW1VTndpZkc0eXB2bGZnSGhCRHVYeDdDV3I?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "승계·세무·신탁",
       "title": "홍콩, 비트코인·이더리움 투자 수익 세금 혜택…글로벌 큰손 끌어들인다",
       "desc": "디지털 자산에 대한 세제 혜택이 글로벌 자산가들의 투자 유입을 촉진하는 새로운 시장 환경 변화를 보여줍니다.",
@@ -666,19 +731,6 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
-      "stars": "★★★★☆",
-      "category": "대체투자·사모시장",
-      "title": "2경 원 규모 미국 퇴직 연금에 가상화폐·사모 신용 문턱 낮아져",
-      "desc": "미국 퇴직 연금에서 가상화폐와 사모 신용의 투자 문턱이 낮아졌습니다.",
-      "org": "YTN",
-      "date": "2026.12.10",
-      "ts": 1796836620000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGd2pJRXdJRjY4eThkVW82MmExXzRCVTBIbTRoMnM5V2pvRDdEN1A4eXJyOExSdmZ3SmlxSWFOUTJYbzRQamttOTEwZ1FDa3M0aWFlWnZOM256NXZ4eUE?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
       "stars": "★★★★★",
       "category": "자산배분·시장 전망",
       "title": "투자자들이 2027년 포트폴리오에서 '균형'을 추구해야 하는 이유",
@@ -689,6 +741,19 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWEhQVUpNMlVkTG44X2k2VEg0ZXBlQ1d1UWZ1bENUOFZIWHJWVlk3WHd1NmhvX0w1ejVINGhxcl8tWU1YaHJTWW5wZDJPc1NyQ2lsd3kwVDc3SFU3cEtQSExHZVZVYkNBUGs4alNnWHFCemZHcXhDOWRUbnJnT1poT0VWM0o4QWJTbTNxcUIzcDhCVDFCMHlfNlV4OUFfZ1VHdDhFUDVyRU43Y0s0YjQ5Y3J3?oc=5",
       "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "'연평균 수익률 30%' ... '월가의 전설' 드라켄밀러, 반도체 팔고 '금' 샀다",
+      "desc": "거물 투자자의 자산배분 변화와 투자 종목 조정 동향을 보여줍니다.",
+      "org": "뉴데일리 경제",
+      "date": "2026.12.09",
+      "ts": 1796803200000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hM0VJRDN0RXB2RDU5ZGwyYld3S1JqSl9BbEpXZFlDajZIUmFrbllJaV9Eb1I0ZVo1YUhNanVGTGlEVUw3cDFBakh4M3VMYWs1RnpzYVVKeFZCdG9oRzNxRVo3Ylc0b0RkVEcwTWZ0eV9PMzVMR19nRWs3c9IBgAFBVV95cUxOMGZWdTR1RnktcklvRVZmVmV6S2Zsc2pNMzhOc1RkZ3FHbmdsNjdUOFhuVGxWOUVmUEZtal9GZW5US1RzbjBXS0FUOFlmc3hkdlNQdURNS3Y5ZXQyX2hFZXgyd2dZZ2thSGFHLVh1VlFEUXkwei1nWjVUdFRLLWRjQg?oc=5",
+      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
@@ -831,71 +896,6 @@
       "ts": 1796571120000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXJVSkl2UEVsNW9FSjBRYXpSTFV0UzZXb01PVGRuQVFqSjVZQWhXTU52S3oyRU1laUdmNXFHMWVmeWZQeWJvc2tKRXdHREt4N0pYcTN6QW5tQks1Y2FYSjBvTm0tN3h0SzMxQ25nSG1ua2F3VEYzcE1TZm83blNHQVFVVGlHbEw0RkdJ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★☆☆",
-      "category": "국내 부자·웰스 리포트",
-      "title": "금융자산 10억 이상 강원 부자 8,800명⋯1년 새 19% 늘었다",
-      "desc": "지역별 초고액자산가 분포 및 증가율에 관한 통계 데이터입니다.",
-      "org": "강원일보",
-      "date": "2026.12.07",
-      "ts": 1796569200000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBib1JrdFhIWDZtdERPYW82T2VwbUlvNUFIWmpERUthTHBhSnV0U3dWemNkR2xsMmhBa05sSnpQbUswQVlBSS1hNU9SOUZXczJZSm51cFY5ejBrMVE?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "[비즈파트너즈의 실전 법인영업] 가업승계공제 1000억원, 한도보다 먼저 따져봐야 할 것들",
-      "desc": "가업승계공제 제도 활용 시 한도 외에 사전에 검토해야 할 핵심 사항들을 다룬 법인 및 세무 관련 내용입니다.",
-      "org": "한국보험신문",
-      "date": "2026.12.07",
-      "ts": 1796569200000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jbkVJV0RadWQtNDlOZDhGRllGVFE4c2pLSjRUOE5DWHlqLTlOd0FzUVdHWE1WQ1RGTkt6alVVQldwZlNoRmtaeFlCVFk4X0YyNm92cGcwSFVuRHZETTRJeV84WldFbWR0YXZv0gFvQVVfeXFMTlVSd1pZT2Z1c0VmOE90R01LcndGLVdqR0RWY3c4UXVjOHpqc2toak1RcXhCS0l2c0xlTWhfREpGdzJmclFxcENpNzBCR0RYWWlLM1ExTDlBWE92SWNWLXdDd0JiWXkxSlo5RFlqV1hN?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "국내 부자·웰스 리포트",
-      "title": "KB금융지주 한국 부자 보고서 발간, 금융자산 10억 이상 부자 처음으로 인구 1% 넘어서",
-      "desc": "국내 금융자산 10억 원 이상 부자가 처음으로 전체 인구의 1%를 넘어섰음을 보여주는 보고서입니다.",
-      "org": "비즈니스포스트",
-      "date": "2026.12.06",
-      "ts": 1796542019000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKR25aeVZVZ0FTLXl2bHE5ZF9tSl8zdzktc2JMVG1IaGRpSHZHbE5pRVJQQTlIQTljcmtzLXZ3VGNZaUljSi1vTDRGbEUwYkswOUp0QldsdW1aSWZOXzlDcHRjYzFZZkhCS3hmd3Z2MGsweU0?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "자산배분·시장 전망",
-      "title": "예금서 증시로 옮겨간 뭉칫돈…부자들, 내년에도 주식·ETF 주목",
-      "desc": "부자들이 예금에서 증시로 자산을 옮기며 주식과 ETF에 주목하고 있습니다.",
-      "org": "이투데이",
-      "date": "2026.12.06",
-      "ts": 1796534460000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vVzE4bnhncW4xZ1d4UlFCd0JLeE9relV5SEtTakhyaTNhd1cyYUQ4bW8xMVNXSEgzTTRDamhYVWxyem1rSW8tejZ4b0czOEp0OVItcA?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-flash-lite-latest)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "초저금리 시대의 종말…부자들이 자산 70%를 미국채에 넣는 이유",
-      "desc": "부자들이 미국 국채에 높은 자산 비중을 할당하는 이유와 배경을 다룹니다.",
-      "org": "뉴시스",
-      "date": "2026.12.06",
-      "ts": 1796482800000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iMDFZVmZsaHc5ZHR2akRLaVJWbkwyMnlkYmFrMjJ0aXZHbWFmOTVkcW5ZekJfT3dTUk1XMkc0QXc1OUdzLTF3bG8ySEVTYUswcTZCd0t4LXRHbHlPNThROdIBeEFVX3lxTE5ZZmpUUjduRWtxR2c0Ti04bFRXRGsyLXd3bC1ZN1lpMmR4ZDNxRFUtR2kyVERENndfem9kTnZreHg1dlFtd3FQc1VFX2pRQXhxOVFDMUpPMGtzX2xnMWl4bTFUNTBrUGpvUTEtTjFPa1JuZ3JzMVF4MA?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
