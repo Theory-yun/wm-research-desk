@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-18T15:16:45.231Z",
+  "updatedAt": "2026-12-19T01:12:08.744Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -130,6 +130,19 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHVVRUFlR2VoZjlUaWt0OEZaeVFlR2hkNXdBWmc4Q0FXOWVTZjdOWnRfMEVmR21qUzR3SXlhOGF2cHRCclJ3eXhNWlprYk5MeV90VkVHLWoyTC1BZzVWemxjN1NxY3NOVXE0NWZ3ZjNTU25pQlh3RzhuRE5BZXFYNlozajF6MnY1R3l3MzlIcHdZWVp3RGpjSzViUjk0R1RmNENCSg?oc=5",
       "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "베어링자산운용 \"크레딧 투자, 인컴 중심 투자 전략 중요\"",
+      "desc": "크레딧 시장에서 인컴 중심의 투자 전략이 중요하다는 운용사의 전망입니다.",
+      "org": "이투데이",
+      "date": "2026.12.18",
+      "ts": 1797569280000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15Rm5rb1BMQkoyYUFGXzZjZ0ZBWXotSGFXY2Q0UDV4WXN4TUhXcGVaY2Z4UXhRMTAyWkJLakFYWU5YUEc1MkRRbFNLdkRBZThQRVpRLQ?oc=5",
+      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
@@ -287,6 +300,19 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEZ4R3FESGZOTU5QM0tIcENiOWhxNEt3VkN1dUhYd2s0ajh1Y3V3dzVVcEJmZXBOMWNrZHFjVHdZYmthaUlhU21DZkY1RXFXQ1o1RnRKX0ZxTngwR0F1ajJLS0k5X0tDLUNieHoxUFlOOGZoYWVCcHYxdTQzM2w2MzRjOERsRkdZNkdUUG5zSTFTbElPRDJKb3F4dGltVUdXYUVyRC1zTWdUQmQ2bGQ3aTRB?oc=5",
       "lang": "en",
       "classifiedBy": "AI(gemini-flash-lite-latest)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "프랭클린템플턴 \"내년에도 세계경제 확장세…하반기 둔화 가능성\"",
+      "desc": "세계경제의 확장세 지속과 하반기 둔화 가능성을 염두에 둔 거시경제 전망입니다.",
+      "org": "연합뉴스",
+      "date": "2026.12.15",
+      "ts": 1797295042000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MYmstdk82RXdFcl9sWVRBUW1kLWF4Mjc2b015QnI3LTF3b2E2alhuanozNkNZdTdaZVA1QjZEMU1YMEJuV3dLcmVWWEVHVzZDZGNDak8wTXFvYVZpR2xpdtIBYEFVX3lxTE5MYmstdk82RXdFcl9sWVRBUW1kLWF4Mjc2b015QnI3LTF3b2E2alhuanozNkNZdTdaZVA1QjZEMU1YMEJuV3dLcmVWWEVHVzZDZGNDak8wTXFvYVZpR2xpdg?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -871,32 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iMDFZVmZsaHc5ZHR2akRLaVJWbkwyMnlkYmFrMjJ0aXZHbWFmOTVkcW5ZekJfT3dTUk1XMkc0QXc1OUdzLTF3bG8ySEVTYUswcTZCd0t4LXRHbHlPNThROdIBeEFVX3lxTE5ZZmpUUjduRWtxR2c0Ti04bFRXRGsyLXd3bC1ZN1lpMmR4ZDNxRFUtR2kyVERENndfem9kTnZreHg1dlFtd3FQc1VFX2pRQXhxOVFDMUpPMGtzX2xnMWl4bTFUNTBrUGpvUTEtTjFPa1JuZ3JzMVF4MA?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "“한국 거주 美 시민권자, 사망 뒤 상속세는…”",
-      "desc": "국내 거주 미국 시민권자의 상속세 이슈를 다룬 세법 및 상속 관련 제도 분석입니다.",
-      "org": "법률신문",
-      "date": "2026.12.05",
-      "ts": 1796413800000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkSkpicXZQdmZfQmJjcjhFWlVLLUxTRFczSUM5YzRLYWFDM1JQcllqMXNHRnZva2VTUmhfNklLNnVSLU8xcmtrdWZ3OHZPWEZIQjVzRkkzYnNkTzc1a1lxOHUzTzA2ZlZXbDc3SHVR0gFyQVVfeXFMTlJ5MGpiRjUxQU91aHR0VWFZS2xzVGw4dXlCekx3dklTMXc3a255bGx4TExlVExjN2syaTJ4M0IyU3FESW9KQ3ZSNmdRUThkZ2hKMmpDTFR2U29Jd203bXZHY25mTGhJam5LWDBacjF1QXdn?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★☆☆",
-      "category": "자산배분·시장 전망",
-      "title": "카르미냑, 2027년 방어적 주식과 채권에 대해 낙관",
-      "desc": "2027년 자산배분 시 방어적 주식과 채권의 비중 확대 가능성을 다룬 전망입니다.",
-      "org": "Wealth Briefing",
-      "date": "2026.12.04",
-      "ts": 1796376825000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXpCejBpOXAtRURWWnRBWWRjNGVIWXBUM2tpd3YyYU1oN0RlSmRXeVhIZHJndFRIbG5qT2xBTzdra25hZjZRUjJSX0w3LXQtcnYtNUduUzlDeDYxSTBKTkVGc2Q5VmNyUnJKWVRMZFpCSVd5Y2ItLUgtRk1QNW9aejUydUZJZkFPM0wxR1pZb2NXTTFuZlBzRWVwc01KVzlWX3NkUU00SQ?oc=5",
-      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
