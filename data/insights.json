@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-19T14:34:56.431Z",
+  "updatedAt": "2026-12-20T00:48:18.751Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -536,6 +536,19 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
+      "stars": "★★★★★",
+      "category": "대체투자·사모시장",
+      "title": "KKR, 2027년 전망에서 실물자산 투자 강력 촉구",
+      "desc": "KKR이 발표한 2027년 실물자산 중심의 대체투자 시장 전망입니다.",
+      "org": "Alternative Credit Investor",
+      "date": "2026.12.11",
+      "ts": 1796991129000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlNxTUJ0MlotTmI2Vk1JcTA2bEp3NXFCOGxweEpCWTZjV2RPMEZBdExJaGxKNDE4c0RyZjUtb0UwdWhscUFZa3RCZEJ5RzUyV0JOczdNMTQxQWZ4UG5wWFFDZ1o3TUMxOS1ocTdxdzBIZTdOaWRlMTk2aVUtbzRDVEJWdDJyR2lXTXBZTkRQbU9ISmEyZXNKaGpQZllHazZfRmcwa0Jn?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
       "title": "AI 쏠림 피할 곳 '한국·일본'…골드만삭스의 내년 아시아 투자전략",
@@ -874,28 +887,15 @@
       "classifiedBy": "AI(gemini-3.1-flash-lite)"
     },
     {
-      "stars": "★★★★☆",
+      "stars": "★★★★★",
       "category": "승계·세무·신탁",
-      "title": "창업주 떠나도 경영권 흔들리지 않게…기업 살리는 '신탁 개편'",
-      "desc": "안정적인 경영권 승계와 자산관리를 위한 신탁 제도의 활용 필요성을 다룬 내용입니다.",
-      "org": "머니투데이",
+      "title": "[비즈파트너즈의 실전 법인영업] 가업승계공제 1000억원, 한도보다 먼저 따져봐야 할 것들",
+      "desc": "가업승계공제 제도 활용 시 한도 외에 사전 검토해야 할 요소를 다룬 세무·제도 기사입니다.",
+      "org": "한국보험신문",
       "date": "2026.12.07",
-      "ts": 1796630100000,
+      "ts": 1796630400000,
       "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53QVVpR3pMbkRPbTVuZTc3NDhrRUR5dTRleHZIV0hTUnVPcTk0TWFOYmlRLXU5Z29TSEVkSkJNSW4wOU9YMTI0eTJ2TmFrb3R4LUd6UHhveXlRNkRTU0RySTFQcVNlVF9o0gFuQVVfeXFMUEdqeTQySjRzMFBXcmF3Ums0aXdJRENBdF9LZEp6NXhXSnkteXZsaTV3WWNicWU3d29WSlVRVDhqYk4wa1hsTFo3NjRiTEpwaWhjTWFIc3BjR3YyY1FqNXZ2Wmo5T2Fubml3WUFTeHc?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "국내 부자·웰스 리포트",
-      "title": "금융자산 10억 넘는 부자 작년 54만5000명",
-      "desc": "국내 금융자산 10억 원 이상 부자 규모에 대한 최신 통계 데이터를 제공합니다.",
-      "org": "조선일보",
-      "date": "2026.12.07",
-      "ts": 1796571120000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXJVSkl2UEVsNW9FSjBRYXpSTFV0UzZXb01PVGRuQVFqSjVZQWhXTU52S3oyRU1laUdmNXFHMWVmeWZQeWJvc2tKRXdHREt4N0pYcTN6QW5tQks1Y2FYSjBvTm0tN3h0SzMxQ25nSG1ua2F3VEYzcE1TZm83blNHQVFVVGlHbEw0RkdJ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jbkVJV0RadWQtNDlOZDhGRllGVFE4c2pLSjRUOE5DWHlqLTlOd0FzUVdHWE1WQ1RGTkt6alVVQldwZlNoRmtaeFlCVFk4X0YyNm92cGcwSFVuRHZETTRJeV84WldFbWR0YXZv0gFvQVVfeXFMTlVSd1pZT2Z1c0VmOE90R01LcndGLVdqR0RWY3c4UXVjOHpqc2toak1RcXhCS0l2c0xlTWhfREpGdzJmclFxcENpNzBCR0RYWWlLM1ExTDlBWE92SWNWLXdDd0JiWXkxSlo5RFlqV1hN?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
