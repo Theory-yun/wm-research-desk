@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-21T01:09:40.269Z",
+  "updatedAt": "2026-12-21T18:10:27.999Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,32 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "SC제일은행 \"내년 글로벌 증시 미드 사이클 진입 … 자산배분 재편\"",
+      "desc": "글로벌 증시의 미드 사이클 진입에 따른 자산배분 재편 방향을 제시합니다.",
+      "org": "뉴데일리 경제",
+      "date": "2026.12.21",
+      "ts": 1797829986000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PYjQyV0kzWkFEVnBYYzZpWWZSd1R5Z2VkZXpkUHd1MnBpYS1wSzItRjFtOVQ1bmpiR1JQcVkyazkxSEo4N1dNQ2xaV01CS0YtaWdtZmlZVFpxazRta3RuS2FhalJudUFHaFlfbDctWXktZXBmZURYOGctMNIBgAFBVV95cUxQRjRfMGxfenJQNEt1Q0pySHh2NWpFQ2JpZngtUjVaeEJaVjctQ3FvS3l6WDk3VEtaOTNYYmhib2FKSl91YU5tMHJoYTlsbWpuTVMwQXI0NUw5bFExTDBWX1BoNVMyUGppMmJQaThEc1JWOEU4TDRGUkxKUEVJT092Rw?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "홍콩 사모펀드 PAG, 中 부실 부동산 시장서 ‘황금 캐기’ 가속",
+      "desc": "중국 부실 부동산 시장을 겨냥한 사모펀드의 대체투자 동향을 보여줍니다.",
+      "org": "글로벌이코노믹",
+      "date": "2026.12.21",
+      "ts": 1797801300000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmxSTjBGaTBzYzE0RHhOc25lYXhnYXFaUXF0MjJCRWFhNjhLY2E3VnJ4VWpXd29EeVowOUhfNHpBZnE0bnVsZ0ZrWmJDU3RhaHV6TEJYcElUcEpadE0wOWNlTEVUdVF6N1F3b1BTOERwMXBVaHR0M3FUQkltVGI5ZDRn?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★★",
@@ -872,32 +898,6 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZQWtBcFZWMGhRb3E5R3BiUkZKT01oT1FRc21PU1Q1RzhzRWtoZ01mZHpFZFBzc3F1MFp0bEoxSlRXcTFLTUhKOHNZeVFrUzhpdUxkckVCb0VMU3dEQThPLXdzdEFQY0duSVIw?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "국내 부자·웰스 리포트",
-      "title": "2026년 한국 부자보고서 뜯어보니…10억 이상 부자 이만큼 늘었다",
-      "desc": "KB금융의 '2026 한국 부자 보고서'를 통해 10억 이상 부자의 증가 추이를 확인할 수 있습니다.",
-      "org": "네이버 프리미엄콘텐츠",
-      "date": "2026.12.08",
-      "ts": 1796720460000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDJvTElxb0VhMWNNVnVCVHBiczFlQ2tmd2JJZGpFSzJPV3RJVHdrd0dfR1lPNHJsdndfQlNmc2ZFWGdRa1B1dDcxQjBhZURteW5OQWkxaEdxTjd1azhJTzRUYVRPY3kxZWlxbnRNUWtxeUNFa01RT0YtUDh1V3haN3d0bzBfUQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "국내 부자·웰스 리포트",
-      "title": "예·적금서 주식으로 옮긴 부자들…고점엔 73% '현금 대기'",
-      "desc": "부자들의 자산 배분 전략 중 주식 시장 대응과 현금 보유 비중 변화를 상담에 활용할 수 있습니다.",
-      "org": "뉴시안",
-      "date": "2026.12.08",
-      "ts": 1796680146000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NSDhIVzdlLTJYcXJmVmx0WjBMUlpGd1gxMl9ZdDYtdFM1SVhITmVxRXpmVVRnZWJ4SGJDSW9KMENMZHJPNlRKUGNYMVQ1cnU5R1U3TzFHQzN1SHA3Z3FTVnlwVjRlMUt5NDRVNg?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.1-flash-lite)"
     }
   ]
 }
