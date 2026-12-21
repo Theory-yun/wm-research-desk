@@ -1,0 +1,645 @@
+{
+  "edition": "EVENING",
+  "generatedAt": "2026-12-21T07:03:25.455Z",
+  "generatedAtKST": "2026.12.21 16:03",
+  "sourceStatus": {
+    "market": "ok",
+    "news": "ok",
+    "summary": "ai-gemini",
+    "summaryModel": "gemini-3.5-flash-lite"
+  },
+  "market": [
+    {
+      "key": "KOSPI",
+      "name": "코스피",
+      "group": "domestic",
+      "priceStr": "5,290.34",
+      "diffStr": "▲ +139.86",
+      "changePct": 2.72,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.21 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-21T07:00:54.677Z"
+    },
+    {
+      "key": "KOSDAQ",
+      "name": "코스닥",
+      "group": "domestic",
+      "priceStr": "759.19",
+      "diffStr": "▲ +12.27",
+      "changePct": 1.64,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.21 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-21T07:00:54.677Z"
+    },
+    {
+      "key": "SP500",
+      "name": "S&P 500",
+      "group": "global",
+      "priceStr": "7,301.33",
+      "diffStr": "▲ +104.73",
+      "changePct": 1.46,
+      "asOfLocal": "현지 12.18 16:00 마감",
+      "asOfKst": "한국 12.19 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-21T07:00:54.677Z"
+    },
+    {
+      "key": "NASDAQ",
+      "name": "나스닥",
+      "group": "global",
+      "priceStr": "24,888.18",
+      "diffStr": "▲ +468.00",
+      "changePct": 1.92,
+      "asOfLocal": "현지 12.18 16:00 마감",
+      "asOfKst": "한국 12.19 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-21T07:00:54.677Z"
+    },
+    {
+      "key": "SOX",
+      "name": "필라델피아 반도체",
+      "group": "global",
+      "priceStr": "10,194.41",
+      "diffStr": "▲ +14.38",
+      "changePct": 0.14,
+      "asOfLocal": "현지 12.18 16:00 마감",
+      "asOfKst": "한국 12.19 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-21T07:00:54.677Z"
+    },
+    {
+      "key": "USDKRW",
+      "name": "원/달러 환율",
+      "group": "fx",
+      "priceStr": "1,332.60",
+      "diffStr": "▼ -6.20",
+      "changePct": -0.46,
+      "asOfLocal": "집계 기준 확인 중",
+      "asOfKst": "집계 기준 확인 중",
+      "stale": false,
+      "updatedAt": "2026-12-21T07:00:54.677Z"
+    }
+  ],
+  "extraMarket": [
+    {
+      "key": "US10Y",
+      "name": "미 10년물 금리",
+      "unit": "%",
+      "priceStr": "4.98",
+      "changePct": 0.16,
+      "diff": 0.008,
+      "chgStr": "+1bp",
+      "stale": false
+    },
+    {
+      "key": "US5Y",
+      "name": "미 5년물 금리",
+      "unit": "%",
+      "priceStr": "4.82",
+      "changePct": 0.27,
+      "diff": 0.013,
+      "chgStr": "+1bp",
+      "stale": false
+    },
+    {
+      "key": "DXY",
+      "name": "달러인덱스",
+      "unit": "",
+      "priceStr": "106.31",
+      "changePct": 0.02,
+      "diff": 0.02,
+      "stale": false
+    },
+    {
+      "key": "USDJPY",
+      "name": "엔/달러",
+      "unit": "엔",
+      "priceStr": "161.86",
+      "changePct": 0.22,
+      "diff": 0.362,
+      "stale": false
+    },
+    {
+      "key": "GOLD",
+      "name": "금",
+      "unit": "달러",
+      "priceStr": "3,670.9",
+      "changePct": -0.19,
+      "diff": -7,
+      "stale": false
+    },
+    {
+      "key": "WTI",
+      "name": "WTI 유가",
+      "unit": "달러",
+      "priceStr": "80.80",
+      "changePct": -0.55,
+      "diff": -0.45,
+      "stale": false
+    },
+    {
+      "key": "BTC",
+      "name": "비트코인",
+      "unit": "달러",
+      "priceStr": "45,857",
+      "changePct": -2.53,
+      "diff": -1190.1,
+      "stale": false
+    }
+  ],
+  "issues": [
+    {
+      "cat": "국내증시",
+      "tag": "코스피 5,290.34 (▲ +2.72%) · 코스닥 759.19 (▲ +1.64%)",
+      "title": "현대차 14% 급등 및 삼전닉스 반등에 힘입어 코스피 장중 5300선 탈환",
+      "desc": "12월 21일 국내 증시는 현대차의 14% 급등과 삼성전자 및 SK하이닉스의 반등세에 힘입어 코스피가 5,290.34로 마감하며 강세를 보였습니다. 코스닥 역시 759.19를 기록하며 상승 마감했습니다. 수출 호조에 따른 대형주 중심의 수급 유입이 지수 상승을 견인했습니다."
+    },
+    {
+      "cat": "해외증시",
+      "tag": "S&P500 +1.46% · 나스닥 +1.92%",
+      "title": "12월 18일(금) 뉴욕증시 기술주 중심으로 상승세 마감",
+      "desc": "12월 18일(금) 뉴욕증시는 S&P 500이 7,301.33, 나스닥이 24,888.18로 각각 상승 마감했습니다. 필라델피아 반도체 지수도 10,194.41로 소폭 올랐으며, 미 10년물 금리는 4.98%로 전 거래일 대비 1bp 상승했습니다."
+    },
+    {
+      "cat": "외환시장",
+      "tag": "원/달러 환율 1,332.60원 (▼ -6.20원)",
+      "title": "원/달러 환율 하락 및 달러인덱스 보합세 기록",
+      "desc": "오늘 원/달러 환율은 1,332.60원으로 전일 대비 6.20원 하락하며 원화 강세 흐름을 나타냈습니다. 달러인덱스는 106.31로 전일 대비 0.02% 소폭 상승에 그쳤고, 엔/달러 환율은 161.86엔을 기록했습니다."
+    }
+  ],
+  "talkingPoint": "12월 21일 코스피는 전 거래일 대비 2.72% 오른 5,290.34로 마감했고 코스닥은 1.64% 상승한 759.19를 기록했습니다. 미 증시 마지막 거래일인 12월 18일(금)에는 S&P 500이 1.46%, 나스닥이 1.92% 상승했으며 필라델피아 반도체 지수도 0.14% 올랐습니다. 원/달러 환율은 1,332.60원으로 0.46% 하락했고 미 10년물 금리는 4.98%로 집계되었습니다.\n\n현대차의 급등세와 삼성전자 및 SK하이닉스의 반등은 수출 호조와 맞물려 국내 증시의 강한 상승 압력으로 작용했습니다. 미국 금리와 달러인덱스가 비교적 안정적인 흐름을 보이는 가운데, 글로벌 증시의 기술주 중심 반등세가 국내 대형주로의 외국인 및 기관 수급 유입을 뒷받침했습니다. 원화가 강세를 보인 점 역시 외국인 자산 유치에 우호적인 환경을 형성했습니다.\n\n다가오는 주요 일정으로는 12월 24일 미국 증시 조기 폐장과 12월 25일 국내 및 미국 증시 휴장이 예정되어 있습니다. 연말을 앞두고 거래량이 줄어들 수 있는 시점이므로, 남은 기간 주요 경제 지표의 발표와 연말 수급 변화가 자산 가격에 미치는 영향을 차분히 관찰할 필요가 있습니다.",
+  "topNews": [
+    {
+      "title": "[오후시황] 현대차 14% 급등에 삼전닉스도 반등…코스피 장중 5300선 탈환",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/202612213089i",
+      "timestamp": 1797811200000,
+      "date": "2026.12.21 09:00",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "연합뉴스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.21 15:09",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/QkqbF3"
+    },
+    {
+      "title": "1기 신도시 내년 재건축 구역 9.9만가구 지정 가능",
+      "press": "뉴스웍스",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907522",
+      "timestamp": 1797830965000,
+      "date": "2026.12.21 14:29",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "뉴스웍스",
+        "연합뉴스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.21 14:29",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wanVveFAweEYyMVJ2b3RqZTdaQUpjLW8tR3MzRlZIcU5wNU04eDNHZDNKZzFROGNYSFk3bEZ4cWs0MzloR1JSRmpuUVAwRmNqVUZ3aWRXbldtaVZibGF2dlluOWpYa0ZLdVdQMGZqNNIBc0FVX3lxTE1ybkVWMzJTNlI4ald0dGRSR2FHU04yLUNvY1QwaWdYQ3h3UFYwSXZQdHVOWmg5Z3dDSHN2QVp6SVhCRk5fVzNoeHdDUkNIcEJ5RTh2RVJ4SzVmYzdqTlZVa0lVRGlYbHNCVVhzWGhZeUx2WWc?oc=5",
+      "shortUrl": "https://is.gd/nfpWjC"
+    },
+    {
+      "title": "외국환시세(12월21일·15:30 기준가)",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221123400002",
+      "timestamp": 1797834919000,
+      "date": "2026.12.21 15:35",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "한국경제"
+      ],
+      "rssDate": "2026.12.21 15:35",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/OAJ2bg"
+    },
+    {
+      "title": "램프 사업 떼어내고 로봇에 힘 싣는 현대모비스…목표가 58만원으로 상향",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/202612212651i",
+      "timestamp": 1797811200000,
+      "date": "2026.12.21 09:00",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.21 15:22",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/Vig8Mm"
+    },
+    {
+      "title": "“자식한테 노후 맡길 수 없어”…주택소유자 38% 주택연금 가입 의향",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12239243",
+      "timestamp": 1797832787000,
+      "date": "2026.12.21 14:59",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.21 14:59",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/c4EXVl"
+    },
+    {
+      "title": "남동발전, 400MW 해남 태양광 PF 5819억원 약정…태양광 첫 국민성장펀드 유치",
+      "press": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612211445271048",
+      "timestamp": 1797832546000,
+      "date": "2026.12.21 14:55",
+      "tags": [
+        "대체투자"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "파이낸셜뉴스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.21 14:55",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/unPd4s"
+    },
+    {
+      "title": "코스맥스, 뷰티 이어 건기식도 수출 확대…엔비티·바이오 'K푸드 수출탑' 수상",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/202612212301g",
+      "timestamp": 1797811200000,
+      "date": "2026.12.21 09:00",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.21 14:54",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/xvRLL6"
+    },
+    {
+      "title": "토스뱅크, 장외파생상품 거래 길 열렸다…인터넷은행 최초",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12239205",
+      "timestamp": 1797830676000,
+      "date": "2026.12.21 14:24",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.21 14:24",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/GmdMlP"
+    }
+  ],
+  "assetChecks": {
+    "framework": "assets",
+    "generatedAt": "2026-12-21T07:03:25.455Z",
+    "model": "gemini-3.5-flash-lite",
+    "cards": [
+      {
+        "key": "kr_equity",
+        "name": "국내 주식",
+        "market": [
+          {
+            "key": "KOSPI",
+            "name": "코스피",
+            "priceStr": "5,290.34",
+            "changePct": 2.72,
+            "unit": ""
+          },
+          {
+            "key": "KOSDAQ",
+            "name": "코스닥",
+            "priceStr": "759.19",
+            "changePct": 1.64,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-25",
+            "kind": "kr_holiday",
+            "dday": 4,
+            "label": "국내 증시 휴장일",
+            "when": "12/25(금)"
+          },
+          {
+            "date": "2027-01-01",
+            "kind": "kr_holiday",
+            "dday": 11,
+            "label": "국내 증시 휴장일",
+            "when": "1/1(금)"
+          }
+        ],
+        "news": [
+          {
+            "title": "[오후시황] 현대차 14% 급등에 삼전닉스도 반등…코스피 장중 5300선 탈환",
+            "url": "https://www.hankyung.com/article/202612213089i",
+            "press": "한국경제",
+            "coverage": 3
+          },
+          {
+            "title": "램프 사업 떼어내고 로봇에 힘 싣는 현대모비스…목표가 58만원으로 상향",
+            "url": "https://www.hankyung.com/article/202612212651i",
+            "press": "한국경제",
+            "coverage": 2
+          },
+          {
+            "title": "코스맥스, 뷰티 이어 건기식도 수출 확대…엔비티·바이오 'K푸드 수출탑' 수상",
+            "url": "https://www.hankyung.com/article/202612212301g",
+            "press": "한국경제",
+            "coverage": 2
+          },
+          {
+            "title": "토스뱅크, 장외파생상품 거래 길 열렸다…인터넷은행 최초",
+            "url": "https://www.mk.co.kr/news/economy/12239205",
+            "press": "매일경제",
+            "coverage": 2
+          }
+        ],
+        "level": "변동 큼",
+        "headline": "현대차 급등 및 반도체 반등에 코스피 장중 5300선 탈환",
+        "analysis": "12월 21일(월) 코스피는 현대차 14% 급등과 삼성전자·SK하이닉스의 반등에 힘입어 5,290.34(+2.72%)를 기록하며 장중 5300선을 회복했고, 코스닥은 759.19(+1.64%)로 마감했습니다. 현대모비스의 로봇 사업 강화 및 목표가 상향, 코스맥스와 K푸드의 수출 확대 소식 등이 전해진 가운데 토스뱅크는 인터넷은행 최초로 장외파생상품 거래 길이 열렸습니다.",
+        "watch": "오는 12월 25일(금) 국내 증시 휴장일(D-4)을 앞두고 거래일 변동성을 주시해야 합니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "us_equity",
+        "name": "해외 주식",
+        "market": [
+          {
+            "key": "SP500",
+            "name": "S&P 500",
+            "priceStr": "7,301.33",
+            "changePct": 1.46,
+            "unit": ""
+          },
+          {
+            "key": "NASDAQ",
+            "name": "나스닥",
+            "priceStr": "24,888.18",
+            "changePct": 1.92,
+            "unit": ""
+          },
+          {
+            "key": "SOX",
+            "name": "필라델피아 반도체",
+            "priceStr": "10,194.41",
+            "changePct": 0.14,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2026-12-24",
+            "kind": "us_early_close",
+            "dday": 3,
+            "label": "미국 증시 조기 폐장",
+            "when": "12/24(목)"
+          },
+          {
+            "date": "2026-12-25",
+            "kind": "us_holiday",
+            "dday": 4,
+            "label": "미국 증시 휴장일",
+            "when": "12/25(금)"
+          },
+          {
+            "date": "2027-01-01",
+            "kind": "us_holiday",
+            "dday": 11,
+            "label": "미국 증시 휴장일",
+            "when": "1/1(금)"
+          }
+        ],
+        "news": [
+          {
+            "title": "韓, 25년째 美주식 순매수 보유액 1천조 돌파 … 택스헤븐 빼면 올해 세계 1위",
+            "url": "https://www.mk.co.kr/news/stock/12239315",
+            "press": "매일경제",
+            "coverage": 1
+          }
+        ],
+        "level": "주목",
+        "headline": "12월 18일(금) 뉴욕증시 상승 마감…보유액 1천조 돌파",
+        "analysis": "12월 18일(금) 뉴욕증시는 S&P 500이 7,301.33(+1.46%), 나스닥이 24,888.18(+1.92%), 필라델피아 반도체가 10,194.41(+0.14%)로 상승 마감했습니다. 한국의 미국 주식 순매수 보유액이 25년 만에 1천조 원을 돌파하며 택스헤븐을 제외하면 올해 세계 1위를 기록했다는 소식이 전해졌습니다.",
+        "watch": "주말을 지나 오는 12월 24일(목) 미국 증시 조기 폐장(D-3)과 12월 25일(금) 휴장일(D-4) 일정을 앞두고 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "bonds",
+        "name": "채권·금리",
+        "market": [
+          {
+            "key": "US10Y",
+            "name": "미 10년물 금리",
+            "priceStr": "4.98",
+            "changePct": 0.16,
+            "unit": "%",
+            "chgStr": "+1bp"
+          },
+          {
+            "key": "US5Y",
+            "name": "미 5년물 금리",
+            "priceStr": "4.82",
+            "changePct": 0.27,
+            "unit": "%",
+            "chgStr": "+1bp"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "기업 60% \"회사채 발행 어려워졌다\"",
+            "url": "https://www.hankyung.com/article/2026122012971",
+            "press": "한국경제",
+            "coverage": 2
+          }
+        ],
+        "level": "평이",
+        "headline": "미 국채 금리 소폭 상승 속 기업 회사채 발행 애로",
+        "analysis": "12월 18일(금) 기준 미 10년물 금리는 4.98%(+1bp), 5년물 금리는 4.82%(+1bp)로 소폭 상승했습니다. 기업의 60%가 회사채 발행이 어려워졌다고 응답하는 등 자금 조달 여건 관련 뉴스가 보도되었습니다.",
+        "watch": "미 국채 금리 움직임과 국내외 기업들의 자금 조달 여건 변화를 지속적으로 점검할 예정입니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "fx",
+        "name": "외환",
+        "market": [
+          {
+            "key": "USDKRW",
+            "name": "원/달러 환율",
+            "priceStr": "1,332.60",
+            "changePct": -0.46,
+            "unit": ""
+          },
+          {
+            "key": "DXY",
+            "name": "달러인덱스",
+            "priceStr": "106.31",
+            "changePct": 0.02,
+            "unit": ""
+          },
+          {
+            "key": "USDJPY",
+            "name": "엔/달러",
+            "priceStr": "161.86",
+            "changePct": 0.22,
+            "unit": "엔"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "외국환시세(12월21일·15:30 기준가)",
+            "url": "https://www.yna.co.kr/view/AKR20261221123400002",
+            "press": "연합뉴스",
+            "coverage": 2
+          }
+        ],
+        "level": "평이",
+        "headline": "원/달러 환율 하락 및 달러인덱스 보합 마감",
+        "analysis": "12월 21일(오후 15:30 기준가) 원/달러 환율은 1,332.60원으로 0.46% 하락했고, 달러인덱스는 106.31로 0.02% 소폭 상승했으며 엔/달러 환율은 161.86엔(+0.22%)을 기록했습니다.",
+        "watch": "외환시장 내 주요 통화별 시세 변동과 환율 추이를 계속해서 살펴봐야 합니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "commodities",
+        "name": "원자재",
+        "market": [
+          {
+            "key": "GOLD",
+            "name": "금",
+            "priceStr": "3,670.9",
+            "changePct": -0.19,
+            "unit": "달러"
+          },
+          {
+            "key": "WTI",
+            "name": "WTI 유가",
+            "priceStr": "80.80",
+            "changePct": -0.55,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "[특징주] 철강주 약세 마감…알래스카 LNG 불확실성에 中 가격 하락(종합)",
+            "url": "https://www.yna.co.kr/view/AKR20261221040751008",
+            "press": "연합뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "평이",
+        "headline": "철강주 약세 및 금·유가 소폭 하락",
+        "analysis": "원자재 시장에서 금은 3,670.9달러(-0.19%), WTI 유가는 80.80달러(-0.55%)로 하락 마감했습니다. 알래스카 LNG 불확실성과 중국 가격 하락 영향으로 철강주가 약세를 보였다는 특징주 뉴스가 전해졌습니다.",
+        "watch": "글로벌 원자재 가격 등락과 중국의 가격 변동 요인을 주요 변수로 확인해야 합니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "alternatives",
+        "name": "부동산·대체투자",
+        "market": [
+          {
+            "key": "BTC",
+            "name": "비트코인",
+            "priceStr": "45,857",
+            "changePct": -2.53,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "1기 신도시 내년 재건축 구역 9.9만가구 지정 가능",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wanVveFAweEYyMVJ2b3RqZTdaQUpjLW8tR3MzRlZIcU5wNU04eDNHZDNKZzFROGNYSFk3bEZ4cWs0MzloR1JSRmpuUVAwRmNqVUZ3aWRXbldtaVZibGF2dlluOWpYa0ZLdVdQMGZqNNIBc0FVX3lxTE1ybkVWMzJTNlI4ald0dGRSR2FHU04yLUNvY1QwaWdYQ3h3UFYwSXZQdHVOWmg5Z3dDSHN2QVp6SVhCRk5fVzNoeHdDUkNIcEJ5RTh2RVJ4SzVmYzdqTlZVa0lVRGlYbHNCVVhzWGhZeUx2WWc?oc=5",
+            "press": "뉴스웍스",
+            "coverage": 3
+          },
+          {
+            "title": "“자식한테 노후 맡길 수 없어”…주택소유자 38% 주택연금 가입 의향",
+            "url": "https://www.mk.co.kr/news/economy/12239243",
+            "press": "매일경제",
+            "coverage": 2
+          },
+          {
+            "title": "남동발전, 400MW 해남 태양광 PF 5819억원 약정…태양광 첫 국민성장펀드 유치",
+            "url": "https://www.fnnews.com/news/202612211445271048",
+            "press": "파이낸셜뉴스",
+            "coverage": 2
+          },
+          {
+            "title": "신한은행, '신한 슈퍼SOL' 퇴직연금 로보어드바이저 일임서비스",
+            "url": "https://www.yna.co.kr/view/AKR20261221060800002",
+            "press": "연합뉴스",
+            "coverage": 2
+          }
+        ],
+        "level": "주목",
+        "headline": "비트코인 하락 및 1기 신도시 재건축·태양광 PF 소식",
+        "analysis": "비트코인은 45,857달러(-2.53%)로 하락한 반면, 부동산 및 대체투자 분야에서는 내년 1기 신도시 재건축 구역 9.9만 가구 지정 가능성과 남동발전의 400MW 해남 태양광 PF 5,819억 원 약정(태양광 첫 국민성장펀드 유치) 소식이 있었습니다. 아울러 주택소유자 38%의 주택연금 가입 의향 조사와 신한은행의 퇴직연금 로보어드바이저 일임서비스 도입 뉴스가 보도되었습니다.",
+        "watch": "가상자산 시세 변동성과 함께 부동산 재건축 및 신재생에너지 인프라 투자 진행 상황을 주시해야 합니다.",
+        "textBy": "ai"
+      }
+    ],
+    "taxNews": [
+      {
+        "title": "1기 신도시 내년 재건축 구역 9.9만가구 지정 가능",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wanVveFAweEYyMVJ2b3RqZTdaQUpjLW8tR3MzRlZIcU5wNU04eDNHZDNKZzFROGNYSFk3bEZ4cWs0MzloR1JSRmpuUVAwRmNqVUZ3aWRXbldtaVZibGF2dlluOWpYa0ZLdVdQMGZqNNIBc0FVX3lxTE1ybkVWMzJTNlI4ald0dGRSR2FHU04yLUNvY1QwaWdYQ3h3UFYwSXZQdHVOWmg5Z3dDSHN2QVp6SVhCRk5fVzNoeHdDUkNIcEJ5RTh2RVJ4SzVmYzdqTlZVa0lVRGlYbHNCVVhzWGhZeUx2WWc?oc=5",
+        "press": "뉴스웍스",
+        "coverage": 3
+      },
+      {
+        "title": "“자식한테 노후 맡길 수 없어”…주택소유자 38% 주택연금 가입 의향",
+        "url": "https://www.mk.co.kr/news/economy/12239243",
+        "press": "매일경제",
+        "coverage": 2
+      }
+    ]
+  }
+}
