@@ -1,6 +1,614 @@
 {
-  "updatedAt": "2026-12-21T16:45:30.425Z",
+  "updatedAt": "2026-12-21T21:31:23.261Z",
   "items": [
+    {
+      "title": "국제유가, 공급 차질 우려에 반등⋯WTI 0.85%↑[상보]",
+      "press": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pcmZyUnZrZWdCc25sbnh1al8wX3l4YTVOc19Wb3F5Wm5tTGpOcVlxdjFmM2FzNHNfTUlTVEZBS25pR0U4YjA5Tmw4UExtN29mNTlyRnJmdHJRNk1oOW5JdXpNN3JZODRORklQT1l5cTNDV3pf?oc=5",
+      "timestamp": 1797888240000,
+      "date": "2026.12.22 06:24",
+      "tags": [
+        "원자재"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[속보]뉴욕증시, 기술주 강세에 일제히 상승 마감",
+      "press": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pb3pkMWZMY2dSWXdDTVZZNzJ4aEx3VVhoR0ZhNkpHdElpSFptdXRGSlhUOS1xeEIxM0RVQjdWQjlCOC1wd2taeEJORDJNblpkUEhwNnhKQ0J3SWtTWk5LYw?oc=5",
+      "timestamp": 1797887840000,
+      "date": "2026.12.22 06:17",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[서울데이터랩]미 증시 일제 상승 마감…S＆P500 0.66%·나스닥 0.52% 올라",
+      "press": "서울신문",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XRzE4dmtsT1ZtSlAzTl9NQXh5YXhBblNZcmJDT05Lc3JGSEduNXl5Mi1tekxKSUxEREVuQy02UkhxT0tTNUlMVFNTX0JLUThLUExXb1kxTkRuMHR0QWdaTnRfOUJjN1lzTjZhUWVfSHBNcGhfYkY4ZHFQYUVIQQ?oc=5",
+      "timestamp": 1797887582000,
+      "date": "2026.12.22 06:13",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "뉴욕증시, 기술주 강세에 나흘 연속 상승…S&P 0.7%↑",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxal9oR3pxYm5HczJDS19adTVpR1NrX2lEbFZhZTdOQkJxYWU5TFZnZWxrNFVVUHpjcmhvRm5oNFZUVUtoaThYc2xrM2RCQzNBVHg1WFBkV2lRX1XSAWBBVV95cUxPYmFrbjhWaXhjZXJHY1FONF91RVpyNWU5bGdwUFFOWXRFdHV3ZHRhT2FEUVAzSC1mWGtCdzFpVkpXM0ZmYm5GTlFwRDJEVVFHMlpKS2JfTWdkQklTZTh2cXM?oc=5",
+      "timestamp": 1797887493000,
+      "date": "2026.12.22 06:11",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[뉴욕증시 마감] 1월 금리 인상 확률 85% 속 기술주 강세…다우 225p↑",
+      "press": "블록미디어",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUVXZrV1Z1TG1wTHlNZC1xckl6SnFad1RGdEtVX2tEQVNiS092WmVFcEk4elVFSmJuZjdKWXVWcFBpd1FINDVJVVlEU0VGNTRXclVldjYyYTM?oc=5",
+      "timestamp": 1797887476000,
+      "date": "2026.12.22 06:11",
+      "tags": [
+        "증시",
+        "채권·금리"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[속보] 뉴욕증시 상승⋯다우 0.45%↑",
+      "press": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aTlBwdF80bVc0Y2VvamxVSnluUExMSWw3YlRScnZWVXU3NnVGbnNtS0NCdnRUZnhDa2RGaml3ZE10a21JeVAycTQ2YUhETTBlVEJrMg?oc=5",
+      "timestamp": 1797887460000,
+      "date": "2026.12.22 06:11",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[속보]美증시, 4일째 상승…빅테크 오르고 반도체 '주춤'",
+      "press": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVUo0Q2xQWUNtWk9BUHFfQ3hZVDk4cHpNc01sOXpGVGh4MWZFR3VrSHlUbWVId1pqSFBxdEZRdTNCaFJTQUczeUo3eTAzazcwQXBBa3I3NmxiR0VSRjJBNjFuVzhiNVNNNTFvelVlYTc4Tm1IanI0X0FvMW85a3FXVQ?oc=5",
+      "timestamp": 1797887267000,
+      "date": "2026.12.22 06:07",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "뉴욕증시, 일제히 상승 마감…나스닥 2만5000선 회복",
+      "press": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NbG90V21BTkFwWHk0Y0pGLTJQNFRvbkFjQnVTcENLcElxei0wNFFpSWw5MXg3dUFvUHV2ekRwS0VTWkgyWmxxVDJxYzNSVm43?oc=5",
+      "timestamp": 1797887254000,
+      "date": "2026.12.22 06:07",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[뉴욕증시-1보] 반도체 쉬어가고 빅테크 질주…3대 지수, 4일째 동반↑",
+      "press": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMMXYxVzFqS2EyZWFOaGFhVEJUcjRuUmUwek9yTlp4NWJkRjhJQXFQSXVRbWNzWUlmbzBYa2t5NnNGODNvXzhvaV9VN0xNNldVRV9fT19xRXZ5dEhoQ0pBQlBBQ3IyQjN6MzRKajd2bVg?oc=5",
+      "timestamp": 1797887238000,
+      "date": "2026.12.22 06:07",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[속보]뉴욕증시 상승 마감…S&P500 0.66%·나스닥 0.52%↑",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aNEdpVjhrWUlBMWZlZkhxa0FiVDl0STZuV2lLNmZpRURUVHAyUmQ5TFFiVDFiU1dzOVUtVm1XUDZmSDlKUG1mbFNwOWp3YTFzX2pHaFZUUUtCSDZlYmVPbNIBeEFVX3lxTE9scHp2Y2xlaWtseU9fSHJEX0VWUTZ0V0RWRlBuc0liRkVKcWw0NXVIV3pZbGFvaW5aVUtZWkhpZk15bE41M1FOSVNJNjNSWDlEbUhGejkxcHBtTTBHaUt3dzJna2JkUjRlMnZHdEVTaGpFLUJGZ3FoUg?oc=5",
+      "timestamp": 1797887199000,
+      "date": "2026.12.22 06:06",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[뉴욕채권] 증시 강세 속 베어 플랫…10년물 금리 5% 다시 상회",
+      "press": "KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tTWZhY2QxU0lnM21OWXh0TkRreGgyeVI0Y1dSQTNMaTJEakZfR1RXbDNSMXhNLUdSdlRPZW4tQ3NxMTlIMWRxd2EwNE42RmIwdGNsaGk2djBkTjBrbUlrOU1mVVZ1TkcyMXViT2thYmw5dw?oc=5",
+      "timestamp": 1797887029000,
+      "date": "2026.12.22 06:03",
+      "tags": [
+        "채권·금리",
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[속보] 뉴욕증시 나흘 연속 상승…AI 기술주 반등에 나스닥 2만5000 회복",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tT19wWHZ1bnRqT2pfLWt2My1kclljNGY3bGlISG1kQXNueWVoNjVjajRSaUZXdjAxb0ttN1hZVFVZdmZlenp0aTQ3YXVaMzRHd1BrUmo0aXFfR0tmZ2JJcWhPbXNiekE?oc=5",
+      "timestamp": 1797886967000,
+      "date": "2026.12.22 06:02",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[속보][뉴욕증시] 3대 지수 상승 지속…엔비디아, 0.2%↑",
+      "press": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PSFlfZjExX2ZFVkxXQnZhRTh4Qnc1TDFIUUxQWmhBUVhjdUVld291Q0x5akQ1UnJFdzNGdVhaTUpSbFU5LXNYZjlUMlpDZzFIN2hNSC05cWhMZw?oc=5",
+      "timestamp": 1797886937000,
+      "date": "2026.12.22 06:02",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "고점서 30% 떨어진 금값...연말 성과급으로 금 사볼까[금융 오디세이]",
+      "press": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jejJqSTZxam1wYl9tQ29hVzhYalJUNWxTdy1YRDcwT192UVJiLVQ2WXVZYXVZeExlakVlOFlTbnh5d3lkRlVMazFpekY2MUVzUVBzV2VKMkhHZw?oc=5",
+      "timestamp": 1797886800000,
+      "date": "2026.12.22 06:00",
+      "tags": [
+        "원자재",
+        "대체투자"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[세무, 톡!] 까다로워진 가업상속공제 사후 관리",
+      "press": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCNWZ6cVZINHp6QkdwdU54VUFoWTY3LURWY2dHcHVtN0FITFdnQU9ncFdic1hjSjNzbkpzb0FmUVFxclpuRU5QT3c2RmdyOTlDeUFGMg?oc=5",
+      "timestamp": 1797886800000,
+      "date": "2026.12.22 06:00",
+      "tags": [
+        "TAX"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[금/유가] 중동 공격 주시하며 유가 상승…美 금리 인상 전망에 금값 3주 만에 최저",
+      "press": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsWTBKUVVNaHc2b25USjhsN19MRFRydFhQb3ktQnQ1RHlHRjlTWGd3Q2xBRGhzcFVUVjZYMUZ5OEdPNkcyU2J3bE5BMGtZOGd5YVhWTFFYWldWam9s?oc=5",
+      "timestamp": 1797886500000,
+      "date": "2026.12.22 05:55",
+      "tags": [
+        "원자재",
+        "채권·금리"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[월가 레이더] 뉴욕증시 4거래일째 상승…美 국채금리 5% 돌파에도 기술주 강세",
+      "press": "포커스온경제",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lUS10cC00OWJwZFE1TkVXRXZXMk9vaEhFei15a2U5QU1pNG9LV1hySWJGbkcwNjB6bDVPVmN0S0stRjVtZS15cV9JaGpaX3FLblUwSlZ5QkN1YVFWM2dJ?oc=5",
+      "timestamp": 1797884264000,
+      "date": "2026.12.22 05:17",
+      "tags": [
+        "증시",
+        "채권·금리"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "뉴욕증시 3대 지수 상승 출발…알파벳 한때 5%↑",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WcEgzZW9VUEd0a1RPWTh1eTZ1d2lfOEE3akhOb0RhSkEyeG9uaGZuNnFwS2RSMVlLQXhHdUphVjVmZmlnekRmbEhqQndVNGpseDF0eUpQQ29Mdw?oc=5",
+      "timestamp": 1797883680000,
+      "date": "2026.12.22 05:08",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "한은 \"내년 美 물가 오름세 둔화…연준 목표는 상당 기간 상회\"",
+      "press": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50bmM4RGhMUGFwUXRzTnRFZkVMR2VTNklIc1RDV0VfNktwSm9tTUhReklkNllGUzRzcTNvZVBHZjFUZUxWSTNqZXliaGo4T1BtbF9LNXBQakZ1RXZYTVVETXhfbGNqSHZ4S1hnRFdVRUI?oc=5",
+      "timestamp": 1797883201000,
+      "date": "2026.12.22 05:00",
+      "tags": [
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "“연준은 잘못된 싸움 중 … 금리 올라도 AI인프라는 순항한다”",
+      "press": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CQ2RyNElQRVBYZWNHVDNKMnlWNXQzVVJLcElGZVltbUZtTU42TzE1VEhXTmVJS25zM0hYX2V2N1hDLVRhczVjNGNOWTZxUXBSSEE?oc=5",
+      "timestamp": 1797883200000,
+      "date": "2026.12.22 05:00",
+      "tags": [
+        "매크로",
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "앤트로픽 나스닥 상장 뒤 주가 등락 이어져",
+      "press": "AMEET MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43Vk9qU1FYbzZEamhpWE51UlhWUFZzQWowaTRGM3M0Q3NQanIxVTZNLXRnX3BFbWd3SGZkSndzeWtObWZsMEtlYnJXb2V1dFNVTV9ZX3Jkbk9hd0RfZDlvSnZjUnFKdGVKSzI4NWtydlg0cG10bDBz?oc=5",
+      "timestamp": 1797880920000,
+      "date": "2026.12.22 04:22",
+      "tags": [
+        "증시",
+        "대체투자"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "한은 \"내년 美물가 오름세 둔화…연준 목표치 상당기간 웃돌 것\"",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40VUNNaDI2X0ZtZkVkTW5iT2pQYlNfdlE4dXg3VDVuckE3bG93MEI5aXZ6UnRBNk5Ed2JLbXNMT1hsdEk0UzVwTDIzUGU1cmRBbWw5VFpqWmR2TUnSAWBBVV95cUxNT1FmWHAwWWxBUm9zNW56akJNbnB3VFdmNzFMYjZvd2lQTWw5QUZBNzd6dUZnUUUtQk54dlBDQzh6Q29JRGEtMnYwXzlvYWZLdkZwWWRITDFRNzZFOGtFQi0?oc=5",
+      "timestamp": 1797878942000,
+      "date": "2026.12.22 03:49",
+      "tags": [
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "뉴욕증시, 4거래일 연속 상승 시도…나스닥 0.29%↑",
+      "press": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SSlZzV0o2YU9rSWVLWm53RWZxQzFpbzFpUlpuWlg5YlRjTWJZUDVtbTdPTExLRnJKR01YM0RCTGVJVE4tUmZ1NUIwWms3UkVa?oc=5",
+      "timestamp": 1797877562000,
+      "date": "2026.12.22 03:26",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "3년 연속 실패한 산타 랠리 올해는?…숏 감마 랠리 이어질까[이번주 美 증시는]",
+      "press": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqTkN2M0FiNlBhWWlkZjlEVVp0VWQtUHJ6RTJkT2Njc2RpaTN4a3dlSW9iU2NOMTBlTE8wb0tfa2dwOFpnZWh2bWpHTUJFcTRYSWJZNWlndWVzckJwUG1jb0pGNWpNeFFu0gFuQVVfeXFMTVptTzJiVVhEQnFsVmNMcFRjd2NyS2JHQVBwVERYbXlSY1lOR2ZVN1U4TmlXbGwtQ1JodWU5UG1OdVVJN3h6NkF2NkNsTkJVcjVMbm4zWHJiMzJQQjdWdEFiVW1LejdreTJCcnc4QWc?oc=5",
+      "timestamp": 1797877497000,
+      "date": "2026.12.22 03:24",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "한은 \"내년 美경제, AI 투자로 잠재성장률 웃돌 것…연준 1Q 두차례 인상\"",
+      "press": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObTI0d2hQUlpVZFNEUWJvNlI2OWowTUdVRTZXRmhFcUQ5c3I3WnBIZE91RElTUE1CMEdQZ25hTFhZU3pTQ0QtUjBGZmM0WGdHNzBEUWtNaFIxemJjeUQta0kzM01VYzM2elpoSm5ZNTMtWUp1VnJ4QkxHQ3AyanJkWQ?oc=5",
+      "timestamp": 1797876004000,
+      "date": "2026.12.22 03:00",
+      "tags": [
+        "매크로",
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "32세에 숨진 美 코인 갑부…1조4700억 유산이 골칫거리 된 이유",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DYVhybDdKdzVDUFRjc3dSckNNQ0ZJMTJ5aXVJTTFaVlRseE5aeXRTZjlQdUZVSmgtNldLOWZnZ3BHVVdTT3RxU3dGYXZvSFBuLXhYNUJmYmtoOWJTbmJwQtIBeEFVX3lxTE5lLUZwalhtMmF6OUdNRUhLNTZTUEZkdUNJR2U2TjRhY2l5WmNVXzlEUm1iY0hDRGJVT3Uwc29ON3hxRHNmRnRLU21MT3FQSUgzUEotYWF1NkRqRU5xSlh2TnVuY2dsZEFPM1BuN2hHRXNtR2FJaFU1WQ?oc=5",
+      "timestamp": 1797876000000,
+      "date": "2026.12.22 03:00",
+      "tags": [
+        "TAX",
+        "대체투자"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
+      "press": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyeEtZWEtwR21QNUd6N1lRUTNOQ2xtNUhjVXJ2aF83X1dhZEc0eUZQMV94Qmk4eW9peU5RUU9KQWgxaWVPeDZadl9QdWZxdXh1R1NHaUd4RmdOaUtYNUt2a0tBdUVQc0Q3cU96d3p0bUU?oc=5",
+      "timestamp": 1797875504000,
+      "date": "2026.12.22 02:51",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "앤트로픽, 나스닥100 편입 첫날 장중 11% 급락…상장 이후 최대 낙폭 위기",
+      "press": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LODNUS0hLc0xNS0FUUERnT0FrOHRPSUltZzJfQ1FLSGlTNnN3bkd2T25JM3V5Y0xYWTVJT0NBUkdQWU43S2JSS0ZLdFJDX2F2?oc=5",
+      "timestamp": 1797875383000,
+      "date": "2026.12.22 02:49",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란",
+      "press": "블로터",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5ckFic2xMTDU1U1F3ckh0dXZNRDdVYzdpY2ZMUXVVTkk0azVGRkdGby05VlJtOXk4T011MWZnOU5TcHBmemxNWGZRZC1fX0hlWFlLOFNvLWJ4ZnY0Vmg3TW5zendNaHV20gFsQVVfeXFMUFhKSHRYZFhWUXhnZTJNNEtqOFVKNDBSNmRjTTRSNnlLU19HZFluZktmVFBhZlVjaDd0MXZmSmdnNEJoQTQwWmp2SDlFQmRWalVveXd4WmFnSEZyZmlwdDZrYzhQcTFiWkk4bEJX?oc=5",
+      "timestamp": 1797874563000,
+      "date": "2026.12.22 02:36",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "뉴욕증시, 성탄절 연휴 주간 기술주 강세로 상승 출발…금리 인상 우려는 여전",
+      "press": "Radio Seoul",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVU16Y1RZY1JLaUVtVVU3cWc0YTFsZXVvVmhRSkxNa1ZZUzZYQWwxSG9XQThYNGlld3NxUUlGc3VvejB5SFp4aHAzVlhvaGpzWUNqU0wxSEhrZw?oc=5",
+      "timestamp": 1797871101000,
+      "date": "2026.12.22 01:38",
+      "tags": [
+        "증시",
+        "채권·금리"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "미 증시, AI주 반등에 S&P500 상승",
+      "press": "데일리바이트",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHFiRXdVczd5TFdpSlpHS0Z4Yjc4T3lKUER4bWRNSEZqX3hoVFZqWF9JMGNWOHlYSkZiZGIzcmVZMmtSS2lOaUVWaVYtWm40dXo4UDFoaUxXQkRaRE91TWo2VmJKMVlFSW13RjFYck9qc0lNT1RPemR0Nkp5WmtZVXhmdGg0T2s0eV9aTGE4TmNlM2gxTW9aNw?oc=5",
+      "timestamp": 1797870012000,
+      "date": "2026.12.22 01:20",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "연방준비은행 총재들 잇단 인플레 경고 - Korea Times Chicago",
+      "press": "Korea Times Chicago",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNS0RTQm1fWGE5QWNIeWNUVk5vU0x2eG1zcE9uVDBFdHFuQ2Y3NXBEUlJFRkFvV04tbGFjTm9hZWRtejhQSWQxa0tsa2FzdHcya0NNbDNaQUNXSUZ6S0RWRHF0cnhwZGE2YjVFNkZFaHBZZGFqSWdINTNFOEsyWWlrM2M1VzM4RUZpd0hCN3RyUXpPWk44eks2U0JkTVBJT3lBOFZjV1RUN2YzN01YYnhTTEF5TmtrYlZEaUpBTklfSWc1dzJWU191NGRPTENVZGVxb3VlN2UxQzlCY3REQ29QcUlCeEYzRXJ1b2xVN0gyMXh3OGVRMVdJcWxGTEtDZ0xYMEVPRFpKVWFJMWV5OWJDbnBsSWVoOTNPWFluczhrXy1Uc0ZJXzhfelYwaWJlekRFLWlHdUtIcThUbnhxQlpLTGFod3h3d2lJUHNRcTM2ZlJFcDRrRm5QNHM0aUlrcTBBV3lZTTFqajJFcHFrLXBmTXBYblBTZ2M?oc=5",
+      "timestamp": 1797869738000,
+      "date": "2026.12.22 01:15",
+      "tags": [
+        "매크로",
+        "채권·금리"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "앤트로픽, 나스닥100 편입 첫날 장중 10%대 하락",
+      "press": "블록미디어",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iSFNScExpZGpvMktBTmFjT3pQbXFtZlhqTElxVlVhd2JwUG13SHRjckVabGJ6S3lfR2NNNXJKVHZmMklZeEplMjR3YlBnRmFodFBnYzZMV24?oc=5",
+      "timestamp": 1797869504000,
+      "date": "2026.12.22 01:11",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "앤트로픽, 나스닥100 편입 첫날 11% 급락…'클로드 제한' 논란도",
+      "press": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNEk2Q2VrNVBoR2tqSS1KZzBSaU5sTHAwdzRtVVJQRms2UEVCeXNVcnVfd1ExdVdWc2FtYXZfWURQVmlLZmVvYWs0SjRHNWZxM1VhLVkwYmEzZDhqUDFyYzhXaGFnYjlVUXo4dDFSdFVTZHdOSXZla3dvM1VLcV9yMg?oc=5",
+      "timestamp": 1797868436000,
+      "date": "2026.12.22 00:53",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "앤트로픽, 나스닥100 편입…4670억달러 규모 QQQ도 담는다",
+      "press": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81TG9Zc085Nm5PcTVCZmd1SkQzV3A3bHd4QlpHNEVVdkQteGNJYUgxRWJfcHY5ZW5pZWZkX2h3RXh0eEo5czROMWNmVjBTMDRm?oc=5",
+      "timestamp": 1797868300000,
+      "date": "2026.12.22 00:51",
+      "tags": [
+        "증시",
+        "대체투자"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "앤트로픽, 나스닥 100 지수 편입 첫날 주가 급락…지수 연동 지지력 시험대에 올라",
+      "press": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xOG85TXV3ZkVQZllsTzhzbWdpSk9mWWxEQ2JHR2lVcGZxT3NVN1BEcTBUS0lEcmcteUlsQ1J4cFh1TkYxRjhDNlJjTXE5UUJ0bnZlQmtjeTlYUHFJeE9HcFQxalNVdkwzVzNzM19kdzVkTi14cnBfbw?oc=5",
+      "timestamp": 1797868257000,
+      "date": "2026.12.22 00:50",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "Anthropic, 나스닥 100 편입 첫날 주가 급락",
+      "press": "Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CODVOc3RsS2VFV3FCVW1qaXFnemYweFMtOERhWU4wZVZUSVRfRUhqUVk1SWlfRGt4TjYxQmRNQjFOcmRNZlNlRzZzNXNkWnNEUHNhbFIxYWtWOWJ5S1NxY21sVzFESmNUekZlbkF2Z20?oc=5",
+      "timestamp": 1797867900000,
+      "date": "2026.12.22 00:45",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "뉴욕증시, 대형 기술주 강세에 상승…알파벳 4.6%↑·앤트로픽 11%↓",
+      "press": "뉴시안",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUNUxGR2hYSUMwT01JZFBHWFdhVTV5QWNNTlNIcHl6ZHIxQml1RFc0R05XNnVyR3k0bms2R2s5U0RDQ3A4ZXpEcVE4Wjd0aFpqb0VNZldvTVc3NnJEcFN5aUZRam0xYl9Ec3FZVQ?oc=5",
+      "timestamp": 1797867697000,
+      "date": "2026.12.22 00:41",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "\"미·중 리스크 최악은 지나…반도체 소부장·태양광 눈여겨볼 때\"",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UWTgxcURCdWhKWWdjNVh3dmxOOVNoTjlpX2R2UXhHenl4M3dJaC11NVc3b3k4ZTF3UDBMaEN6am1ZanBGWFV0dGprU1BKQUlmZW56LW9CTTVaYmhWNjlLONIBeEFVX3lxTE50WHZLMFFWbUdCWDdSZzUxQ19OczVYS0I0bzNKWVE4Tjk3cnl3MHNMQ1J1QXJVZFdUcnZNUG1nU190UXJNRlVuSlF6R1p2OWdYUnNDOUYxT0tDR0VkdlQzSVFBcGdJWnBsWjZJUkhjYTUxOHJMLWZCMw?oc=5",
+      "timestamp": 1797867480000,
+      "date": "2026.12.22 00:38",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "앤트로픽, 나스닥 100 지수 편입…지수 비중 2% 안팎 예상",
+      "press": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0aG1Bdl9WaHdQVEJOSnEzYzlBa0xlSk5nNFJiYXZ4bkh2b29pSVZtZUFtT0xXd1FJUG9ldXlsY3Y5Vks3Ynh3bWRiNm81UThSZWRRV1p4bEhxVndiaXJTZWsxbE0xajlveFFvM1FLQTU?oc=5",
+      "timestamp": 1797866630000,
+      "date": "2026.12.22 00:23",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "오늘의 금값시세(12월 22일자) 금값 하락 \"2013년 이후 최대 연간 낙폭\"",
+      "press": "국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TVS1SUGZoejZaY3RxRnZHV0NvSi16X1JMWjRlbms0LTFVQ3dqZmlkTVJEcTBzbmk1ckQ2ZmNnWU5oNXg5bmstMDY5QW5McXZwRGp6Y0pfRjRvekFhMXplQWVHZXpFQjNMUDJSMzhn?oc=5",
+      "timestamp": 1797865440000,
+      "date": "2026.12.22 00:04",
+      "tags": [
+        "원자재"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[뉴욕증시]기술주 강세에 3대 지수 일제히 상승",
+      "press": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQWxtSXB6NUNNMUVjUU9OaHM1cFZKRlZvRzNBWkpDWHBXZk9lT29MWldwMWNNdWdKMVNMUlRQN3d1SmhoaEZnbURYVXBmUllkaUdKclVQcXRzbFViOWpXeA?oc=5",
+      "timestamp": 1797865392000,
+      "date": "2026.12.22 00:03",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[속보]뉴욕증시 4대 지수 동반 상승…나스닥 2만5000선 위에서 거래",
+      "press": "CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4waVNrU2hNVzRTOXFRWDYtMy03NzBxYV9rQ1ZLZEwwdEZMWGJXQWo5YmNBYVpsa1lJeFJ3Y1ZWaF9HZUVSLXQ3XzUxSXJMV3MzQmNSMW9DRFNZMjM3NnhqTnBmNWU0NnJf?oc=5",
+      "timestamp": 1797865200000,
+      "date": "2026.12.22 00:00",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "시총 2조 달러 앤트로픽, 나스닥100 입성…SKT 지분 8조원으로 불었다",
+      "press": "아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ucGxQWnFMbks1YVI1UlNnS0U5WDRPZjM2S3FuSHVvR1l6ZUdGcmRrelFSMmZneVVnMnZnMzB0TWpUZ1BwZjhMYi0wZWQ1MmtrNTBiYkpERlZ3UdIBWEFVX3lxTFBtTEJvMm5hcTNSS3NzMXBlWlZ2QTlNQ0oxZEN3NFFXWUFBRlRtNnV0MnZPMFJkd3JtX21hNGp2bGJKaGJYUG5WTy1sMVpiX0drS1NkTjZVRGY?oc=5",
+      "timestamp": 1797865200000,
+      "date": "2026.12.22 00:00",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "뉴욕증시, 기술주 강세에 상승 출발",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vdm1wN0RXZWhKa1A3Qnl1LVFkN2dTcW05RGJidFBHZTJCOHRDYTZSb082cXl3ejF0cy1aNkVTOXhhcnRKZnh6RGxvdklSNlJkZm1sVFBnSlJTUlnSAWBBVV95cUxPb3pqN3Bia2VqY1VlaloxOWlhOGMtQXdQMmFiQ3B2WDBsT3dLRjc0aF9LSGFtSWJjb19QRjA3UDRpOXVrb3hMMXc3cVFFSjd5T2JPaWJiXzhtQndsTmhTY3c?oc=5",
+      "timestamp": 1797864987000,
+      "date": "2026.12.21 23:56",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "뉴욕증시, 기술주 강세에 상승 출발…나스닥 0.73%↑",
+      "press": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTVh1QndsS0EtYTlqYzYyTmpwTy1pQ3FILXRLaDdwSUVyVTBfZnFoRGJPNjFoa1Jnb3pWWTVjQS1nSXFmNXBlcjJzOHozSk1FRUZJYkRKSW10YTBwamZOT1ptbUpuTnRCS2NRZHV5ZlRrNm1Jand2ckh0aUM2dWlDZ25MU1VjcEdRWDVhSERJOWtQcUxucUotOHN2ZTV2UdIBsgFBVV95cUxNb0w5bGNlZFJVUE1wX3hxTFo0Q1l6NHBkcmxSdmx5TWxRaENiNE9iLUhPWlFXRzI2ekxOcnNJdF8yVDQxQS1UVTZfeWVGU3ZmazB5MWd3S3FsTzBJbDY0dm02VXpvWkVVZ0N2SVpsX0tnUDRUMDIyUnItNEMzQXpja3hFOTNuc0I4cTN0NGZJM05aUEphQmpoNzdmdDF1cnhmc2dUSjZvYU5rWk90enh3LS1B?oc=5",
+      "timestamp": 1797864480000,
+      "date": "2026.12.21 23:48",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[뉴욕개장] 대형주 강세에 상승 출발…나스닥 0.73%↑",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GU2VLZmdFeEJRNUJJcXQxeVBoYm93aU8tdF9hT29wbnI4NWcwQzNhbWNONWg0R0t3T0lKeVdkZHlTSzY2cUN1V0NGSUhCYVVtYnRBdzFNcUc?oc=5",
+      "timestamp": 1797864413000,
+      "date": "2026.12.21 23:46",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "미국증시 나스닥 0.91% 상승…알파벳·엔비디아 강세, 서학개미 보관금액 10조원 반등",
+      "press": "톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lR0xkOVM0dHdMaExGc0ZQSm5EYXc0YmhodVFYd29pcUxHU1UtY1ZpaXdQZzdVeDdXUXN1d0tkT3drSW9NRkxzLWcwZVRwTVRKLXFWVTZxbW5qcVZ2eXgwWTBtUXFpZldYUWp2YmRJTml3dw?oc=5",
+      "timestamp": 1797863979000,
+      "date": "2026.12.21 23:39",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[속보] 뉴욕증시, 기술주 강세속 상승 출발…다우지수 0.5%↑",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84d25BODNUbDZwbk5vTjF2XzFfbVUyWi1tTXEteDIzYzNrQnNQUHlibE93NUZvaVZLSzFBUzZPMEphRG1VLXRFMTl2UnRoV191UGRhczMzSjFMUzdReFM1WtIBeEFVX3lxTE5TUVIxYWhlcmxtTTZOaEJTZTFOalB2TUx2aFNRZllkY2hTSkhmR1l0c2NIWExfbWQ2czVkMUFtUnFOak5xRl9vSFB4YTBqcEZra0RMcmN5bUk5a2RQS0VqcVNWNDczX3ZCYk42b0drY0stb1VIYXBkOQ?oc=5",
+      "timestamp": 1797863666000,
+      "date": "2026.12.21 23:34",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 2% 상승·대중 수출 규제 강화에도 연말 랠리 기대",
+      "press": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TOUd4djI4RGdVR3ZEVFlPRjhFMG1EQ3Azelg3UUxIZFRJNmtjVm5GVVpzM1hCcTRZRm1kclZSRGZHM2dBcTJOQUxMVUY3YWJnN2didFFDd21qWkhL?oc=5",
+      "timestamp": 1797863340000,
+      "date": "2026.12.21 23:29",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "앤트로픽, 나스닥100 편입 첫날 개장 전 2% 약세…기대감 선반영",
+      "press": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRERrMFl4aFNGazBYRktnQkdsQWtwcS1DWlQ1bVVwLTgyODkwV3RWUnZxb1dqd0NycXg5VmdOY1dRWm5LNENKZVI1X0dkMEZXZlV4X3NyaG1NQ1N1eHlYZmNzN2RMT1hCc2t3X0UzN3lUdE93V3NIRXYyY3NQZTlMeA?oc=5",
+      "timestamp": 1797861175000,
+      "date": "2026.12.21 22:52",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "비트코인으로 산 커피⋯IMF는 왜 물물교환으로 봤나",
+      "press": "블록미디어",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kTmo3TFkxbW01QXh5MTdmYTlnVWI2Nkk2SEVyY1JGbDBYeUlqOG4wVHBBMC1mcWlWZVVobktWRUJqeEdKRXcwd0NldEZDQVByeWJva0xxMzg?oc=5",
+      "timestamp": 1797860616000,
+      "date": "2026.12.21 22:43",
+      "tags": [
+        "대체투자",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "뉴욕증시 개장 전 특징주...엔비디아·오라클·코어위브↑ VS 나이키↓",
+      "press": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95aFZoZURRcjBGZk93WXV1LWRrUGdCRTlKQVFERXdZYm9MbWw3cU8wOUltV1ZRdXdMNmxXZ3UxcjZ0dGN2SU5UMTVjcm9YVUp1ZEJ6WmJNU2pzSUdo?oc=5",
+      "timestamp": 1797860280000,
+      "date": "2026.12.21 22:38",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "IMF \"비트코인은 화폐 아냐…결제도 물물교환에 해당\"",
+      "press": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rMEtPam1oTzZ6Sk9DTE9xQ3hDWXFvb1NDZElMaEVTOC03c0dmUE1yMG1vQ2o2VVRhQlNLZlM4UC0zYUQ0ci1UQzBOZDY3N1Y5?oc=5",
+      "timestamp": 1797858340000,
+      "date": "2026.12.21 22:05",
+      "tags": [
+        "대체투자",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
     {
       "title": "이찬진 “일부 소규모 ETF 상폐방안 논의…단종레 도입 못막은 것 지금도 후회”",
       "press": "매일경제",
@@ -10,6 +618,73 @@
       "tags": [
         "증시",
         "대체투자"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[환율] 원·달러 환율 5.7원 내린 1332.4원 마감",
+      "press": "시사 앤 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOLU5fUV9SZjJPMUlBenlISmVVUlVxNXBmNlRoanFIMlZUcms2Vkc3OWNNTVBYZndBbG5rZENab0NlT2JuVk5NU1lDM04?oc=5",
+      "timestamp": 1797857616000,
+      "date": "2026.12.21 21:53",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "온도파이낸스 경영권 분쟁·상속세 변수…'블랙록 BUIDL' 상품은 안전해도 ONDO 코인은 별개",
+      "press": "블록체인투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YOGhYNllzeUFBVGVpVG4tTS0yNERZMTE0MFVPZUhVcjJlU1lHSXNHVjdLbE9zWDI0UWsxekRnbmF1WUhKSWxDQzJEbnJYSHJCNXY3X0pFS2Q4RlJDNThrcEp5YzhkUkhDdEhRSkkzWkY?oc=5",
+      "timestamp": 1797857241000,
+      "date": "2026.12.21 21:47",
+      "tags": [
+        "대체투자",
+        "TAX"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "뉴욕증시 프리뷰, 美 주가지수 선물 상승…반도체·빅테크 강세에 '산타 랠리' 기대",
+      "press": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sZnNsYk41RnphMnhudVB5aVVwUGpVUWpTZE03TGNmcVZzVzhwdUxWRzVaclRVQ0xMVVN3dl9JaldJYTJEQ0tLOGMxSTZCVkZWTENzYkEycDlHZC1j?oc=5",
+      "timestamp": 1797856140000,
+      "date": "2026.12.21 21:29",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "달러-원, 뉴욕장서 1,330원 초반대 거래",
+      "press": "KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBU3R2UVRHeWRsQ0IxZ3pUbXNzUVFpX3F3bW5fTDc4b3ZEWlZLLWo0eUJOLW44VFJTV25aT0daVmpOTUI1aEcxYVV1UWpGY1dfUEJxeWJMSmEzOGtKY09ITnljZFBxQ0JyMzE2N21VS3ZLZw?oc=5",
+      "timestamp": 1797855936000,
+      "date": "2026.12.21 21:25",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "산타가 왔다!…미 지수 선물 강세, 4거래일 연속 상승 도전 [12/21 G브닝]｜Global Money Club",
+      "press": "중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xZTgwQkxqdWxCNGxaeGN2eS16VENXdTJtUHBJRTRsMWFaaDFSRjNudUlhMU1ldWc0YVU0T3l4VE5oeVAzLWdaQkppb0duTWJ6Y1BDcmRpNGtjX00?oc=5",
+      "timestamp": 1797854728000,
+      "date": "2026.12.21 21:05",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[미국주식 분석] 나스닥 3거래일 연속 상승, 엔비디아는 52주 고점 대비 -42%… 개장 전 'AI 버블' 시험대",
+      "press": "CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LR084R3RZcUkyWi1OQVY2MEJuSVp4a25kbURaV21ZbUpJQ014Q1RCeWNpODF6QVd6R3hDYm1faDBBOGFHQ2dfRUpZUm5GZmtFQ3J2aDNmZWhTeUZ1Y3hnSGwwazZZZw?oc=5",
+      "timestamp": 1797854655000,
+      "date": "2026.12.21 21:04",
+      "tags": [
+        "증시"
       ],
       "tagSource": "ai"
     },
@@ -80,6 +755,18 @@
       "tagSource": "ai"
     },
     {
+      "title": "나스닥100 편입 앤트로픽, 클로드 연구 제한 논란 벗어날까?",
+      "press": "머니네버슬립",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTdDNsMWwyUF9WUW1zNW9SSDhHN2xKYmxlcExTZ21Odmd3T3hvaTBWdU5ZRW9hN2dKV3JNZzB1anhLRms5V0ctbnlQbUFNN05KcXR1UjhhSkdIUk9TdXhicEdIMXRoSXlGNUE4bldvS1RVYnPSAXdBVV95cUxPSEF1U2FUZ1hfRFdDWDdoLUNEX0RDMGM4bEtud0tYVkxLMTRwQ3lyaFpPeGpHR2ZYeFhDTm0zUDBHaWprbWZZS09IZXBkcVJBLUdRQVlsdWlzTk5SVU5TYWY1MUhuMEx1UEFiSjBwUEF3ekE5bXEzcw?oc=5",
+      "timestamp": 1797851100000,
+      "date": "2026.12.21 20:05",
+      "tags": [
+        "증시",
+        "대체투자"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "삼전닉스 보유 한국이 경제성과 2위…1위는 짐작도 못한 ‘이 나라’",
       "press": "매일경제",
       "url": "https://www.mk.co.kr/news/world/12239667",
@@ -88,6 +775,42 @@
       "tags": [
         "매크로",
         "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[美특징주]'나스닥100 입성' 앤스로픽, 지난주 16% 급등 후 개장 전 숨 고르기",
+      "press": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeHZkQ1RqX2s2c0s5UTM1RkxsU0lDVS1IUmpjWDRNeGtSbWYtMzhNbmRIOER1UVJocXpxMFJSZWVwWldlVjRRSm1QcGFyeW5uQnJwb09XVnh6WmstRkhKbnlvY1RWMFc0cEl1ZjFob2p2ZmFwNWVVSVdoU19rblQwcQ?oc=5",
+      "timestamp": 1797850645000,
+      "date": "2026.12.21 19:57",
+      "tags": [
+        "증시",
+        "대체투자"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "반도체 수출 급증에 원화 강세…환율 사흘째 내려 1332.4원",
+      "press": "베타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94OXBlTzIyUFVYSUhqQXlpY3ZYUWNJTUhpUElpbHQ5c3pXUUU3TjZNb0d5eFJaSF93Q0pmSFpKRG50M1BlalJOTDBhX2dCY3hPOVVCNnlkRlZxWk5HS2pHMkZUaXg?oc=5",
+      "timestamp": 1797849512000,
+      "date": "2026.12.21 19:38",
+      "tags": [
+        "외환",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[중국증시 마감] AI 보안·양자기술株 급등…금값 하락에 귀금속株는 약세",
+      "press": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0eEM3N3N3Vzkyc0N5Uk9rMWpqNWl1OWx1UGZfdDlwbWUySk5oc1JETTI0Zl92ZURfcnFiMkRtSU5pWUtCS09uRDE3Z3pTV1lIZnhjcGM1NnZYd1Jr?oc=5",
+      "timestamp": 1797849060000,
+      "date": "2026.12.21 19:31",
+      "tags": [
+        "증시",
+        "원자재"
       ],
       "tagSource": "ai"
     },
@@ -122,6 +845,18 @@
       "tags": [
         "매크로"
       ]
+    },
+    {
+      "title": "비트코인, 나스닥100 선물 8%대 반등에도 약세…ETF 자금 이탈 부담",
+      "press": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrQzNnQkx2azVvWVQ1aGhySXUyWHdxdjBhVDd2SE44U0R3enpraHpZSENNVmpsZFB4Yl9ZeUNMWjNROGNnMnpRUGEtY0w0UGJv?oc=5",
+      "timestamp": 1797846320000,
+      "date": "2026.12.21 18:45",
+      "tags": [
+        "대체투자",
+        "증시"
+      ],
+      "tagSource": "ai"
     },
     {
       "title": "부산진해경자청, 건축인허가 활기",
@@ -179,6 +914,29 @@
       "tagSource": "ai"
     },
     {
+      "title": "[오늘의 원화] 달러-원 1,332.4원…1,350원 선 아래로",
+      "press": "토큰포스트",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTMV9sUzh2WVYtWF9YUzczdVkySHlwNGRjclRrd3MyZm1OVWxfTWNjUEswREV2OHlNWkhDbjBCdDlLLTZlZHpQenhITHU2aHl6LW5YSEY4NFbSAV5BVV95cUxPWUY0bi1DTWhNTXlBOWlQS2FjampMeTNxZzNVRnc2QU5YWXI2NmRPQVJfbkFid29LZExGbWxtODRSUmtESXR5UXNveFpnT0tfX3pEYjJiU1dydzNNMHZB?oc=5",
+      "timestamp": 1797844208000,
+      "date": "2026.12.21 18:10",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "美 월가 “S&P500 내년 13% 오른다”...금리·AI 투자 '변수'",
+      "press": "베타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsLTNIT1YxQndEYmJCdXg0Rnd6RWhIczRuS2RGZUtqUnFDbDl4NXJRNDBYdVJCZU52VkVCT2FGVVpKLUt5NE4zNFdscndVSEp2QVRVbThXdnJlSWQzQWx0ZjdRTUc?oc=5",
+      "timestamp": 1797844105000,
+      "date": "2026.12.21 18:08",
+      "tags": [
+        "증시",
+        "채권·금리"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "김혜리 세무법인 HKL 대표세무사, 맞춤형 세무전략으로 지속 가능한 미래 가치 창출",
       "press": "NEWS REPORT(뉴스리포트)",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qYmFLRGxqLXdlZW11cEx4SzNLQU95M2tFMl9qNGY1WTZMdW5ob2hBeWpvelZwdC1FQ2ZJRE45MEt0QjRVdEVQa210U3Nsc0tOMDB6U3pMMk5fTFhLVmZKY2F1ZDlYZDgzYUlCZEF30gFyQVVfeXFMT0dQTnY4TUtZREQwY0pIMkxsa0FhRlpNRmlzdjBCdU5FNl9SanM4ZXpxeUhvTHZXeUpGOFQ3ekwyZVlJS1NrNTVHRlJocGEweGxBRlMtQVpReUJycm1rbTdwZ1Z4QllzWXh4VVJ1dkY4dk9R?oc=5",
@@ -197,6 +955,51 @@
       "date": "2026.12.21 18:07",
       "tags": [
         "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "원/달러 1,332.4원 마감, 5.7원 하락…장중 1,344원 찍었다가 1,330원대 안착",
+      "press": "CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fVWs2bkFqOG9aMGZkTjVLMHRYQWJsT2hLbnlmVVYzam00dlhpM210UkVSaFF4U19SY0oxMmlNaUxkWC1LcloxanB5S09lVzVjenMyUmcwRUVqVzhtLUx6UWdjblNMdzB5?oc=5",
+      "timestamp": 1797843877000,
+      "date": "2026.12.21 18:04",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[뉴스프레소] 뉴욕증시 사흘째 상승, 산타랠리 이제부터 시작이다?",
+      "press": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Cb20yUVpmaU9qOWswOTNVVE1lSWdEdGhVcGhTRzZEdWVJWHJDUnhHUWV6ZDZsbHZuUkRZWlpRV2tfQ2dlVUUwUkk1X28wdVQyVlhuUTJGdC16VTM3b2RvdUtVTVMzS2k40gFuQVVfeXFMTkJKYm9UUXU0cVlXMEJuUzk4eFRSUTY3NFByWXBiYXRyMnBaWmlId240bjZjZE5ZMFZNWE51V3ltQ1ozOXFNV1pqV0k1eVJQUEtLWGhfaFlXd2Y0Snl5UDNBNTg1Z19WSV9RWTV1V3c?oc=5",
+      "timestamp": 1797843849000,
+      "date": "2026.12.21 18:04",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "금값 12년 만에 뚝 떨어졌는데...한국은행은 왜 금을 사들였을까",
+      "press": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUVNY3MwSmt1cmNIM2ZRazRXSkVJaTRHZ2ZJMWhzbllqWmw1YUp1ZWNfT0VZU2Z0QkF5bHA1NlA4TTNVVXpkTTl2QlhwbmFPMmFIN25CWUZPTklWLWE5cGItUkFhRFhaNHdiWlI4UEtJREk0VjFiZ205Tk5aU3RrRnNMbw?oc=5",
+      "timestamp": 1797843840000,
+      "date": "2026.12.21 18:04",
+      "tags": [
+        "원자재"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "삼성액티브자산운용, ‘KoAct 미국S&P500액티브 ETF’ 상장",
+      "press": "인더스트리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Sek16aHQ4SFdYd3NFN2FMZnFiSkZmcGlOZDJieGNVUWItcHkwUXJhRlF6eEpCdm1zZ0liNDhBeXdMQ1A3R29OR1Y0ZTZuWk5sNkh1VS1VTnZEUDBjaWZIcTBCWkxFdE9tczZLcXBpWmNGZw?oc=5",
+      "timestamp": 1797843837000,
+      "date": "2026.12.21 18:03",
+      "tags": [
+        "증시",
+        "대체투자"
       ],
       "tagSource": "ai"
     },
@@ -232,6 +1035,30 @@
       "tags": [
         "매크로"
       ]
+    },
+    {
+      "title": "삼성액티브운용, 미국S&P500 액티브 ETF 출시...초과수익 겨냥",
+      "press": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lSk5mQ0s5TUtfbkhINV83Mkt1TG95eXl2ckh6VDl4NTBSMDJMYWIyTTFseGp1c2JyOVoydTZtVDBpY2NxNU5ZakNCN1RaSjJvZnhMc3NrT3NCelpqVEVLdnphOEREdzNaN2szU3dzTWY2MWfSAXdBVV95cUxPXzg1VTNsYy1NR0F6OEU5RzRxcUttaHJ2T1E0aFozeDBGMzB3WDdVd1ZqdnZpOGZHck1sTVhUZTZuV2g0aG5IcUV4MHd5Rzk3T0Z5aGVDNl92WXFnTmk5X1g0UnBwdkM3WHEyZzFUNGYxbGt2b0U3RQ?oc=5",
+      "timestamp": 1797843600000,
+      "date": "2026.12.21 18:00",
+      "tags": [
+        "증시",
+        "대체투자"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[매일 금리·환율 브리핑] 12월 21일, 원/달러 환율 5.7원 하락",
+      "press": "데일리팝",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CU0pTR2MzeElNN0tSOUI4TkRIWFUxdXIwQkNuLXg5dkd4anpWVXIzRTU5d3BldTk1Tzh6dE04M2UtaFdJcFdCT1RwUlhoOUdZa3hEX0dCTkhTZFVnWnEyN1pXemlNemoweWc?oc=5",
+      "timestamp": 1797843600000,
+      "date": "2026.12.21 18:00",
+      "tags": [
+        "외환",
+        "채권·금리"
+      ],
+      "tagSource": "ai"
     },
     {
       "title": "서초 아파트 팔고 ETF 산 이찬진 “10억 이익이었다가 지금 ‘제로베이스’일듯”",
@@ -568,6 +1395,42 @@
       "tagSource": "ai"
     },
     {
+      "title": "코스피, 뉴욕증시 훈풍·수출 호조에 5290 마감…현대차 15% 급등",
+      "press": "더나은미래",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pOWtBRjJkMkFNcWktZFEyaW5CWHBGbXlnQ2tVMi1OTWxSOXVmckVWeFlHNkVnWGswUlQydGkzMFlCQVFsNG1DR0loaUdsUDU0ZUE?oc=5",
+      "timestamp": 1797841800000,
+      "date": "2026.12.21 17:30",
+      "tags": [
+        "증시",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "삼성액티브운용, S&P500 초과수익 노리는 액티브 ETF 상장",
+      "press": "이지경제",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CY1hVajB0VlBveTBRdTRMNV9EZ0xZX2xteTVKTFpXOHRKWndoNTdXSmlqek55TEhhdDJRV2dBVWMxRmJEWm90M0s0eFFxWVNGVHdYVnFXNVV1d1dlTzdzT0VtSlhhVXhXOGk0UXFB?oc=5",
+      "timestamp": 1797841737000,
+      "date": "2026.12.21 17:28",
+      "tags": [
+        "증시",
+        "대체투자"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "원·달러 환율 1,332.4원…반도체 수출 호조에 3거래일 연속 하락",
+      "press": "산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ERlZWelNMaUxyZ08zeUNHc0daeEZ2ZHhRbHpwendQQ0hjdHdSOGlxZmpOd3BmbXZ6OGhzZDZRelY4NHdMV3MwTTdMN0FrX1kwUHhWNHExUzdDN2pzdGZNY2hTUEJVNF9paW54MnM0QjDSAXRBVV95cUxOSDAyd3BFZnBtZ3c3Rk50MjUtQkVFeXYxSXU2SnFjVzREQS1MTUJkSjM2c2JkRGsza3h0cGpWMl9YeTJBcW5sUVBnVWpvd3FxWEt0M0x0ZndnRXBsYjk0SmRkemh1V2JEWjhvQ1QzS1ZRazc2Zw?oc=5",
+      "timestamp": 1797841676000,
+      "date": "2026.12.21 17:27",
+      "tags": [
+        "외환",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "[M&A 매물장터] 年매출 80억 플라스틱 소재기업 매물로",
       "press": "매일경제",
       "url": "https://www.mk.co.kr/news/stock/12239510",
@@ -623,6 +1486,30 @@
       "tagSource": "ai"
     },
     {
+      "title": "[특파원칼럼] 도마 위에 오른 美연준의 물가목표제",
+      "press": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52bE90THpyc1dXRTdrNW11cEpyWldIdnBfMUZTeTBfYXdxdjJIM3dyTWk4ZGI4Zzl4TE5Nb2NpRFZOQjlFcUVld0luLTl2Y0RUZ0pza3YybnM?oc=5",
+      "timestamp": 1797841277000,
+      "date": "2026.12.21 17:21",
+      "tags": [
+        "채권·금리",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[주식도락] 금값 내리막 여파…미래·한투운용 ETF '하락세'",
+      "press": "뉴스드림",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vNUlIYk9vUzhWNThOMDFlZVhvRVF6SFJtSEtRb1NlRWExa3RNNldGeGh4MWxYYkp1di1PZFlPdEl1MEYzQndqd0lQQTRLUEhxM0RvemstRmxHNHh6QWQxN3lUV2E4cFdDSE9F0gFuQVVfeXFMT0d2M2hobTdha1NNUTc2dTFEYUhyZXB2MnVYc25sRVNxMHM1bmNadDVsTmstX1FaeEJIRndLVTRwMG5jVDNVd1RXa2VKZjFtUGlobVU0V0M2YlZhUDNaT29HXzk0X1V2WExMSzYwYlE?oc=5",
+      "timestamp": 1797841053000,
+      "date": "2026.12.21 17:17",
+      "tags": [
+        "원자재",
+        "대체투자"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "경기 하이브리드차 채권매입 의무화 반년…800억 기금 재원 확보",
       "press": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261221141700061",
@@ -653,6 +1540,41 @@
       "timestamp": 1797840694000,
       "date": "2026.12.21 17:11",
       "tags": [
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "iM증권 \"미 연준, 내년 1분기 긴축 멈추고 금리 동결 전환 가능성\"",
+      "press": "브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE03QU9kV0RaM19wWVZIVm10SmZJUW5ERld1WG9zM0FfNmlQNkRDWVIzNXR6NjlqbGhpYUI1SFZLaVdmUQ?oc=5",
+      "timestamp": 1797840540000,
+      "date": "2026.12.21 17:09",
+      "tags": [
+        "채권·금리",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "더블유게임즈, 나스닥 상장 자회사 DDI 공개매수 조건 완화",
+      "press": "한스경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53am91ck9hUi1sUGxXUzVnZ0xZSFhMWEJ0cGpYZkxpR3pwUkNtZjJUYW11LV80Zy1RbHNVTk5hb2N5OHJ4QlJTTkZOb1hEbURqOGF4bV8xTkpqMHBZdk51S0FycGk5SUdCalJtb9IBb0FVX3lxTE12eXVWRFhsSDBxcVJuNE0zOU90b0VwVTVhQy1sbVFWa1JwNEtkd3IyWjJHQWpzMU1LenNwS2ZYUm82LUVUZlgxZ0F5VFRqZTJmWXJnMDhZcm9iVWFJMFBKSEdOOWs5QUhxNG85RVducw?oc=5",
+      "timestamp": 1797840536000,
+      "date": "2026.12.21 17:08",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[속보] 국제 금시세(금값), 4,000달러선 회복…미국 중간선거 민주당 승리 전망에 향방 주목",
+      "press": "CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lZ0lrUDRPS3VOYVhIRkdRQXJjZTNFREQ0dE95ZkdqUnJDZk5meU1kb3pLekdXQkRiYlg5SktCbzdfLTFxaEdBdjRZdWdpOVVhd1ExUUJEVDdxUy1wY2lPS2x6Yw?oc=5",
+      "timestamp": 1797840515000,
+      "date": "2026.12.21 17:08",
+      "tags": [
+        "원자재",
         "매크로"
       ],
       "tagSource": "ai"
@@ -735,6 +1657,17 @@
       ]
     },
     {
+      "title": "[외환] 환율 1332.4원 마감…달러 약세에 하락",
+      "press": "자본시장뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lZGRsMjUwTnZyR2xOMFhxX3pEMXFUSTFjeXhtbzJMTlFEYnBTSkFULVBvZHVGTlFmejNKRFZaNWJoQmZvVWdJVWFhMXZpRGRLN3BhR3ppdm54R3lBcUlCaTVxV1d3SDRp?oc=5",
+      "timestamp": 1797840000000,
+      "date": "2026.12.21 17:00",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "한양증권, OK증권으로 사명 변경설에…OK금융 “검토한 바 없다”",
       "press": "매일경제",
       "url": "https://www.mk.co.kr/news/stock/12239453",
@@ -742,6 +1675,30 @@
       "date": "2026.12.21 16:59",
       "tags": [
         "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "환율 숨 고르기에도 유가 80달러대, 외식 물가 오름세 지속",
+      "press": "센머니",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuQS1STWVhN29EY080bnNYV01vVUh0Qk5sbXlKOE1NeVdUUVNVVzBFOGFLV3NWUHZQVlc0SDhxQWM0bklBSU4tV1g5YTZINzJ1MkQwTDRNWFVFeTh4akdzUjJjZnhYZUN5T1lQUA?oc=5",
+      "timestamp": 1797839520000,
+      "date": "2026.12.21 16:52",
+      "tags": [
+        "매크로",
+        "원자재"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "코스피, 2.72% 상승한 5,290.34 마감…원·달러 환율, 3거래일 연속 하락",
+      "press": "청년일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XX3lYRFBHalRIcXlYUUtCZ3VlaS1ORnZvOGYyVnktSGEwZjQ4QW5lRWdHVG1xaHpxbTRaLWE3N2s0U2J6SmU2b1FEUC1TdWlDelFJVEtmQUV4NTZ5MDhxVHkzOEMweEU?oc=5",
+      "timestamp": 1797839416000,
+      "date": "2026.12.21 16:50",
+      "tags": [
+        "증시",
+        "외환"
       ],
       "tagSource": "ai"
     },
@@ -790,6 +1747,30 @@
       "tagSource": "ai"
     },
     {
+      "title": "3조원 분배금에 환율까지 출렁…블랙록 EWY의 나비효과",
+      "press": "더퍼블릭",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pYmdVb0ppV0hMUnlBTmtvU2dYa1h5SDd2R1VZU2gwcEpraFN0OWxCZThWenJxeWxoRXJwWFp5RXdQXzFHcGVGdDF5bm9Ob0lDTmx1aVJFS3A5MTk4NkpRSlBJdEQ2cWNXemhJ0gFvQVVfeXFMUFZseWdLbFk4UVRrOGJmdzBKNDdGbW9lbHFoY1NDS25UT3p3dEYySVJXRTRXZlJZSnJDQTdTZVFQM0xYY1dUYTNpeEh4TjdQT2EwSHJmejV6RVU4WFdBWFJVbkdIeWw2akd2WU05THpj?oc=5",
+      "timestamp": 1797839105000,
+      "date": "2026.12.21 16:45",
+      "tags": [
+        "외환",
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "원/달러 환율, '반도체 수출 호조에 3일째 하락'…국내 증시 강세 영향",
+      "press": "CWN",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50RGJhX0QyWVFCNHBhQ1ItVUZXYTR4SFFRdXhyNEx6R2ZFUmduLUs3Qm9GLXlOOVdyRmpSS3VVRUxYR1lNM3NHZGlhWTl3cDlGZWROYnRYMzR2UGg1S055am1B?oc=5",
+      "timestamp": 1797839068000,
+      "date": "2026.12.21 16:44",
+      "tags": [
+        "외환",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"",
       "press": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261221137800002",
@@ -809,6 +1790,17 @@
       "date": "2026.12.21 16:42",
       "tags": [
         "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[환율] 원·달러 환율 11.40원 내린 1333.60원… 유로·위안·엔 동반 하락",
+      "press": "뉴스W",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wYUxwLS03MXZscGFsckdpSnJZZmNRSktnRVNlOFJiNmtkY1RTRVRQdEU0UWdSbnhFOW9fdVpZS1dLVjZuOGM0QVNmTVMtQUdQTnZmd1JFVU5VMkVxcHVrR3ZQN1ZvNHk00gFsQVVfeXFMTTROdzhqX1kzOWFIalpoTndPOUhmeTg1RUttVUwzLVhkaU4waEFDaFNGRU5DeTl2VTdrbVVvckExblUwNUFuSHd0TWI4c3lZVlJTTVhnNEVDUDk5OEhhOENpRXE1MmFvNGtyWlow?oc=5",
+      "timestamp": 1797838915000,
+      "date": "2026.12.21 16:41",
+      "tags": [
+        "외환"
       ],
       "tagSource": "ai"
     },
@@ -847,6 +1839,18 @@
       "tagSource": "ai"
     },
     {
+      "title": "달러지수 21개월 만에 최고…연준 긴축·AI 신용불안이 배경",
+      "press": "중기이코노미",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FTmxBd1czcVZwcVJJcV9lRzN3NlVVSV9ka1VrdXB3SW9KZElETktoTGhKc0pSTXJYU0hUM3ZtQ0RzdElBaVBGdUc1c290LTZCdDhNN1ZCUzVMQXlvb3FNTFVUTEhJVXNMbXc?oc=5",
+      "timestamp": 1797838780000,
+      "date": "2026.12.21 16:39",
+      "tags": [
+        "외환",
+        "채권·금리"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "코스피 2.7% 올라 5,290 마감…기관 순매수에 상승폭 확대",
       "press": "스페셜타임스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJdTFrR1VVYkFtUlcwa1NoVFZUeUFQOUl4cDVzMTcwc3lpVEl6dE16ZWYzTTh5c0lCVVpQTkh5NUZZRGpldGJPOTFycFdFWmhXaDNldTVUQUtaaUg4SG0zVzhLRkJYdzR5bm5xdWZaejRnN0U?oc=5",
@@ -854,6 +1858,28 @@
       "date": "2026.12.21 16:38",
       "tags": [
         "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "산타 진짜 오나…나스닥 지난주 5.51% 올랐다 [뉴욕증시 전략]",
+      "press": "SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GWUZYSy14dWhjYmYzamxUMUs4M08wVHJVOXlFMHdhOURIV1Y1SWtrV01Nc1Z5dENwQTFiWUJCbjRCazhzRFJlakdzdDdLb3NTNEJRUmljZm7SAVhBVV95cUxORllGWEsteHVoY2JmM2psVDFLODNPMFRyVTl5RTB3YTlESFdWNUlra1dNTXNWeXRDcEExYllCQm40Qms4c0RSZWpHc3Q3S29zUzRCUVJpY2Zu?oc=5",
+      "timestamp": 1797838680000,
+      "date": "2026.12.21 16:38",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "원·달러 환율, 5.7원 내린 1332.4원",
+      "press": "데일리안",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWHp0RHpMbzdDUENuMDlSd29idGh2cWRqaGtXV2hzcTRFQ2RxSFA0MVFyNmhuUWZldjI2OE5DN0ZQSXhOUlRNaFlwM3d5OXhNNDRqYmx0MU5DTUJFVUdBcUV5U2Y4clV5ckt6MW1mNjRBaFdEc1hMQTc5ZnJQbWR1T0hHblVGXy1oS2xCaWZqODRFdWtRVE94eFRIdWxBeUxlZnRaYUQybzJDd3dBajZfOHVENzRFM3g2NmpzUW14TVNhbVdTVGx3dGNwd1duVHQyU3UyRmNyZG8?oc=5",
+      "timestamp": 1797838680000,
+      "date": "2026.12.21 16:38",
+      "tags": [
+        "외환"
       ],
       "tagSource": "ai"
     },
@@ -937,6 +1963,18 @@
       "tagSource": "ai"
     },
     {
+      "title": "원·달러 환율 1330원대 진입…반도체 수출 호조·달러 수급 개선",
+      "press": "조세일보",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52dm1kb091YWlxaFN1MmR6Rmw3ekZuazkyZ2RhMG9xSGpWM3IzS2FBNkM2NHZTZ0hIWGVJREEtdUFkRU5SVUdYdG1hX3N1VGZ6Zy03Y0t5by1Idkp3UjZF?oc=5",
+      "timestamp": 1797838358000,
+      "date": "2026.12.21 16:32",
+      "tags": [
+        "외환",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "‘농슬라’ 대동 회생에…카카오모빌리티·사모펀드·산은도 불똥",
       "press": "매일경제",
       "url": "https://www.mk.co.kr/news/stock/12239412",
@@ -945,6 +1983,18 @@
       "tags": [
         "대체투자",
         "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[뉴욕증시 주간전망(21~25일)] 산타 랠리 기대 속 PCE 인플레 지표 주목",
+      "press": "미주조선일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03d245VHFPREZHbFZqVjVVTmdZMXZzTVUtaFo1NllwZ0MzeDlSSGNKYWl0UEVObC1JRkxwaVNYOHdrZVZhUUd6Rlp1dHBlM0RaYnpOYkxLUzMzU2FuWjlvRWtGRnM4XzlqQ3pHMmVGOTRNSm5ZLUE?oc=5",
+      "timestamp": 1797838247000,
+      "date": "2026.12.21 16:30",
+      "tags": [
+        "증시",
+        "매크로"
       ],
       "tagSource": "ai"
     },
@@ -972,6 +2022,18 @@
       "tagSource": "ai"
     },
     {
+      "title": "'달러 팔자' 기대 부른 반도체 수출… 환율 3일째 뒷걸음, 1332.4원",
+      "press": "한국면세뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85ZkNWU3IyeE45cXZySldUSGF1VXI5TmRVT3B5Vm56a0xxYUliUzBrRmw2d3FLNExTVWk2QnROX1VNU2ZLZFIzNjF0a2hXMHdPbUxsak1GaEh0Q0cxUkJDeExpZ19ESFcwT2c?oc=5",
+      "timestamp": 1797837857000,
+      "date": "2026.12.21 16:24",
+      "tags": [
+        "외환",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "스틱 크레딧, ‘베이컨 1위’ 에쓰푸드에 700억원 투자",
       "press": "매일경제",
       "url": "https://www.mk.co.kr/news/stock/12239394",
@@ -992,6 +2054,30 @@
       "tags": [
         "부동산",
         "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "원·달러 환율 1332.4원까지 내려…반도체 수출 호조에 사흘째 하락",
+      "press": "강원도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kZ3JLbk5kNEc5cUJ1S0RnSUJFSl9mT3daYlA5MU1HUzFKN1liMERkeXNFSUw2S2RPYWRyUVdIdk1TWnVWQUoxTkpIc1NEUnVBdVBSZVZJMGpnbnNmd29rYXBiTUlZWkU?oc=5",
+      "timestamp": 1797837599000,
+      "date": "2026.12.21 16:19",
+      "tags": [
+        "외환",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[오늘의금시세] 오후 금값시세, 순금 구매가 4회 연속 하락…국제금값·환율 동반 약세",
+      "press": "톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ucE1DZGRGZFhmRzJmS0taTGxueWJ3dHFBMEM4cXlTQlFidnlNbV85N0VjX1E0bnBXOTAxSFU3WmZFN3JEemlhTW5JUF83VUprQTNNTUt3MTRMRUlhd21jZVQzTFZ4SnBkTjRVSXB2Z3lxUQ?oc=5",
+      "timestamp": 1797837555000,
+      "date": "2026.12.21 16:19",
+      "tags": [
+        "원자재",
+        "외환"
       ],
       "tagSource": "ai"
     },
@@ -1054,6 +2140,29 @@
       "tagSource": "ai"
     },
     {
+      "title": "[외환+] 안정 찾은 원화···원·달러 환율, 1330원대 초반으로",
+      "press": "서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTOTJ1SG40aDMyX25OX29tcy1SZ0tOd3J5VkxvTjdoZHVVYzdxeW9rQ2o2SkcwMUhrbGlrMTZWZVdWcTRPVDRCbmtvYm01b1BORnNZNkt1bXgtdF9sZy1mTm9SZU1FaHh5QkE?oc=5",
+      "timestamp": 1797837145000,
+      "date": "2026.12.21 16:12",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "엘-에리언 \"연준 인사들, 1월 금리 인상 기대 강화…정책 딜레마 심화\"",
+      "press": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zR1ZZUklRRkpCTVdPREdGQkdyelhRQU5fa3BoQTVQU1VDeHVWX0lfQnNyckRncVBWa1FwOUlwb0d4b05ReFNidWEzZjNLWFg1WTFhSnRXUGlkbHNxNUpRbmZzN0pXNE5SelpFRkVkaHA?oc=5",
+      "timestamp": 1797837102000,
+      "date": "2026.12.21 16:11",
+      "tags": [
+        "채권·금리",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "양대노총 국회 '초광역특구 특위' 가동에 반발…\"입법 중단하라\"",
       "press": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261221129100530",
@@ -1062,6 +2171,18 @@
       "tags": [
         "매크로"
       ]
+    },
+    {
+      "title": "\"美 연준 금리 인상, 내년 1분기에 멈출 수 있다\"",
+      "press": "중기이코노미",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtT2I3aThIUUZibVN6bmhqaURKRUcxLUJGbnB3QmZBN1JMYXRPaV9NbkNsNDBMN3FHOU5EMjZvRU12ajJES184QWlTaEo0Q1k5dGRwZUhIbjJ4eTZndFNrb3d0UDZSNHdVT1E?oc=5",
+      "timestamp": 1797836996000,
+      "date": "2026.12.21 16:09",
+      "tags": [
+        "채권·금리",
+        "매크로"
+      ],
+      "tagSource": "ai"
     },
     {
       "title": "삼성전자, 반도체 수출 '성적표'에 4.2%↑… 하이닉스도 1.8% 따라 웃었다",
@@ -1141,6 +2262,18 @@
       "tagSource": "ai"
     },
     {
+      "title": "[환율마감] 원·달러 사흘째 하락, 반도체 수출발 네고",
+      "press": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13dDZhd2V4SmxZSHQ2bWc2TDZaOUxVYWNhNHNhNVpzWGJaaGhRN2hlUVVNNnNoTndTazRNRHFycG56NXRxOU1LTkFGT29EeEtWb010Ng?oc=5",
+      "timestamp": 1797836700000,
+      "date": "2026.12.21 16:05",
+      "tags": [
+        "외환",
+        "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
       "press": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261221130000002",
@@ -1149,6 +2282,17 @@
       "tags": [
         "외환",
         "매크로"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "원·달러 환율, 대미투자 송금 우려 딛고 1332.4원···5.7원↓",
+      "press": "직썰",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03SDg4RnZaWG4tQlc0UkdGUFJycUwxdjBENEZ3bFROeENMWTA0ZFg2S2FiTnNBLVluNVViTy1FZjl3U1Y5dTRoeGR1UndWX0R5UTNrUVpZdXU0ZXdIMV95MTFtY1VpdTFh0gFsQVVfeXFMT3JLU2VfMlJKbVVfV0dCbmdHT0J5VS1tbXo3NFVTQ0czMXF4ZE93RjROeTlCaUZJZ3hiMnNpaHBTbGpRZWIyY3FmclF3bkxpNEVJYmwzbXFDa0prUjJUcnNhRnotRV82X1BqS1pB?oc=5",
+      "timestamp": 1797836688000,
+      "date": "2026.12.21 16:04",
+      "tags": [
+        "외환"
       ],
       "tagSource": "ai"
     },
@@ -1248,6 +2392,17 @@
       "date": "2026.12.21 16:00",
       "tags": [
         "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "원·달러 환율, 5.7원 내린 1332.4원 (오후 3시30분)",
+      "press": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PT0doSXdmd0p4WFliRVFkcjBfREV2TlFrNHAxTnBudlFXR09ndlAzWGkzNnI4dGkxR2pRYzRONFZZektEQ0FOZmZBX08xeEE0MDduZWZ5TmFwVTQ1N0ZJaA?oc=5",
+      "timestamp": 1797836393000,
+      "date": "2026.12.21 15:59",
+      "tags": [
+        "외환"
       ],
       "tagSource": "ai"
     },
@@ -1362,6 +2517,17 @@
       "tagSource": "ai"
     },
     {
+      "title": "원·달러 환율, 5.7원 내린 1332.4원 마감",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xZ0N2aGdMZWdzMVJZWVpJSzA2Z21CUkdvRmNQbDZWci02RVE1SGxXWDFha0FpaC16QUhFNkR6SlFVNHdmZ1p0TktVczNSc1RyMXlSOEtMWTZ1N3JGcmNQSdIBeEFVX3lxTE1wZGEzZ2N0TThLTHNOcG50RkU2d2dWQmJpNnlwMGlyRkpjVHJiWWcxSmRyb0doUzVTaE1MNG1oZGJjWUJfbUp2YzctX3ZaQVlydWFEc3E5ZWVNTVNqM1pXZWJWdXUzQ0s4OGw0OWNlQU1iOXhCckJrTw?oc=5",
+      "timestamp": 1797835737000,
+      "date": "2026.12.21 15:48",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "[반려동물] 사료 선택·예방 검진…일상 건강관리로 진화하는 펫업계",
       "press": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261221114200030",
@@ -1448,6 +2614,17 @@
       "tagSource": "ai"
     },
     {
+      "title": "[외환] 원·달러 환율 1332.4원 마감···5.7원↓",
+      "press": "서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KdVdqR3k0MzYzSEl5NF9UeWg1UXdsOGpUQVVBY19rb1VhSk01aVROZEFoLWhNUmRLWklXNEZlZ0xtY2JWNzBqcjltcGk3c2d5TjNDR2RKRDZLWmZGQ09hS0ptVzAwUTdUR3c?oc=5",
+      "timestamp": 1797835104000,
+      "date": "2026.12.21 15:38",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "속초시, 유휴 어린이집 증축해 농공단지 근로자 기숙사로",
       "press": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261221123100062",
@@ -1490,6 +2667,17 @@
       "tagSource": "ai"
     },
     {
+      "title": "원/달러 환율, 5.7원 내린 1332.4원",
+      "press": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BQTVzY081ZUl1SHl4R2pWQjNiLTRIc0xBa05uTi1YeU1DMXh6Q1lBRU1DRVhadEZQWHItLURsQ1FyMEpOcUtOdnlaeVlOdXJwXzNPNHczWXVxSE1ZUG0yZVBEMDRxOGpuLVBV0gFwQVVfeXFMTjJDeU45ejIzeXk1UnNHZFZKanlFNkdTYy1PczIxTFRocFBQVnQwblkwd1BiSzFOUktBai1SVkhlbEExSld1c2RnWmZZaW5FZVBOdjVjVGdPUnpTeFNTN0lzbFBYckNmSGVOZjJ5emg2Ug?oc=5",
+      "timestamp": 1797834898000,
+      "date": "2026.12.21 15:34",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai"
+    },
+    {
       "title": "불법사금융 피해 신고하면 경찰에 곧바로 수사 의뢰",
       "press": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261221121600002",
@@ -1518,6 +2706,17 @@
       "date": "2026.12.21 15:33",
       "tags": [
         "증시"
+      ],
+      "tagSource": "ai"
+    },
+    {
+      "title": "[속보]원·달러 환율, 5.7원 내린 1332.4원 마감",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmSkhHWlBOR190N0tJdHR0SV9UcDJvZy1nNGdEbExtZ2p6bURLc3ZOdzUwbG5JOFp1RFZhS2ZPZDhCWlg3cWNwT2NiOUx0MkRTeWdkVUVyb2VWb1pRNzI5QtIBeEFVX3lxTE9YLUlqUG1BVFNBZEYzZ3hScWxQM0RYYTBxUFRXYTF2VXNuM29DZXFCQjhubWFoNW5WclFsbnRPaUxvS2dUeG54X255TmhwVl9HbFZmbUkwWG9UMEJlX2JwZmw5OEhENnFUT1hscmpRZjd0ZTVjdnJRXw?oc=5",
+      "timestamp": 1797834713000,
+      "date": "2026.12.21 15:31",
+      "tags": [
+        "외환"
       ],
       "tagSource": "ai"
     },
@@ -1601,1140 +2800,6 @@
       "date": "2026.12.21 15:24",
       "tags": [
         "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "복지부, 제3기 보건의료 통상자문단 민간위원 10명 위촉",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221117300530",
-      "timestamp": 1797834229000,
-      "date": "2026.12.21 15:23",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "남부발전, 연료 수송선을 '바다 위 테스트베드'로…조선기자재 실증 지원",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211517159866",
-      "timestamp": 1797834211000,
-      "date": "2026.12.21 15:23",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "램프 사업 떼어내고 로봇에 힘 싣는 현대모비스…목표가 58만원으로 상향",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212651i",
-      "timestamp": 1797834138000,
-      "date": "2026.12.21 15:22",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "[기획] 내년 전세난 더 무섭다…공급 절벽에 재건축 이주까지",
-      "press": "매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NRUJEb3VvNTZNSkY0ZUlsUkthXzRpTHNUWExyQThZSlptNlpLdktEa0Y5TjQ0OTNZRHZrS1pGMmhNWXJsMXhSTVhZS0RJWjF0czliUEdPNjVRZGpaZlVJcThuWEs?oc=5",
-      "timestamp": 1797834136000,
-      "date": "2026.12.21 15:22",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "[경제스냅] 우리카드-교보SBI저축 전략적 제휴…체크카드 출시",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221117600002",
-      "timestamp": 1797834117000,
-      "date": "2026.12.21 15:21",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "충북도, 농산물값 널뛰기 막는다…수급관리에 62억원 투입",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221114800064",
-      "timestamp": 1797834104000,
-      "date": "2026.12.21 15:21",
-      "tags": [
-        "매크로"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "우리은행장 \"AX로 고객 금융혜택 확대\"…해킹에는 거듭 사과",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221116500002",
-      "timestamp": 1797834088000,
-      "date": "2026.12.21 15:21",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "\"오락가락 증시에 테마형 '부담'\"…'지수형+초과수익' ETF 출시 '봇물'",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212996i",
-      "timestamp": 1797834058000,
-      "date": "2026.12.21 15:20",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "[2026 재계 10대 뉴스] 상속세 완납부터 3세 승계까지…재계 지형 변화",
-      "press": "뉴스투데이",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYZ2FoRVI1WHR0dWVudkZtQmg3ejNvbzRreGNaX0ZwS1lPRkNJSUJWSDd5RWFMSkNXT09yMjhOazV1TEctdS1QdWV1d01hQWFMUzdQRW9MSmhCZ3FlZUE?oc=5",
-      "timestamp": 1797833820000,
-      "date": "2026.12.21 15:17",
-      "tags": [
-        "TAX"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "SH, 힐스테이트마포더퍼스트 등 장기전세주택 1천582세대 모집",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221117400004",
-      "timestamp": 1797833764000,
-      "date": "2026.12.21 15:16",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "한전원자력연료, 8년 연속 '공정채용 우수기관' 인증",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211512184741",
-      "timestamp": 1797833720000,
-      "date": "2026.12.21 15:15",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "에너지정보문화재단, 교사연구회 성과공유회…20개 연구회 에너지 교육자료 공유",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211508438653",
-      "timestamp": 1797833708000,
-      "date": "2026.12.21 15:15",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "서부발전, '체인지메이커' 3명 시상…상금 2000만원으로 확대",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211507302267",
-      "timestamp": 1797833697000,
-      "date": "2026.12.21 15:14",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "통영시, 중국 단저우시와 자매결연…\"수산·관광·문화 등 교류\"",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221115400052",
-      "timestamp": 1797833694000,
-      "date": "2026.12.21 15:14",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "전기안전공사, 교육부와 직업계고 전기안전 인재 양성 협약",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211505577921",
-      "timestamp": 1797833686000,
-      "date": "2026.12.21 15:14",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "수산자원공단, 안산 풍도 해역에 전복 12만8000여마리 방류",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211503566914",
-      "timestamp": 1797833678000,
-      "date": "2026.12.21 15:14",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "부산항만공사, 日 선사 ONE와 환적 물동량 확대 협력",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211501093779",
-      "timestamp": 1797833669000,
-      "date": "2026.12.21 15:14",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "광해광업공단, 설계경제성 검토로 광해방지사업비 282억원 절감",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211456161452",
-      "timestamp": 1797833659000,
-      "date": "2026.12.21 15:14",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "SC제일銀 “내년 달러당 원화값 1270원…주식·채권 늘리고 현금 줄여라”",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239263",
-      "timestamp": 1797833648000,
-      "date": "2026.12.21 15:14",
-      "tags": [
-        "외환",
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상…정보시스템 재난 대응 인정",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211459327792",
-      "timestamp": 1797833648000,
-      "date": "2026.12.21 15:14",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "한전KDN, 데이터투에너지와 연구소기업 설립…태양광 마이크로인버터 국산화",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211457523649",
-      "timestamp": 1797833640000,
-      "date": "2026.12.21 15:14",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "여야, 국민연금 국고투입 확대 공감대…“국고투입 시기 빠를수록 기금 소진 늦어져”",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239262",
-      "timestamp": 1797833598000,
-      "date": "2026.12.21 15:13",
-      "tags": [
-        "매크로"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "“나스닥100서 비기술주 덜어냈다”…우리자산운용, 기술주 집중 ETF 주목",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/stock/12239255",
-      "timestamp": 1797833441000,
-      "date": "2026.12.21 15:10",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "반도체 호황 이후는…정부, 한국 경제 새 성장 동력 모색",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221101300002",
-      "timestamp": 1797833400000,
-      "date": "2026.12.21 15:10",
-      "tags": [
-        "매크로"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "[오후시황] 현대차 14% 급등에 삼전닉스도 반등…코스피 장중 5300선 탈환",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612213089i",
-      "timestamp": 1797833375000,
-      "date": "2026.12.21 15:09",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "[기고] 천장형 에어컨, 사후 유지보수 기준을 점검할 때",
-      "press": "위클리서울",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTENETDlMSlY5SHFWTjUwU29BcjBWQU1DRlBXbXpUZE1mM1JlNnVZRVpWV2Y3Ynhmdkp6cS1vYWllSDEwY2loTmRabWV4OXQtOUxuOHNOaUs4d3F5eGVEenlwYkZwM3JrOTVyeA?oc=5",
-      "timestamp": 1797833134000,
-      "date": "2026.12.21 15:05",
-      "tags": [
-        "부동산"
-      ]
-    },
-    {
-      "title": "[단독] 요소 수입선 확대·전구체 국산화…수은, 공급망기금 승인액 10조 돌파",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239248",
-      "timestamp": 1797833012000,
-      "date": "2026.12.21 15:03",
-      "tags": [
-        "매크로",
-        "외환"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "BNK경남은행, 지방은행 첫 전입세대정보 온라인 연계서비스",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221111100052",
-      "timestamp": 1797832972000,
-      "date": "2026.12.21 15:02",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "수출입은행, 내년 80조원 금융 지원…투자 규모 66% 늘린다",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239246",
-      "timestamp": 1797832930000,
-      "date": "2026.12.21 15:02",
-      "tags": [
-        "매크로"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "“내 실손보험료 왜 이렇게 올랐지?”…비급여 최대 300% 할증, 5세대는?",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239245",
-      "timestamp": 1797832889000,
-      "date": "2026.12.21 15:01",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "'지주사 상속세' 셈법 바뀐다…내년 시행령에 촉각",
-      "press": "파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42eHgwbzY0SWtpZE9MY2IycUNveU1TU1ZrcXRUNzI3bWd3LWxCT2ZXRTc2SFdxN0doQ0JuVHllb0cxNUVEVGQwMkNXRlphMHpVS1BkY2c2TWpiZw?oc=5",
-      "timestamp": 1797832866000,
-      "date": "2026.12.21 15:01",
-      "tags": [
-        "TAX",
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "“AI가 직접 움직여 더 빠른 기업대출”…우리은행, AI 네이티브 은행으로 전환",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239244",
-      "timestamp": 1797832857000,
-      "date": "2026.12.21 15:00",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "[일문일답] 이찬진 \"삼전닉스 착시효과 분명…가계대출 총량관리 유효\"",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221106300002",
-      "timestamp": 1797832828000,
-      "date": "2026.12.21 15:00",
-      "tags": [
-        "매크로",
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "이찬진, 농협금융 회장 인선 관여설에 \"소설 같은 이야기\"",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221106200002",
-      "timestamp": 1797832827000,
-      "date": "2026.12.21 15:00",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "이찬진, 금감원 이전 반대 고수…\"기존 입장대로 말씀드려\"",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221092800002",
-      "timestamp": 1797832825000,
-      "date": "2026.12.21 15:00",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "'영종 바이오특화단지' 개발계획안 통과…187개사 입주 희망",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221035200065",
-      "timestamp": 1797832824000,
-      "date": "2026.12.21 15:00",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "“외국인이 올해 판 주식 230조원, 87%가 반도체…내년 상반기 돌아온다”",
-      "press": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jaUdrdloxMlBxSlZRVnoxYjliaTk4aWZCZGgzek1sS05obDNuV05vbjdYalpzTEJXOFRhb3dSbXpIUDdpQmctVzNOQlNoc09zTy1TdGZxeVpmTnF0Nnk5NmpR?oc=5",
-      "timestamp": 1797832813000,
-      "date": "2026.12.21 15:00",
-      "tags": [
-        "증시",
-        "외환"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "이찬진 \"금융사 해킹사고 반복 땐 제재…단종레 지금도 후회\"",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122129606",
-      "timestamp": 1797832802000,
-      "date": "2026.12.21 15:00",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "상호금융 구조개편 본격 추진…부실조합 관리도 강화",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221106000002",
-      "timestamp": 1797832800000,
-      "date": "2026.12.21 15:00",
-      "tags": [
-        "매크로"
-      ],
-      "tagSource": "ai",
-      "lowRelevance": true
-    },
-    {
-      "title": "“자식한테 노후 맡길 수 없어”…주택소유자 38% 주택연금 가입 의향",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239243",
-      "timestamp": 1797832787000,
-      "date": "2026.12.21 14:59",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "순천대 의대 예정 부지, 개발행위 제한지역 지정",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221109500054",
-      "timestamp": 1797832753000,
-      "date": "2026.12.21 14:59",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai",
-      "lowRelevance": true
-    },
-    {
-      "title": "\"미세먼지 예보로 응급의료비 연 1000억원 절감\"…KEI 분석",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211447581396",
-      "timestamp": 1797832558000,
-      "date": "2026.12.21 14:55",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "남동발전, 400MW 해남 태양광 PF 5819억원 약정…태양광 첫 국민성장펀드 유치",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211445271048",
-      "timestamp": 1797832546000,
-      "date": "2026.12.21 14:55",
-      "tags": [
-        "대체투자"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "코스맥스, 뷰티 이어 건기식도 수출 확대…엔비티·바이오 'K푸드 수출탑' 수상",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212301g",
-      "timestamp": 1797832499000,
-      "date": "2026.12.21 14:54",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "한은 지방이전 갈등 격화..\"명단 포함땐 총파업 불사\"",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211448001915",
-      "timestamp": 1797832499000,
-      "date": "2026.12.21 14:54",
-      "tags": [
-        "매크로"
-      ],
-      "tagSource": "ai",
-      "lowRelevance": true
-    },
-    {
-      "title": "[특징주] 외국인 '우리로·한온시스템', 기관 '한국전력·아이씨티케이'…삼성전자는 동반 매수",
-      "press": "뉴스티앤티",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UQkRrNk9USmxQVENuLUV3LVV5TVlRX1U2bnpSN3RqZ2VFSkhsSWhMdnl6ZHlxUjB3YjhFSHduMlFiNnR0MERuSjJHaWZIbEc0dVhreHRrVTA1WTdxd0VFbzczWm4tMDZkbmc?oc=5",
-      "timestamp": 1797832499000,
-      "date": "2026.12.21 14:54",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "서울 영등포 '이레빌딩' 매각 시동…젠스타메이트·삼정KPMG 공동 주관",
-      "press": "마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDZ3dPaHJub2dCX25oajVIVVNrUmhWUEQwZ2dxRXZ2a2xjaEIxb2JsVlFIdXVuZkxFQnMzMEpNQnFCUGNzOWdtZm9kSmFjYURUM0tON051dHJfYkpPclZPRks3WnpfdFBMSFNNellELUl1R1U?oc=5",
-      "timestamp": 1797831903000,
-      "date": "2026.12.21 14:45",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "삼성운용, 'KODEX 코스닥150커버드콜액티브' 22일 상장",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122129386",
-      "timestamp": 1797831853000,
-      "date": "2026.12.21 14:44",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "부산연구원 \"지역 상장사 종합주가지수, 경제지표로 활용해야\"",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221103500051",
-      "timestamp": 1797831507000,
-      "date": "2026.12.21 14:38",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "가덕신공항 내일 분수령…14개 단체 “특별법 의결”",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/society/12239224",
-      "timestamp": 1797831433000,
-      "date": "2026.12.21 14:37",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "“필요 인재로 성장하길”…중흥장학회, 지역 고교생 183명에 장학금 1억8300만원 전달",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/realestate/12239222",
-      "timestamp": 1797831365000,
-      "date": "2026.12.21 14:36",
-      "tags": [
-        "부동산"
-      ]
-    },
-    {
-      "title": "의약품 부작용 피해구제 진료비 상한액 5천만원으로 상향",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221099700017",
-      "timestamp": 1797831345000,
-      "date": "2026.12.21 14:35",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "'삼성전자, 딱 7일 남았다'…개미들이 달력 확인하는 이유 [분석+]",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122127806",
-      "timestamp": 1797831052000,
-      "date": "2026.12.21 14:30",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "[아유경제_부동산] 서울 전역ㆍ경기 12개 지역 토지거래허가구역 6개월 연장",
-      "press": "아유경제",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56cmJVNzRwdWh2bmRTbnVvN0NieE1LbU1LSnltMkNYdGVjWHBiVWJkRzNnS1FVLU1VaGd6QXMyeWZ6dW5Ra2lBcU1uZDJ6SFFmbGZ6ZUtPS21XMHcybldlVEdVZ2w5WldjcWNj?oc=5",
-      "timestamp": 1797831049000,
-      "date": "2026.12.21 14:30",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "'요원한 미래 기술'의 반란…해킹 공포가 앞당긴 양자컴퓨팅 투자 열풍",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212174i",
-      "timestamp": 1797831028000,
-      "date": "2026.12.21 14:30",
-      "tags": [
-        "대체투자",
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "온도 파이낸스, 경영권 분쟁 새 국면에 토큰 13% 급락…4억달러 상속세 부담까지",
-      "press": "블록미디어",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vM3M4QzMxazZTcEhUWE10ZmJCMC1NcXJLU2ZWVFh3ZUJRX3JZSTJjZUFwU01lNHphMkhacmtmb1pBaXdqTFZ6Z3dHc1ZHT19LdWhtclJsQUQ?oc=5",
-      "timestamp": 1797831025000,
-      "date": "2026.12.21 14:30",
-      "tags": [
-        "대체투자",
-        "TAX"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "재정사업 2천700개 성과 따진다…2028년 예산에 반영",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221085700002",
-      "timestamp": 1797831002000,
-      "date": "2026.12.21 14:30",
-      "tags": [
-        "매크로"
-      ],
-      "tagSource": "ai",
-      "lowRelevance": true
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 14:30",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221098500011",
-      "timestamp": 1797831000000,
-      "date": "2026.12.21 14:30",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "1기 신도시 내년 재건축 구역 9.9만가구 지정 가능",
-      "press": "뉴스웍스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wanVveFAweEYyMVJ2b3RqZTdaQUpjLW8tR3MzRlZIcU5wNU04eDNHZDNKZzFROGNYSFk3bEZ4cWs0MzloR1JSRmpuUVAwRmNqVUZ3aWRXbldtaVZibGF2dlluOWpYa0ZLdVdQMGZqNNIBc0FVX3lxTE1ybkVWMzJTNlI4ald0dGRSR2FHU04yLUNvY1QwaWdYQ3h3UFYwSXZQdHVOWmg5Z3dDSHN2QVp6SVhCRk5fVzNoeHdDUkNIcEJ5RTh2RVJ4SzVmYzdqTlZVa0lVRGlYbHNCVVhzWGhZeUx2WWc?oc=5",
-      "timestamp": 1797830965000,
-      "date": "2026.12.21 14:29",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "핑거, NH농협은행과 양자내성암호 기반 금융보안 기술검증",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/stock/12239208",
-      "timestamp": 1797830765000,
-      "date": "2026.12.21 14:26",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "토스뱅크, 장외파생상품 거래 길 열렸다…인터넷은행 최초",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239205",
-      "timestamp": 1797830676000,
-      "date": "2026.12.21 14:24",
-      "tags": [
-        "대체투자"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "강원도, 폐광지역 실직근로자 재취업에 1인 최대 200만원",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221101200062",
-      "timestamp": 1797830607000,
-      "date": "2026.12.21 14:23",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "보령시-수소연료전지산업협회-대우건설, 신재생에너지 육성 협약",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221100400063",
-      "timestamp": 1797830532000,
-      "date": "2026.12.21 14:22",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "LS전선, 美 희토류 영구자석 공장 부지 확보…\"탈중국 공급망 구축\"",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212883i",
-      "timestamp": 1797830437000,
-      "date": "2026.12.21 14:20",
-      "tags": [
-        "원자재"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "\"거래대금 줄어도 잘 버틴다\"…NH증권 목표가 '3만5000원'",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212768i",
-      "timestamp": 1797830370000,
-      "date": "2026.12.21 14:19",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "이익금 출연에 지방 이전 움직임까지…한은 노조 반발 확산(종합)",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221038851002",
-      "timestamp": 1797830117000,
-      "date": "2026.12.21 14:15",
-      "tags": [
-        "매크로"
-      ],
-      "tagSource": "ai",
-      "lowRelevance": true
-    },
-    {
-      "title": "오세훈, 한은 세종이전에 \"경제수도 서울이라며 중앙은행 빼나\"",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221098300004",
-      "timestamp": 1797830067000,
-      "date": "2026.12.21 14:14",
-      "tags": [
-        "매크로"
-      ],
-      "tagSource": "ai",
-      "lowRelevance": true
-    },
-    {
-      "title": "대우건설, 군포 금정역 역세권1구역 수주…도시정비 창사 최대 실적",
-      "press": "뉴스웍스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZQ0p0ZWw4QktjSGlGZURJRGRPazRJNGhUVUFUSHU4YjNFdlpNRUVEQjBQQmdRcDFQZkRCT1FNRjJGaE1zNnJ5TXVKNGRsSmtROGFBR2NrNHduaXZ4d1YzTWI3TjJPSFdlbUUtRjl3MNIBc0FVX3lxTE1IWWg4YkRmTG9xVklYNFluRzg0RmtpY0U2dFhHbEFFYTdYbTNCVU5BUzRSUXRMSzRIa0ZIbmVKVm9GNE42VGVuX1R6Ni1ZNjdLUC10T3M4Yi1PLTc3R0xoMnlLeTJDOWQwLVZnenpBYkVjVFE?oc=5",
-      "timestamp": 1797829985000,
-      "date": "2026.12.21 14:13",
-      "tags": [
-        "부동산",
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "한국회계학회 동계학술대회 개최…AI 시대 재무보고의 미래 모색",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122127737",
-      "timestamp": 1797829866000,
-      "date": "2026.12.21 14:11",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "건강기능식품협회, 초록우산과 한부모가정 등에 14억 지원",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221079100017",
-      "timestamp": 1797829737000,
-      "date": "2026.12.21 14:08",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "[아유경제_재개발] 신림4구역 재개발, 지상 최고 33층 공동주택 998가구 규모 숲세권 단지로 탈바꿈",
-      "press": "아유경제",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aTTJHTDRjUE5oNHhNM0NRT2ZhVUN5LXQ0S01ZcmVYWUpvY2dIOVVOaTJMd1pTeTRqWXZ4eHh6ME5xLUkwLTYxc0hBMzNJSzZ3b3NCaWhEMnlqWE1tWkhjcGRFQ3lwYUZ4Zm5z?oc=5",
-      "timestamp": 1797829706000,
-      "date": "2026.12.21 14:08",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "제주 경제단체, 제2공항 조속 추진 촉구…\"성장 위한 핵심 사업\"",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221096900056",
-      "timestamp": 1797829701000,
-      "date": "2026.12.21 14:08",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "\"세금 안 내면 못 나간다\"…전주시, 141명 출국금지 추진",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221084400055",
-      "timestamp": 1797829384000,
-      "date": "2026.12.21 14:03",
-      "tags": [
-        "TAX"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "CJ푸드빌·농식품부 \"미국 뚜레쥬르 K-포도 한정 메뉴 3종 완판\"",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221038600030",
-      "timestamp": 1797829295000,
-      "date": "2026.12.21 14:01",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "강남 대신 성수동 택한 이승엽…293억원 빌딩, 1167억원 됐다",
-      "press": "포커스타임즈",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15czh5aV9LLXhGODI4ZDNya1lkdnBmR2NxSUNGVVdqM3U0b0owNW5GWDVseHNKZUV1NWdMemVEVHF2MFFpRVRxLVg1SGdSb3dpcGxiNkFpSHM?oc=5",
-      "timestamp": 1797829233000,
-      "date": "2026.12.21 14:00",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "내년 1기 신도시 특별정비구역 지정 가능 물량 9만9천가구",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221066200003",
-      "timestamp": 1797829205000,
-      "date": "2026.12.21 14:00",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "집 있어도 부족한 노후 준비…38% 주택연금 가입 의향",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221065800002",
-      "timestamp": 1797829205000,
-      "date": "2026.12.21 14:00",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "어린이 자전거 타는 법 가르쳤더니…동네 가게 매출 3배로",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221074900002",
-      "timestamp": 1797829204000,
-      "date": "2026.12.21 14:00",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "중기중앙회, 노란우산 출범 20주년 앞두고 캐릭터 조형물 설치",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221031000030",
-      "timestamp": 1797829203000,
-      "date": "2026.12.21 14:00",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "[경제스냅] 중소기업기술마켓 연간 구매액 1조원 달성 기념행사",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221079800002",
-      "timestamp": 1797829202000,
-      "date": "2026.12.21 14:00",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "가상자산 2029년 과세 준비 본격화…민관합동 워킹그룹 출범",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221080200002",
-      "timestamp": 1797829202000,
-      "date": "2026.12.21 14:00",
-      "tags": [
-        "TAX",
-        "대체투자"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "폐업 고민하는 내게 은행원이 건넨 말…“자전거 공짜로 가르쳐주세요”",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239050",
-      "timestamp": 1797829200000,
-      "date": "2026.12.21 14:00",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "주택연금 들자 월수입 187만→263만원…41% 껑충",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239172",
-      "timestamp": 1797829200000,
-      "date": "2026.12.21 14:00",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "자녀에 매번 아쉬운 소리 하느니…주택연금 들고 월263만원씩 받는다",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239173",
-      "timestamp": 1797829200000,
-      "date": "2026.12.21 14:00",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "1기 신도시 특별정비구역 지정 가능물량 9만9000호로 대폭 확대",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/realestate/12239131",
-      "timestamp": 1797829200000,
-      "date": "2026.12.21 14:00",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "“노후 준비에 절세 혜택까지”…한양증권, 연금저축펀드 활용법 소개",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/stock/12239181",
-      "timestamp": 1797829181000,
-      "date": "2026.12.21 13:59",
-      "tags": [
-        "TAX",
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "대우건설, 올해 도시정비 수주 8조1천374억원…창사 이래 최대",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221094500003",
-      "timestamp": 1797829074000,
-      "date": "2026.12.21 13:57",
-      "tags": [
-        "부동산",
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "한국거래소 차기 이사장 인선 시동…이르면 이번주 후보추천위",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221086900008",
-      "timestamp": 1797828752000,
-      "date": "2026.12.21 13:52",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "“집 살 때 부모에게 돈 빌렸다면”…이자 몇 % 줘야 증여세 안 낼까? [DD집톡]",
-      "press": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUaktpOGRFV1VkZ2tWWFdBdkVRTFo3WTZkN3pxaE1LeXVSZzRfM3VkeE55T1AzUFhrRThEWXgwaTg2dEVHSjN2WVZMS0NyT2pjZ0pEcm1fRmNtV2tveDlYaHBySC0?oc=5",
-      "timestamp": 1797828497000,
-      "date": "2026.12.21 13:48",
-      "tags": [
-        "TAX",
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "박완수 경남지사 \"공공일자리 사업 맡을 주식회사 설립하자\"",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221090200052",
-      "timestamp": 1797828385000,
-      "date": "2026.12.21 13:46",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "美배터리 시장 2년만에 반등…\"내년 K배터리 투자 분기점\"",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612211810i",
-      "timestamp": 1797828184000,
-      "date": "2026.12.21 13:43",
-      "tags": [
-        "원자재",
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "서학 초고수들, 반도체 상승 베팅하며 엔비디아 집어…6% 내린 마이크론도 담아",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212521i",
-      "timestamp": 1797827823000,
-      "date": "2026.12.21 13:37",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "[게시판] 한투증권, 보건복지부 먹거리 지원사업 '우수 후원기업' 선정",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221086400008",
-      "timestamp": 1797827788000,
-      "date": "2026.12.21 13:36",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "부산 시민단체·상공계, 가덕신공항 특별법 조속 입법 촉구",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221033200051",
-      "timestamp": 1797827401000,
-      "date": "2026.12.21 13:30",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "이억원 \"국민성장펀드, 바이오산업 1조원 투융자…성장 마중물\"",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221078300002",
-      "timestamp": 1797827400000,
-      "date": "2026.12.21 13:30",
-      "tags": [
-        "대체투자",
-        "증시"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221084700008",
-      "timestamp": 1797827320000,
-      "date": "2026.12.21 13:28",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "한국청과, 분당서울대병원에 2.5억원 기탁 \"저소득층 치료비 지원\"",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211125185374",
-      "timestamp": 1797827165000,
-      "date": "2026.12.21 13:26",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "재개발·재건축 조합 청산 2년 제한, 보수 지급은 1년만",
-      "press": "한국신용신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJYlFrTl9SQk1XaGp3SWlfelRnMU55ZlIwMHFJRUxfOUQzZzd5SjN3WlFMY09fSEJNMUd5ZjBRMzBNcjR5dl9CX1dHVHFtcGQ3ZVZPOGhCZWRhNVYxLU9sYlBZNFQ1YkxFN0hJ?oc=5",
-      "timestamp": 1797826980000,
-      "date": "2026.12.21 13:23",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "국내 상주 외국인 180만명 돌파…취업자도 118만명 '역대 최대'",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211208258886",
-      "timestamp": 1797826724000,
-      "date": "2026.12.21 13:18",
-      "tags": [
-        "매크로"
-      ],
-      "tagSource": "ai"
-    },
-    {
-      "title": "상장협, 창립 53주년 맞아 새로운 '금빛 CI' 공개",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212670i",
-      "timestamp": 1797826165000,
-      "date": "2026.12.21 13:09",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai",
-      "lowRelevance": true
-    },
-    {
-      "title": "국립해양조사원, '2027년 조류표' 간행…예보 지점 217곳으로 확대",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211307522798",
-      "timestamp": 1797826152000,
-      "date": "2026.12.21 13:09",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "대전에 ‘포용금융 복합 거점’…대전·충남 서민에 100억대출, 연10% 청년적금도",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239153",
-      "timestamp": 1797826087000,
-      "date": "2026.12.21 13:08",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "해수부, 2028 부산 유엔해양총회 기본계획 마련 위해 유관기관장 간담회",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211306153143",
-      "timestamp": 1797826056000,
-      "date": "2026.12.21 13:07",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "돌묵상어·붉은어깨도요 등 4종 해양보호생물 지정…총 95종",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211302271852",
-      "timestamp": 1797825963000,
-      "date": "2026.12.21 13:06",
-      "tags": [
-        "매크로"
-      ]
-    },
-    {
-      "title": "유언, 재산 배분 넘어 건강관리까지…달라진 상속 설계",
-      "press": "재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzRE54d1pXa25UUlREU25tSjRJcnNPazNmQ0ZTVkdod1J4N29QMTZJRTZLTjc1dnp2UWw3Q21zd2lUd3owLUt0Y0g5SQ?oc=5",
-      "timestamp": 1797825918000,
-      "date": "2026.12.21 13:05",
-      "tags": [
-        "TAX"
       ],
       "tagSource": "ai"
     }
