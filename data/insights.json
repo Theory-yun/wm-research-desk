@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-20T00:48:18.751Z",
+  "updatedAt": "2026-12-21T01:09:40.269Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,19 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★★",
+      "category": "승계·세무·신탁",
+      "title": "75년 만의 유산취득세 전환 추진…상속세 개편 쟁점",
+      "desc": "초고액자산가 가문 승계 전략에 직접적인 영향을 미치는 세법 및 제도 변화 이슈입니다.",
+      "org": "센머니",
+      "date": "2026.12.20",
+      "ts": 1797704460000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdUYzWUlOUV9VSUlHN1RiSGx3RGdYQWxyNlBDQ3lzLWFkekFsMkdFRTBpNTAwNmxkWHRnNHNHRHVVM19HOUdBVDFWcWcza3N5ejNTMnN3dVl1OFFZYWkyRXFRRWNuRXc1MXRUbQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -552,12 +565,12 @@
       "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
       "title": "AI 쏠림 피할 곳 '한국·일본'…골드만삭스의 내년 아시아 투자전략",
-      "desc": "골드만삭스가 AI 쏠림 현상을 피할 수 있는 지역으로 한국과 일본을 꼽은 아시아 투자전략입니다.",
-      "org": "m.edaily.co.kr",
+      "desc": "글로벌 투자은행의 아시아 지역 자산배분 및 시장 전망 데이터입니다.",
+      "org": "마켓인",
       "date": "2026.12.11",
-      "ts": 1796973603000,
+      "ts": 1796976000000,
       "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEt0a3E2N1Q4VU1QTXRpRzU3c1hHemJYbE5Ga1J0dms4Y2ptWDk4MHdnaWJDZ2gwZ01wWFZKcncyTlZkdG1XMDVvYVlKU1J3NGxmbUptcFIzalNvNDIxMEFSV3Q3dGlOZ2hHWXJqVU1KbUZvZ2oySGZyWDBZWXZDUg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vekItMHlsU1VJZGxIdC1OQzZ0c25Hd3RtclpkQXdDRHlFSTZnQnJGUTk5alJVYVE4bWFJM2ZkcURqVXVVOTUyeFIyXzlSREQ2RE55VHh1MGVwQVlMUm5OelkxUjBxMlprWmhvUGNnM2trQQ?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -885,19 +898,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NSDhIVzdlLTJYcXJmVmx0WjBMUlpGd1gxMl9ZdDYtdFM1SVhITmVxRXpmVVRnZWJ4SGJDSW9KMENMZHJPNlRKUGNYMVQ1cnU5R1U3TzFHQzN1SHA3Z3FTVnlwVjRlMUt5NDRVNg?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.1-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "승계·세무·신탁",
-      "title": "[비즈파트너즈의 실전 법인영업] 가업승계공제 1000억원, 한도보다 먼저 따져봐야 할 것들",
-      "desc": "가업승계공제 제도 활용 시 한도 외에 사전 검토해야 할 요소를 다룬 세무·제도 기사입니다.",
-      "org": "한국보험신문",
-      "date": "2026.12.07",
-      "ts": 1796630400000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jbkVJV0RadWQtNDlOZDhGRllGVFE4c2pLSjRUOE5DWHlqLTlOd0FzUVdHWE1WQ1RGTkt6alVVQldwZlNoRmtaeFlCVFk4X0YyNm92cGcwSFVuRHZETTRJeV84WldFbWR0YXZv0gFvQVVfeXFMTlVSd1pZT2Z1c0VmOE90R01LcndGLVdqR0RWY3c4UXVjOHpqc2toak1RcXhCS0l2c0xlTWhfREpGdzJmclFxcENpNzBCR0RYWWlLM1ExTDlBWE92SWNWLXdDd0JiWXkxSlo5RFlqV1hN?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
 }
