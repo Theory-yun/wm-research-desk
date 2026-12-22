@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-22T03:15:46.847Z",
+  "updatedAt": "2026-12-22T16:07:27.030Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -497,6 +497,19 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
+      "stars": "★★★★★",
+      "category": "자산배분·시장 전망",
+      "title": "블랙록 2027 글로벌 전망: 희소성과 풍요 사이를 오가다 - 호황의 어두운 면",
+      "desc": "글로벌 거시경제의 희소성과 풍요를 주제로 한 블랙록의 2027년 시장 전망입니다.",
+      "org": "The Dark Side Of The Boom",
+      "date": "2026.12.14",
+      "ts": 1797244242000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOXJpQ0J2Ty1GWUFJWUYzNjBqUmE2NC1IM3RXNkFEUFFKaV9WOHBjMUtMdjJVTHJEeWZWemZGNkF3OElFUy13STVZOVJIRmQ4WFk1SXI1Z1ZSd2F0ZlA5VjZscjllSkhrOTFDX213NkFFOEdBeUtsRXk1eWpSYTRNVDgyYXhJcGl2NDh3?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★☆",
       "category": "대체투자·사모시장",
       "title": "\"사모대출 받은 기업, 돈줄 마른다…'구조조정 금융' 찾는 곳 늘 것\"",
@@ -757,6 +770,19 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
+      "stars": "★★★★★",
+      "category": "승계·세무·신탁",
+      "title": "가업승계신탁, ‘의결권 15% 제한’ 풀리나",
+      "desc": "가업승계신탁의 의결권 제한 규제 변화 가능성을 다룬 제도 관련 내용입니다.",
+      "org": "법률신문",
+      "date": "2026.12.10",
+      "ts": 1796889600000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CTGNXTVczdW5SbjBMOWJRM0w4Nnc3c0wtSmQ2bVlHZlI0am9XbERZMGJlQXRrWXJxbFR6YUpzMlhoc3REbjZBekhlRE5Zc3FqMllHeFU1eEU2T1N6aWVSNVA5S24xdk1rVFR4ZS1B0gFyQVVfeXFMTlFwRV8wd2F2UEpzYXZCOXFJNTVRTUZKRDFjbjJITEhoYU9hY1JRYzFHbGY5emNzWHVPTE1jZF9SN2Q0NHBzdTllN1NRN1lvaDYwNDlYZFVRYW14aW40SUlVY1NnbHljeXd3WjBrVDlpWjRB?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★☆",
       "category": "대체투자·사모시장",
       "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
@@ -870,32 +896,6 @@
       "ts": 1796803200000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hM0VJRDN0RXB2RDU5ZGwyYld3S1JqSl9BbEpXZFlDajZIUmFrbllJaV9Eb1I0ZVo1YUhNanVGTGlEVUw3cDFBakh4M3VMYWs1RnpzYVVKeFZCdG9oRzNxRVo3Ylc0b0RkVEcwTWZ0eV9PMzVMR19nRWs3c9IBgAFBVV95cUxOMGZWdTR1RnktcklvRVZmVmV6S2Zsc2pNMzhOc1RkZ3FHbmdsNjdUOFhuVGxWOUVmUEZtal9GZW5US1RzbjBXS0FUOFlmc3hkdlNQdURNS3Y5ZXQyX2hFZXgyd2dZZ2thSGFHLVh1VlFEUXkwei1nWjVUdFRLLWRjQg?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "15년 운영한 회사, 가업상속공제 300억 불가능해진다",
-      "desc": "가업상속공제 300억 원 적용과 관련된 제도적 제약 사항을 다룹니다.",
-      "org": "중기이코노미",
-      "date": "2026.12.09",
-      "ts": 1796796300000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TWERnekMydmd1dDc5SFVVSHYtT3ItQ0dmcUhyTHZnZnVKSXdQVDg3cFpaVm5vT0tYLVZXWlVudnlOYU9vZk90eFNYcTlRb1BPR1lRc3UtVTNGNTJUUF9lX3VtaUd1d2d5R3c?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "대체투자·사모시장",
-      "title": "2경원 규모 美퇴직연금, 대체투자 자유로워진다",
-      "desc": "2경 원 규모의 미국 퇴직연금에서 대체투자 진입 문턱이 낮아지는 규제 변화를 다룹니다.",
-      "org": "매일경제",
-      "date": "2026.12.09",
-      "ts": 1796795652000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rTkJzWDhzMFlLcTNvd1RUbFpYNHdEdkt6OGpuem0zaEpoWjRCY2VPcEczS3FUdmlLWUV4M2hZbmJPMXpRaXBVekw5Yk1MOGRzV2c?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
