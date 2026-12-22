@@ -1,7 +1,7 @@
 {
   "edition": "EVENING",
-  "generatedAt": "2026-12-21T16:47:07.906Z",
-  "generatedAtKST": "2026.12.22 01:47",
+  "generatedAt": "2026-12-22T07:02:41.412Z",
+  "generatedAtKST": "2026.12.22 16:02",
   "sourceStatus": {
     "market": "ok",
     "news": "ok",
@@ -13,73 +13,73 @@
       "key": "KOSPI",
       "name": "코스피",
       "group": "domestic",
-      "priceStr": "5,290.34",
-      "diffStr": "▲ +139.86",
-      "changePct": 2.72,
+      "priceStr": "5,173.41",
+      "diffStr": "▼ -116.93",
+      "changePct": -2.21,
       "asOfLocal": "국내 정규장 기준",
-      "asOfKst": "한국 정규장 12.21 15:30 마감",
+      "asOfKst": "한국 정규장 12.22 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-21T16:45:00.512Z"
+      "updatedAt": "2026-12-22T07:00:56.943Z"
     },
     {
       "key": "KOSDAQ",
       "name": "코스닥",
       "group": "domestic",
-      "priceStr": "759.19",
-      "diffStr": "▲ +12.27",
-      "changePct": 1.64,
+      "priceStr": "744.27",
+      "diffStr": "▼ -14.92",
+      "changePct": -1.97,
       "asOfLocal": "국내 정규장 기준",
-      "asOfKst": "한국 정규장 12.21 15:30 마감",
+      "asOfKst": "한국 정규장 12.22 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-21T16:45:00.512Z"
+      "updatedAt": "2026-12-22T07:00:56.943Z"
     },
     {
       "key": "SP500",
       "name": "S&P 500",
       "group": "global",
-      "priceStr": "7,326.86",
-      "diffStr": "▲ +25.53",
-      "changePct": 0.35,
+      "priceStr": "7,349.16",
+      "diffStr": "▲ +47.83",
+      "changePct": 0.66,
       "asOfLocal": "현지 12.21 16:00 마감",
       "asOfKst": "한국 12.22 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-21T16:45:00.512Z"
+      "updatedAt": "2026-12-22T07:00:56.943Z"
     },
     {
       "key": "NASDAQ",
       "name": "나스닥",
       "group": "global",
-      "priceStr": "24,911.25",
-      "diffStr": "▲ +23.07",
-      "changePct": 0.09,
+      "priceStr": "25,017.28",
+      "diffStr": "▲ +129.10",
+      "changePct": 0.52,
       "asOfLocal": "현지 12.21 16:00 마감",
       "asOfKst": "한국 12.22 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-21T16:45:00.512Z"
+      "updatedAt": "2026-12-22T07:00:56.943Z"
     },
     {
       "key": "SOX",
       "name": "필라델피아 반도체",
       "group": "global",
-      "priceStr": "9,949.27",
-      "diffStr": "▼ -245.14",
-      "changePct": -2.41,
+      "priceStr": "10,125.62",
+      "diffStr": "▼ -68.80",
+      "changePct": -0.68,
       "asOfLocal": "현지 12.21 16:00 마감",
       "asOfKst": "한국 12.22 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-21T16:45:00.512Z"
+      "updatedAt": "2026-12-22T07:00:56.943Z"
     },
     {
       "key": "USDKRW",
       "name": "원/달러 환율",
       "group": "fx",
-      "priceStr": "1,334.64",
-      "diffStr": "▼ -4.16",
-      "changePct": -0.31,
+      "priceStr": "1,341.38",
+      "diffStr": "▼ -1.02",
+      "changePct": -0.08,
       "asOfLocal": "집계 기준 확인 중",
       "asOfKst": "집계 기준 확인 중",
       "stale": false,
-      "updatedAt": "2026-12-21T16:45:00.512Z"
+      "updatedAt": "2026-12-22T07:00:56.943Z"
     }
   ],
   "extraMarket": [
@@ -88,8 +88,8 @@
       "name": "미 10년물 금리",
       "unit": "%",
       "priceStr": "5.01",
-      "changePct": 0.64,
-      "diff": 0.032,
+      "changePct": 0.62,
+      "diff": 0.031,
       "chgStr": "+3bp",
       "stale": false
     },
@@ -98,8 +98,8 @@
       "name": "미 5년물 금리",
       "unit": "%",
       "priceStr": "4.85",
-      "changePct": 0.73,
-      "diff": 0.035,
+      "changePct": 0.75,
+      "diff": 0.036,
       "chgStr": "+4bp",
       "stale": false
     },
@@ -107,69 +107,69 @@
       "key": "DXY",
       "name": "달러인덱스",
       "unit": "",
-      "priceStr": "106.18",
-      "changePct": -0.11,
-      "diff": -0.113,
+      "priceStr": "106.34",
+      "changePct": 0.17,
+      "diff": 0.178,
       "stale": false
     },
     {
       "key": "USDJPY",
       "name": "엔/달러",
       "unit": "엔",
-      "priceStr": "161.64",
-      "changePct": 0.09,
-      "diff": 0.145,
+      "priceStr": "161.55",
+      "changePct": -0.09,
+      "diff": -0.144,
       "stale": false
     },
     {
       "key": "GOLD",
       "name": "금",
       "unit": "달러",
-      "priceStr": "3,643.3",
-      "changePct": -0.94,
-      "diff": -34.6,
+      "priceStr": "3,609.6",
+      "changePct": -0.72,
+      "diff": -26.3,
       "stale": false
     },
     {
       "key": "WTI",
       "name": "WTI 유가",
       "unit": "달러",
-      "priceStr": "81.10",
-      "changePct": -0.18,
-      "diff": -0.15,
+      "priceStr": "81.54",
+      "changePct": -0.49,
+      "diff": -0.4,
       "stale": false
     },
     {
       "key": "BTC",
       "name": "비트코인",
       "unit": "달러",
-      "priceStr": "45,231",
-      "changePct": -2.53,
-      "diff": -1175.5,
+      "priceStr": "44,742",
+      "changePct": -3.59,
+      "diff": -1664.6,
       "stale": false
     }
   ],
   "issues": [
     {
       "cat": "국내증시",
-      "tag": "코스피 5,290.34 ▲ +2.72% · 기관 1조3,010억 순매수",
-      "title": "코스피 2.72% 급등 5,290선 돌파…기관 대규모 순매수 유입",
-      "desc": "12월 21일 코스피는 기관의 1조 3,010억 원 순매수에 힘입어 2.72% 급등하며 5,290선을 돌파했습니다. 반면 외국인은 11거래일 연속 매도세를 이어갔으며, 삼성전자가 반도체 수출 호조에 힘입어 4.2%, 하이닉스가 1.8% 동반 상승했습니다."
+      "tag": "코스피 5,173.41 (-2.21%) · 코닥 744.27 (-1.97%)",
+      "title": "미국 반도체 수출통제법 여파 속 코스피 2%대 하락 마감",
+      "desc": "미국 반도체 수출통제법 통과 소식이 전해진 가운데, 외국인의 매도세가 이어지며 코스피는 5,173.41선으로 후퇴했습니다. 코스닥 역시 744.27을 기록하며 동반 약세를 보였습니다."
     },
     {
-      "cat": "외환시장",
-      "tag": "원/달러 환율 1,334.64원 ▼ -0.31% · 달러인덱스 106.18",
-      "title": "원화 강세 흐름 지속…환율 3거래일째 하락세 기록",
-      "desc": "원/달러 환율은 1,334.64원으로 전 거래일 대비 4.16원 내리며 3거래일 연속 하락세를 나타냈습니다. 달러인덱스는 106.18로 소폭 약세를 보였고, 엔/달러 환율은 161.64엔으로 집계되었습니다."
+      "cat": "환율수급",
+      "tag": "원/달러 환율 1,341.38원 (-1.02원)",
+      "title": "증시 약세에도 원/달러 환율은 소폭 하락 안정세 기록",
+      "desc": "국내 증시가 큰 폭의 하락세를 보였음에도 불구하고 원/달러 환율은 1,341.38원으로 전일 대비 소폭 하락했습니다. 외환시장에서는 통상본부장의 USTR 대표 면담 등 관세 관련 소식이 주목받았습니다."
     },
     {
-      "cat": "글로벌증시",
-      "tag": "S&P500 +0.35% · 필라델피아 반도체 -2.41%",
-      "title": "뉴욕증시 혼조세 마감…반도체 지수는 약세 전환",
-      "desc": "12월 21일 뉴욕증시에서 S&P 500은 0.35%, 나스닥은 0.09% 상승 마감했으나 필라델피아 반도체 지수는 2.41% 하락했습니다. 미 10년물 금리는 5.01%, 5년물 금리는 4.85%로 각각 금리가 소폭 상승했습니다."
+      "cat": "정책세제",
+      "tag": "주가누르기 방지법 공포 · 2028년 시행",
+      "title": "저PBR 오너가 대상 주가누르기 방지법 공포 및 1기 신도시 정비사업 추진",
+      "desc": "정부의 주가누르기 방지법 공포와 함께 2028년부터 관련 상속세 제도 변화가 예고되었습니다. 아울러 내년 1기 신도시 10만 가구 재건축 추진 소식도 시장의 주요 정책 변수로 대두되었습니다."
     }
   ],
-  "talkingPoint": "12월 21일 국내 증시는 기관의 대규모 순매수세가 유입되면서 코스피가 2.72% 급등하여 5,290.34로 마감했고 코스닥도 759.19로 상승했습니다. 반도체 수출 호조 소식에 힘입어 삼성전자와 하이닉스가 동반 강세를 보였으며, 원/달러 환율은 1,334.64원으로 내려앉으며 3거래일 연속 하락세를 기록했습니다. 간밤 12월 21일 뉴욕증시는 S&P 500이 0.35%, 나스닥이 0.09% 올랐으나 필라델피아 반도체 지수는 2.41% 하락해 대조를 보였습니다.\n\n미국 국채 금리는 10년물이 5.01%, 5년물이 4.85%로 각각 3bp와 4bp 상승했고 달러인덱스는 106.18로 소폭 약세를 보였습니다. 금값은 온스당 3,643.3달러로 0.94% 하락했으며 WTI 유가는 81.10달러로 약보합세를 나타냈습니다. 외국인은 11거래일째 국내 주식시장에서 매도 우위를 보였으나, 반도체 업종을 중심으로 한 실적 기대감과 기관의 수급이 지수 상승을 견인하는 모습을 보였습니다.\n\n다가오는 주요 일정으로는 12월 24일 미국 증시 조기 폐장이 예정되어 있고 12월 25일에는 국내외 증시가 모두 휴장에 들어갑니다. 연말을 앞두고 거래일이 줄어드는 시기인 만큼, 미 국채 금리 움직임과 환율 변동성이 국내 자산 가격에 미치는 영향을 차분히 관찰할 필요가 있는 국면입니다.",
+  "talkingPoint": "오늘 국내 증시는 코스피가 2.21% 내린 5,173.41로 마감했고, 코스닥은 1.97% 하락한 744.27을 기록했습니다. 원/달러 환율은 1,341.38원으로 소폭 내렸으며, 글로벌 시장에서는 12월 21일 뉴욕증시에서 S&P 500이 0.66%, 나스닥이 0.52% 상승 마감한 것과 대비되는 흐름을 보였습니다.\n\n미국의 반도체 수출통제법 통과와 외국인 지속 매도세가 국내 증시의 하방 압력으로 작용한 반면, 미 10년물 금리가 5.01%로 상승하고 달러인덱스가 106.34를 기록하는 등 대외 매크로 환경은 경계감을 유지했습니다. 이러한 금리 및 환율 변동성은 성장주 전반에 부담을 주었으며, 국내 시장에서는 반도체 관련 규제와 수급 요인이 지수 조정을 이끌었습니다.\n\n오는 12월 24일 미국 증시 조기 폐장을 시작으로 12월 25일에는 국내외 증시가 휴장일을 맞이하며 연말 휴장 일정이 본격화됩니다. 다가오는 연말 휴장 시기와 거래량 변동성을 고려하여, 남은 기간 주요 매크로 지표의 추이와 정책 변화가 자산 가격에 미치는 영향을 차분히 관찰할 시점입니다.",
   "topNews": [
     {
       "title": "코스피 2.72% 급등 5,290선 돌파…기관 1조3,010억 순매수, 외국인 11거래일째 매도",
@@ -181,15 +181,15 @@
         "증시"
       ],
       "tagSource": "ai",
-      "coverage": 18,
+      "coverage": 19,
       "scope": "국내",
       "outlets": [
+        "위클리오늘",
         "https://www.newscenterkorea.com/",
         "코리아리포트",
         "한국금융경제신문",
-        "연합뉴스",
-        "산경투데이",
-        "스페셜타임스"
+        "스페셜타임스",
+        "오피니언뉴스"
       ],
       "rssDate": "2026.12.21 20:48",
       "timeSource": "meta",
@@ -197,26 +197,92 @@
       "shortUrl": "https://is.gd/VKYLnl"
     },
     {
-      "title": "경기 하이브리드차 채권매입 의무화 반년…800억 기금 재원 확보",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221141700061",
-      "timestamp": 1797840888000,
-      "date": "2026.12.21 17:14",
+      "title": "美 반도체 수출통제법 통과에 코스피 1%대 하락…외국인 13거래일째 ‘팔자’",
+      "press": "https://www.ppss.kr/",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=327995",
+      "timestamp": 1797901426000,
+      "date": "2026.12.22 10:03",
       "tags": [
-        "채권·금리"
+        "증시"
       ],
       "tagSource": "ai",
-      "coverage": 4,
+      "coverage": 10,
+      "scope": "국내",
+      "outlets": [
+        "https://www.ppss.kr/",
+        "헤럴드경제",
+        "산경투데이",
+        "스트레이트뉴스",
+        "톱스타뉴스",
+        "프레스뉴스"
+      ],
+      "rssDate": "2026.12.22 10:03",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yXzNCMUZxem4yekEwcUJiNUhEa0Fmd1h0cm9iamMwTE51d00yeF92eDBHMDFmRHNYRktwcWtlRGVyTF9Wek9sWUd3akgxUm1EV0pHU0g1b2VyMVdBY3ZnZ0ZlTXU?oc=5",
+      "shortUrl": "https://is.gd/i8vvY1"
+    },
+    {
+      "title": "주가누르기 방지법 공포…2028년부터 저PBR 오너家, 주가 눌러도 상속세 그대로",
+      "press": "아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmT2t1YjFISUNIOGVSODRZRnh6cjdZUzhjVmhLVDgzUnU3WHFwdTVkNUZVWGxPZ09jV0xzUkpvQWZMMWFVVUtsVWVOaw?oc=5",
+      "timestamp": 1797908063000,
+      "date": "2026.12.22 11:54",
+      "tags": [
+        "TAX",
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "아이뉴스24",
+        "한경매거진"
+      ],
+      "rssDate": "2026.12.22 11:54",
+      "timeSource": "rss",
+      "shortUrl": "https://is.gd/LYdNrs"
+    },
+    {
+      "title": "'착한 건물주' 서장훈, 양재 이어 홍대 빌딩 매각 추진 ... 희망가 650억원, 보유세 '2.3억→4천만원' 줄어",
+      "press": "Queen 이코노미퀸",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PcmtCQVdOYmpkT2haWXMzUkpHbDM1ckRZZ2s0ZGxoN2FtcG90RU9sS2ZKd1F5a05QUW16dFd6T0RRS05vOFBJeDNjc2FpRlk0YXFTRTBxOEVMN3Y4OFNqdUgxaDBpX1hN?oc=5",
+      "timestamp": 1797905820000,
+      "date": "2026.12.22 11:17",
+      "tags": [
+        "부동산",
+        "TAX"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "Queen 이코노미퀸",
+        "한국경제TV"
+      ],
+      "rssDate": "2026.12.22 11:17",
+      "timeSource": "rss",
+      "shortUrl": "https://is.gd/CjaU2G"
+    },
+    {
+      "title": "통상본부장, USTR 대표 만나 15% 관세합의 유지 요청",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261222081700003",
+      "timestamp": 1797905155000,
+      "date": "2026.12.22 11:05",
+      "tags": [
+        "매크로",
+        "외환"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
       "scope": "국내",
       "outlets": [
         "연합뉴스",
-        "파이낸셜뉴스",
-        "매일경제",
-        "네이버 프리미엄콘텐츠"
+        "파이낸셜뉴스"
       ],
-      "rssDate": "2026.12.21 17:14",
+      "rssDate": "2026.12.22 11:05",
       "timeSource": "meta",
-      "shortUrl": "https://is.gd/k559gV"
+      "shortUrl": "https://is.gd/IKS9pj"
     },
     {
       "title": "내년 1기 신도시 10만가구 재건축 길 열린다",
@@ -228,126 +294,60 @@
         "부동산"
       ],
       "tagSource": "ai",
-      "coverage": 3,
+      "coverage": 2,
       "scope": "국내",
       "outlets": [
         "매일경제",
-        "뉴스웍스",
-        "연합뉴스"
+        "뉴스웍스"
       ],
       "rssDate": "2026.12.21 17:43",
       "timeSource": "meta",
       "shortUrl": "https://is.gd/zrWVVm"
     },
     {
-      "title": "대우건설, 올 정비사업 누적 수주 8조원 돌파…창사 이래 최대",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/realestate/12239431",
-      "timestamp": 1797838810000,
-      "date": "2026.12.21 16:40",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai",
-      "coverage": 3,
-      "scope": "국내",
-      "outlets": [
-        "매일경제",
-        "연합뉴스",
-        "아유경제"
-      ],
-      "rssDate": "2026.12.21 16:40",
-      "timeSource": "meta",
-      "shortUrl": "https://is.gd/tOGTaW"
-    },
-    {
-      "title": "원화 강세 이어져…환율 3거래일째 내려 1,332.4원",
-      "press": "재경일보",
-      "url": "https://news.jkn.co.kr/post/1183309",
-      "timestamp": 1797838060000,
-      "date": "2026.12.21 16:27",
-      "tags": [
-        "외환"
-      ],
-      "tagSource": "ai",
-      "coverage": 2,
-      "scope": "국내",
-      "outlets": [
-        "재경일보",
-        "연합뉴스"
-      ],
-      "rssDate": "2026.12.21 16:27",
-      "timeSource": "rss",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80bWdpNWZ6Wk5DYmpxMGYtY2w3X1hzRGNONXd0NGpzbEd2anNrSDVtNEZTMy02ckJOY0FmaWQzOE13M0VsNEUycXhmNA?oc=5",
-      "shortUrl": "https://is.gd/AvHNHW"
-    },
-    {
-      "title": "삼성전자, 반도체 수출 '성적표'에 4.2%↑… 하이닉스도 1.8% 따라 웃었다",
-      "press": "한국면세뉴스",
-      "url": "https://www.kdfnews.com/news/articleView.html?idxno=192591",
-      "timestamp": 1797836950000,
-      "date": "2026.12.21 16:09",
+      "title": "[코스닥 외국인] 에코프로 집중 매수…주성엔지니어링은 팔았다",
+      "press": "핀포인트뉴스",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516789",
+      "timestamp": 1797922285000,
+      "date": "2026.12.22 15:51",
       "tags": [
         "증시"
       ],
       "tagSource": "ai",
-      "coverage": 2,
+      "coverage": 1,
       "scope": "국내",
       "outlets": [
-        "한국면세뉴스",
-        "연합뉴스"
+        "핀포인트뉴스"
       ],
-      "rssDate": "2026.12.21 16:09",
+      "rssDate": "2026.12.22 15:51",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45eVEyZlp6bEY5amxlYi1lYlpvS3gxZHhFUkxLRGt4RGFnN3FudHR3UVpDc3kyVjFUS1lRMXNtZWR2N3pUd08zVC1NTlhHd0ZIVER3S05LVWstOUxhWnZUMXlmbFNjYWtMMUE?oc=5",
-      "shortUrl": "https://is.gd/n2tUzp"
+      "googleUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yOXcxakxlUk5UaUJmNHlLMUhqTXFUUk01bDBhSG9UYjlkbnFnMEtWRzBXMVJYQ2VmQjRMdGJsdXl1dzA1S18yc3QxeFN5M0Jla29QSGJ5QUJ5SmNHeGZJM3BtV0JYMkNSUmtiaW8yS3R5VlHSAXdBVV95cUxNMUU4NDF1c09LUnJBbzNtWDk5RHZyblRCbkdMRW1kVmVDNU8wMFAyWUhUTWJON2tkVDlZVndRSGpFZUtnUnZEcV9PcHYyMVRSU1h1Q2xsckd3QlUxVDRnY2lrSm1HUFpNZzhMZlhuRUs3VWk2ZW5Scw?oc=5",
+      "shortUrl": "https://is.gd/dbeSJG"
     },
     {
-      "title": "'지주사 상속세' 셈법 바뀐다…내년 시행령에 촉각",
-      "press": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211453129971",
-      "timestamp": 1797832866000,
-      "date": "2026.12.21 15:01",
+      "title": "코스피 약세 속 원/달러 환율 올라…1,330원대 후반",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261222141000002",
+      "timestamp": 1797922177000,
+      "date": "2026.12.22 15:49",
       "tags": [
-        "TAX"
+        "외환"
       ],
       "tagSource": "ai",
-      "coverage": 2,
+      "coverage": 1,
       "scope": "국내",
       "outlets": [
-        "파이낸셜뉴스",
-        "증권플러스"
-      ],
-      "rssDate": "2026.12.21 15:01",
-      "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42eHgwbzY0SWtpZE9MY2IycUNveU1TU1ZrcXRUNzI3bWd3LWxCT2ZXRTc2SFdxN0doQ0JuVHllb0cxNUVEVGQwMkNXRlphMHpVS1BkY2c2TWpiZw?oc=5",
-      "shortUrl": "https://is.gd/DGAyIc"
-    },
-    {
-      "title": "“자식한테 노후 맡길 수 없어”…주택소유자 38% 주택연금 가입 의향",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12239243",
-      "timestamp": 1797832787000,
-      "date": "2026.12.21 14:59",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai",
-      "coverage": 2,
-      "scope": "국내",
-      "outlets": [
-        "매일경제",
         "연합뉴스"
       ],
-      "rssDate": "2026.12.21 14:59",
+      "rssDate": "2026.12.22 15:49",
       "timeSource": "meta",
-      "shortUrl": "https://is.gd/c4EXVl"
+      "shortUrl": "https://is.gd/3vqAny"
     }
   ],
   "assetChecks": {
     "framework": "assets",
-    "generatedAt": "2026-12-21T16:47:07.906Z",
-    "model": "gemini-3.5-flash",
+    "generatedAt": "2026-12-22T07:02:41.412Z",
+    "model": "gemini-3.5-flash-lite",
     "cards": [
       {
         "key": "kr_equity",
@@ -356,15 +356,15 @@
           {
             "key": "KOSPI",
             "name": "코스피",
-            "priceStr": "5,290.34",
-            "changePct": 2.72,
+            "priceStr": "5,173.41",
+            "changePct": -2.21,
             "unit": ""
           },
           {
             "key": "KOSDAQ",
             "name": "코스닥",
-            "priceStr": "759.19",
-            "changePct": 1.64,
+            "priceStr": "744.27",
+            "changePct": -1.97,
             "unit": ""
           }
         ],
@@ -389,31 +389,31 @@
             "title": "코스피 2.72% 급등 5,290선 돌파…기관 1조3,010억 순매수, 외국인 11거래일째 매도",
             "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnV1h6MmU4WmZTdEFVZEpCUlV0a1BaUWw5bDJXQ0gwZWlvY3g0dUVKN2Rqei05dkhnYVNGai15RlBwSHdSTEh1eXhaNm5RQ21zcDEtbWxPQ2VlenZ1TzE5eFdneHNJOThoV1FVX1A4TC1SZw?oc=5",
             "press": "https://www.newscenterkorea.com/",
-            "coverage": 18
+            "coverage": 19
           },
           {
-            "title": "삼성전자, 반도체 수출 '성적표'에 4.2%↑… 하이닉스도 1.8% 따라 웃었다",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45eVEyZlp6bEY5amxlYi1lYlpvS3gxZHhFUkxLRGt4RGFnN3FudHR3UVpDc3kyVjFUS1lRMXNtZWR2N3pUd08zVC1NTlhHd0ZIVER3S05LVWstOUxhWnZUMXlmbFNjYWtMMUE?oc=5",
-            "press": "한국면세뉴스",
+            "title": "美 반도체 수출통제법 통과에 코스피 1%대 하락…외국인 13거래일째 ‘팔자’",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yXzNCMUZxem4yekEwcUJiNUhEa0Fmd1h0cm9iamMwTE51d00yeF92eDBHMDFmRHNYRktwcWtlRGVyTF9Wek9sWUd3akgxUm1EV0pHU0g1b2VyMVdBY3ZnZ0ZlTXU?oc=5",
+            "press": "https://www.ppss.kr/",
+            "coverage": 10
+          },
+          {
+            "title": "주가누르기 방지법 공포…2028년부터 저PBR 오너家, 주가 눌러도 상속세 그대로",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmT2t1YjFISUNIOGVSODRZRnh6cjdZUzhjVmhLVDgzUnU3WHFwdTVkNUZVWGxPZ09jV0xzUkpvQWZMMWFVVUtsVWVOaw?oc=5",
+            "press": "아이뉴스24",
             "coverage": 2
           },
           {
-            "title": "토스뱅크, 장외파생상품 거래 길 열렸다…인터넷은행 최초",
-            "url": "https://www.mk.co.kr/news/economy/12239205",
-            "press": "매일경제",
-            "coverage": 2
-          },
-          {
-            "title": "이찬진 “일부 소규모 ETF 상폐방안 논의…단종레 도입 못막은 것 지금도 후회”",
-            "url": "https://www.mk.co.kr/news/stock/12239753",
-            "press": "매일경제",
+            "title": "[코스닥 외국인] 에코프로 집중 매수…주성엔지니어링은 팔았다",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yOXcxakxlUk5UaUJmNHlLMUhqTXFUUk01bDBhSG9UYjlkbnFnMEtWRzBXMVJYQ2VmQjRMdGJsdXl1dzA1S18yc3QxeFN5M0Jla29QSGJ5QUJ5SmNHeGZJM3BtV0JYMkNSUmtiaW8yS3R5VlHSAXdBVV95cUxNMUU4NDF1c09LUnJBbzNtWDk5RHZyblRCbkdMRW1kVmVDNU8wMFAyWUhUTWJON2tkVDlZVndRSGpFZUtnUnZEcV9PcHYyMVRSU1h1Q2xsckd3QlUxVDRnY2lrSm1HUFpNZzhMZlhuRUs3VWk2ZW5Scw?oc=5",
+            "press": "핀포인트뉴스",
             "coverage": 1
           }
         ],
         "level": "변동 큼",
-        "headline": "코스피 5,290선 돌파, 기관 순매수 속 반도체주 강세",
-        "analysis": "12월 21일(월) 국내 증시는 기관의 1조 3,010억 원 순매수에 힘입어 코스피가 2.72% 급등한 5,290.34, 코스닥이 1.64% 상승한 759.19로 마감했습니다. 외국인이 11거래일 연속 순매도를 이어갔으나 반도체 수출 성적표 호조로 삼성전자가 4.2%, SK하이닉스가 1.8% 상승하며 지수를 견인했습니다.",
-        "watch": "오는 12월 25일(금) 증시 휴장일을 앞두고 외국인 수급 변화와 거래량 변동을 점검할 필요가 있습니다.",
+        "headline": "코스피 5,1 사업 마감 앞두고 약세",
+        "analysis": "12월 22일(화) 코스피는 2.21% 내린 5,173.41을 기록했고 코스닥도 1.97% 하락한 744.27로 마감했다. 미국 반도체 수출통제법 통과 등의 영향으로 외국인의 매도세가 이어지며 지수를 끌어내렸다.",
+        "watch": "12월 25일(금) 국내 증시 휴장일을 앞두고 남은 거래일 동안 외국인 수급 변화와 주가누르기 방지법 관련 후속 동향을 살핀다.",
         "textBy": "ai"
       },
       {
@@ -423,22 +423,22 @@
           {
             "key": "SP500",
             "name": "S&P 500",
-            "priceStr": "7,326.86",
-            "changePct": 0.35,
+            "priceStr": "7,349.16",
+            "changePct": 0.66,
             "unit": ""
           },
           {
             "key": "NASDAQ",
             "name": "나스닥",
-            "priceStr": "24,911.25",
-            "changePct": 0.09,
+            "priceStr": "25,017.28",
+            "changePct": 0.52,
             "unit": ""
           },
           {
             "key": "SOX",
             "name": "필라델피아 반도체",
-            "priceStr": "9,949.27",
-            "changePct": -2.41,
+            "priceStr": "10,125.62",
+            "changePct": -0.68,
             "unit": ""
           }
         ],
@@ -465,11 +465,18 @@
             "when": "1/1(금)"
           }
         ],
-        "news": [],
-        "level": "변동 큼",
-        "headline": "뉴욕증시 소폭 상승 마감, 반도체 지수는 2.41% 하락",
-        "analysis": "12월 21일(월) 뉴욕증시는 S&P 500이 0.35% 상승한 7,326.86, 나스닥이 0.09% 상승한 24,911.25를 기록했습니다. 반면 필라델피아 반도체 지수는 2.41% 하락한 9,949.27로 마감하며 반도체 업종 중심의 약세가 나타났습니다.",
-        "watch": "12월 24일(목) 조기 폐장과 12월 25일(금) 휴장일을 앞두고 연휴 전 거래량 감소 영향을 지켜볼 필요가 있습니다.",
+        "news": [
+          {
+            "title": "日, 은행·증권 통합영업 허용 검토…규제완화로 자금공급 확대",
+            "url": "https://www.yna.co.kr/view/AKR20261222138800009",
+            "press": "연합뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "주목",
+        "headline": "뉴욕증시 주요 지수 혼조세 마감",
+        "analysis": "12월 21일(월) 뉴욕증시는 S&P 500이 0.66% 오른 7,349.16, 나스닥이 0.52% 상승한 25,017.28을 기록한 반면, 필라델피아 반도체는 0.68% 하락한 10,125.62로 마감했다. 대형 지수는 상승했으나 반도체 업종은 약세를 보였다.",
+        "watch": "12월 24일(목) 미국 증시 조기 폐장과 12월 25일(금) 휴장을 앞두고 거래량 변화와 연말 장세 흐름을 주시한다.",
         "textBy": "ai"
       },
       {
@@ -480,7 +487,7 @@
             "key": "US10Y",
             "name": "미 10년물 금리",
             "priceStr": "5.01",
-            "changePct": 0.64,
+            "changePct": 0.62,
             "unit": "%",
             "chgStr": "+3bp"
           },
@@ -488,7 +495,7 @@
             "key": "US5Y",
             "name": "미 5년물 금리",
             "priceStr": "4.85",
-            "changePct": 0.73,
+            "changePct": 0.75,
             "unit": "%",
             "chgStr": "+4bp"
           }
@@ -496,34 +503,28 @@
         "events": [],
         "news": [
           {
-            "title": "경기 하이브리드차 채권매입 의무화 반년…800억 기금 재원 확보",
-            "url": "https://www.yna.co.kr/view/AKR20261221141700061",
+            "title": "통상본부장, USTR 대표 만나 15% 관세합의 유지 요청",
+            "url": "https://www.yna.co.kr/view/AKR20261222081700003",
             "press": "연합뉴스",
-            "coverage": 4
+            "coverage": 2
           },
           {
-            "title": "겨울철 전기요금 묶였다",
-            "url": "https://www.fnnews.com/news/202612211811147260",
-            "press": "파이낸셜뉴스",
+            "title": "보험사 실적 부풀리기 막는다…금감원, 매분기 위험등급 산출",
+            "url": "https://www.mk.co.kr/news/economy/12240376",
+            "press": "매일경제",
             "coverage": 1
           },
           {
-            "title": "자영업자 대출 연체액 45% 급증…상가 공실 확대에 부동산업 부실 심화",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YRVIzS28wUTVyZFFSb3NmZ0V2MVNTRWw2MXpCZHZTaldfOERqYXNzcF9KLTF0VFFJT0luQ2dnTjcxdTJDY05jUVVjOEVZWEhnY0FaSFZmUENwTVEwNTZ5TUM4Y3pHbzNDTDVWQkJR?oc=5",
-            "press": "폴리뉴스 Polinews",
-            "coverage": 1
-          },
-          {
-            "title": "창원상의 정영식 회장 취임…\"제조업 부활로 지역경제 재도약\"",
-            "url": "https://www.yna.co.kr/view/AKR20261221066300052",
+            "title": "\"내년 경제정책, 성장·민생 동시 도모…현장애로도 해소해야\"",
+            "url": "https://www.yna.co.kr/view/AKR20261222137000003",
             "press": "연합뉴스",
             "coverage": 1
           }
         ],
         "level": "평이",
-        "headline": "미 국채 금리 상승, 10년물 5.01% 기록",
-        "analysis": "미국 10년물 국채 금리가 3bp 상승한 5.01%, 5년물 금리가 4bp 상승한 4.85%를 기록했습니다. 국내 시장에서는 자영업자 대출 연체액이 45% 급증하며 부동산업 부실 심화 및 신용 위험에 대한 우려가 나타났습니다.",
-        "watch": "미 국채 금리의 5%대 유지 여부와 국내 자영업자 대출 연체 추이를 지속해서 관찰할 필요가 있습니다.",
+        "headline": "미 국채 금리 소폭 상승",
+        "analysis": "12월 21일(월) 미국 10년물 금리는 5.01%로 3bp 올랐고, 5년물 금리는 4.85%로 4bp 상승했다. 채권 금리의 소폭 상승과 함께 통상 현안 및 금융당국의 제도 개선 뉴스가 전해졌다.",
+        "watch": "금리 변동성에 영향을 미치는 대내외 경제 정책 발표와 통상 협상 관련 소식을 지속해서 점검한다.",
         "textBy": "ai"
       },
       {
@@ -533,38 +534,38 @@
           {
             "key": "USDKRW",
             "name": "원/달러 환율",
-            "priceStr": "1,334.64",
-            "changePct": -0.31,
+            "priceStr": "1,341.38",
+            "changePct": -0.08,
             "unit": ""
           },
           {
             "key": "DXY",
             "name": "달러인덱스",
-            "priceStr": "106.18",
-            "changePct": -0.11,
+            "priceStr": "106.34",
+            "changePct": 0.17,
             "unit": ""
           },
           {
             "key": "USDJPY",
             "name": "엔/달러",
-            "priceStr": "161.64",
-            "changePct": 0.09,
+            "priceStr": "161.55",
+            "changePct": -0.09,
             "unit": "엔"
           }
         ],
         "events": [],
         "news": [
           {
-            "title": "원화 강세 이어져…환율 3거래일째 내려 1,332.4원",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80bWdpNWZ6Wk5DYmpxMGYtY2w3X1hzRGNONXd0NGpzbEd2anNrSDVtNEZTMy02ckJOY0FmaWQzOE13M0VsNEUycXhmNA?oc=5",
-            "press": "재경일보",
-            "coverage": 2
+            "title": "코스피 약세 속 원/달러 환율 올라…1,330원대 후반",
+            "url": "https://www.yna.co.kr/view/AKR20261222141000002",
+            "press": "연합뉴스",
+            "coverage": 1
           }
         ],
         "level": "평이",
-        "headline": "원/달러 환율 1,334.64원, 3거래일 연속 하락",
-        "analysis": "달러인덱스가 0.11% 하락한 106.18을 기록한 가운데 원/달러 환율은 0.31% 하락한 1,334.64원에 마감하며 3거래일째 하락세를 이어갔습니다. 엔/달러 환율은 0.09% 상승한 161.64엔을 나타냈습니다.",
-        "watch": "달러 약세 흐름의 지속 여부와 엔화 등 주요 통화 움직임에 따른 환율 변동성을 관찰할 필요가 있습니다.",
+        "headline": "원/달러 환율 1,340원대 보합권",
+        "analysis": "12월 22일(화) 원/달러 환율은 0.08% 내린 1,341.38원을 기록하며 1,330원대 후반에서 움직였다. 같은 날 달러인덱스는 0.17% 오른 106.34, 엔/달러는 0.09% 내린 161.55엔을 나타냈다.",
+        "watch": "국내 주식시장의 외국인 순매도 흐름과 글로벌 달러인덱스 방향성에 따른 환율 연동성을 살핀다.",
         "textBy": "ai"
       },
       {
@@ -574,24 +575,24 @@
           {
             "key": "GOLD",
             "name": "금",
-            "priceStr": "3,643.3",
-            "changePct": -0.94,
+            "priceStr": "3,609.6",
+            "changePct": -0.72,
             "unit": "달러"
           },
           {
             "key": "WTI",
             "name": "WTI 유가",
-            "priceStr": "81.10",
-            "changePct": -0.18,
+            "priceStr": "81.54",
+            "changePct": -0.49,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [],
         "level": "평이",
-        "headline": "금 0.94%·유가 0.18% 소폭 하락",
-        "analysis": "국제 금 가격은 온스당 3,643.3달러로 0.94% 하락했으며 WTI 원유 선물 가격도 배럴당 81.10달러로 0.18% 소폭 하락 마감했습니다. 미 국채 금리 상승 기조 속에 원자재 가격 전반에 약세 압력이 작용했습니다.",
-        "watch": "미 국채 금리 및 달러화 추이가 원자재 시세에 미치는 영향을 주시할 필요가 있습니다.",
+        "headline": "금과 유가 동반 하락",
+        "analysis": "12월 22일(화) 국제 금 가격은 0.72% 하락한 온스당 3,609.6달러를 기록했고, WTI 유가는 0.49% 내려간 81.54달러로 마감했다. 원자재 시장 전반에 하방 압력이 우세했다.",
+        "watch": "글로벌 달러화 움직임과 지정학적 이슈에 따른 원자재 가격 민감도를 확인한다.",
         "textBy": "ai"
       },
       {
@@ -601,57 +602,51 @@
           {
             "key": "BTC",
             "name": "비트코인",
-            "priceStr": "45,231",
-            "changePct": -2.53,
+            "priceStr": "44,742",
+            "changePct": -3.59,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [
           {
+            "title": "'착한 건물주' 서장훈, 양재 이어 홍대 빌딩 매각 추진 ... 희망가 650억원, 보유세 '2.3억→4천만원' 줄어",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PcmtCQVdOYmpkT2haWXMzUkpHbDM1ckRZZ2s0ZGxoN2FtcG90RU9sS2ZKd1F5a05QUW16dFd6T0RRS05vOFBJeDNjc2FpRlk0YXFTRTBxOEVMN3Y4OFNqdUgxaDBpX1hN?oc=5",
+            "press": "Queen 이코노미퀸",
+            "coverage": 2
+          },
+          {
             "title": "내년 1기 신도시 10만가구 재건축 길 열린다",
             "url": "https://www.mk.co.kr/news/realestate/12239590",
-            "press": "매일경제",
-            "coverage": 3
-          },
-          {
-            "title": "대우건설, 올 정비사업 누적 수주 8조원 돌파…창사 이래 최대",
-            "url": "https://www.mk.co.kr/news/realestate/12239431",
-            "press": "매일경제",
-            "coverage": 3
-          },
-          {
-            "title": "“자식한테 노후 맡길 수 없어”…주택소유자 38% 주택연금 가입 의향",
-            "url": "https://www.mk.co.kr/news/economy/12239243",
             "press": "매일경제",
             "coverage": 2
           },
           {
-            "title": "남동발전, 400MW 해남 태양광 PF 5819억원 약정…태양광 첫 국민성장펀드 유치",
-            "url": "https://www.fnnews.com/news/202612211445271048",
-            "press": "파이낸셜뉴스",
+            "title": "온도파이낸스 경영권 분쟁·상속세 변수…'블랙록 BUIDL' 상품은 안전해도 ONDO 코인은 별개",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YOGhYNllzeUFBVGVpVG4tTS0yNERZMTE0MFVPZUhVcjJlU1lHSXNHVjdLbE9zWDI0UWsxekRnbmF1WUhKSWxDQzJEbnJYSHJCNXY3X0pFS2Q4RlJDNThrcEp5YzhkUkhDdEhRSkkzWkY?oc=5",
+            "press": "블록체인투데이",
             "coverage": 2
           }
         ],
         "level": "주목",
-        "headline": "비트코인 2.53% 하락, 부동산 수주·재건축 관련 소식 지속",
-        "analysis": "비트코인은 2.53% 하락한 45,231달러를 기록하며 조정세를 보였습니다. 부동산 시장에서는 내년 1기 신도시 10만 가구 재건축 추진 소식과 함께 대우건설의 정비사업 누적 수주액이 8조 원을 돌파했습니다.",
-        "watch": "가상자산 변동성과 내년 1기 신도시 재건축 등 부동산 정책 추진 경과를 관찰할 필요가 있습니다.",
+        "headline": "비트코인 하락 및 대체투자 주목",
+        "analysis": "12월 22일(화) 비트코인은 3.59% 하락한 44,742달러를 기록했다. 국내에서는 1기 신도시 10만가구 재건축 추진과 고가 빌딩 매각 추진 등 부동산 시장의 개별 이슈가 부각되었다.",
+        "watch": "디지털 자산의 가격 변동성과 내년 부동산 정책 구체화 과정을 계속 모니터링한다.",
         "textBy": "ai"
       }
     ],
     "taxNews": [
       {
-        "title": "내년 1기 신도시 10만가구 재건축 길 열린다",
-        "url": "https://www.mk.co.kr/news/realestate/12239590",
-        "press": "매일경제",
-        "coverage": 3
+        "title": "주가누르기 방지법 공포…2028년부터 저PBR 오너家, 주가 눌러도 상속세 그대로",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmT2t1YjFISUNIOGVSODRZRnh6cjdZUzhjVmhLVDgzUnU3WHFwdTVkNUZVWGxPZ09jV0xzUkpvQWZMMWFVVUtsVWVOaw?oc=5",
+        "press": "아이뉴스24",
+        "coverage": 2
       },
       {
-        "title": "대우건설, 올 정비사업 누적 수주 8조원 돌파…창사 이래 최대",
-        "url": "https://www.mk.co.kr/news/realestate/12239431",
-        "press": "매일경제",
-        "coverage": 3
+        "title": "'착한 건물주' 서장훈, 양재 이어 홍대 빌딩 매각 추진 ... 희망가 650억원, 보유세 '2.3억→4천만원' 줄어",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PcmtCQVdOYmpkT2haWXMzUkpHbDM1ckRZZ2s0ZGxoN2FtcG90RU9sS2ZKd1F5a05QUW16dFd6T0RRS05vOFBJeDNjc2FpRlk0YXFTRTBxOEVMN3Y4OFNqdUgxaDBpX1hN?oc=5",
+        "press": "Queen 이코노미퀸",
+        "coverage": 2
       }
     ]
   }
