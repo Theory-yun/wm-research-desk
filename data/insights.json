@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-22T16:07:27.030Z",
+  "updatedAt": "2026-12-23T02:09:54.381Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -121,6 +121,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "월마트가 재산 84조 늘고 에르메스가 100조 줄어",
+      "desc": "글로벌 초고액자산가 가문의 자산 증감 동향을 다룬 통계적 내용입니다.",
+      "org": "글로벌이코노믹",
+      "date": "2026.12.22",
+      "ts": 1797915119000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUXRqRnNXdm5jZnhHU29qajRWMUFnY2t6TEthNDcycFVTTlhBZUpmY2hra0UxYnA2LVlDdFNVVURveEhJQW4wbnF5WnVwMGFRS2pxSnF2aGdkSXgyWFJJc21UeHBlY194OF9LUEx1X0VTNDdNWWQ0aW9EODVsQ0d6WDdR?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
       "title": "SC제일은행, 2027년 글로벌 금융시장 전망 투자전략 발표",
       "desc": "2027년 글로벌 금융시장에 대한 자산배분 및 투자전략 전망을 담고 있습니다.",
@@ -129,6 +142,19 @@
       "ts": 1797905005000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WejRZV3hGVlN1dGJ5YW9uNjFnTG1nTzhwOTAzb3pQaG9wa1JKYWRIUXQ4RFpKbGpSN1VPUi15VVNSbjJRVTQyZmtVSjJjakV1elY0M1RwOXdEaFlTVVJpWkpBN2JrazRaaDFN?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "내년 글로벌 증시 상승세 이어간다…수익률 둔화·변동성 확대 전망",
+      "desc": "글로벌 증시의 수익률 둔화와 변동성 확대에 관한 시장 전망입니다.",
+      "org": "아시아투데이",
+      "date": "2026.12.21",
+      "ts": 1797830265000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5icXBiRFVuUWNVUk9vLUJMT1B3OGlWMm9rX3JsUHVaUWVaaWYybjY5dGU3azZSaHBnSlhrb21sQmc1TmdVcGZmZDB2QTJmUmYtbk94Zzc0bVQyYVhUZk5vNFNiVHRhSkRCZ2VWRENn?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -871,32 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWEhQVUpNMlVkTG44X2k2VEg0ZXBlQ1d1UWZ1bENUOFZIWHJWVlk3WHd1NmhvX0w1ejVINGhxcl8tWU1YaHJTWW5wZDJPc1NyQ2lsd3kwVDc3SFU3cEtQSExHZVZVYkNBUGs4alNnWHFCemZHcXhDOWRUbnJnT1poT0VWM0o4QWJTbTNxcUIzcDhCVDFCMHlfNlV4OUFfZ1VHdDhFUDVyRU43Y0s0YjQ5Y3J3?oc=5",
       "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "웰스파고 투자연구소: 2027년 시장은 투자자들이 그 대가를 치르게 할 것",
-      "desc": "2027년 시장 환경에 대한 기관의 자산배분 및 투자 전망입니다.",
-      "org": "wellsfargo.com",
-      "date": "2026.12.09",
-      "ts": 1796803200000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUkVTYXQ0TG9STjRsSGxsazVVcnBDb2pPNnZ4TExZQVhoSHZxcWN2dHlaUzdPOERjX3ZCeVVYbUF6a3pCUXBuZWU0cXByNy1pVHF4OGFod3h0NWZORVl5TWJVTzdzMnNzVC12UkEtVE5SN0tzQlJjRG5xY1ZTMUtwNmFmU1Fud2VGVzJYeGtKVW43Qjcwb2dWR0MwelNBTS1NZkc2VjRiM1NxWjdRbmx2UUpoaWlQUllHNGxKNlNmcTl6ZHdzTmxEdjBXRFoxMmJHamZfeVFNWUlTWmI5aWc?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "'연평균 수익률 30%' ... '월가의 전설' 드라켄밀러, 반도체 팔고 '금' 샀다",
-      "desc": "거물 투자자의 자산배분 변화와 투자 종목 조정 동향을 보여줍니다.",
-      "org": "뉴데일리 경제",
-      "date": "2026.12.09",
-      "ts": 1796803200000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hM0VJRDN0RXB2RDU5ZGwyYld3S1JqSl9BbEpXZFlDajZIUmFrbllJaV9Eb1I0ZVo1YUhNanVGTGlEVUw3cDFBakh4M3VMYWs1RnpzYVVKeFZCdG9oRzNxRVo3Ylc0b0RkVEcwTWZ0eV9PMzVMR19nRWs3c9IBgAFBVV95cUxOMGZWdTR1RnktcklvRVZmVmV6S2Zsc2pNMzhOc1RkZ3FHbmdsNjdUOFhuVGxWOUVmUEZtal9GZW5US1RzbjBXS0FUOFlmc3hkdlNQdURNS3Y5ZXQyX2hFZXgyd2dZZ2thSGFHLVh1VlFEUXkwei1nWjVUdFRLLWRjQg?oc=5",
-      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
