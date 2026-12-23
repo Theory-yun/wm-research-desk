@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-23T02:09:54.381Z",
+  "updatedAt": "2026-12-23T15:58:54.381Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,19 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "2026 패밀리오피스 자금조달 보고서 인사이트 및 전략 DXB",
+      "desc": "패밀리오피스 자금조달 관련 인사이트와 전략을 담은 글로벌 보고서입니다.",
+      "org": "Funds Society",
+      "date": "2026.12.23",
+      "ts": 1798025023000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZFR4SVJHSnZHaFJ3LVFMRlJnWUk1ZWZKQVVTYjdBZ1MwVUJ2VU5iRGt1d1VGUGplQm00bVNTbnMxWFBQZHJZb2V1Z2tPdjJTT1gza0E2d3Jtb3FabWkweVFsM21FNEh6QWJPSUR2aEJ4aEVyZk44TFJYTkJvZ3M2TElNTjNuQWZRRVBaSzRVMFk5cDZrMUMweU8tU3dEdGRzZ3ZsWnExNUp2d3Rud0lkdUJMN25xc2VyQ0RSaVVtd2hpM3hUMVBuY0pKbEJUdUlLWXZrSnVsQ0QzeUNrUThjNDdROFdPM2Jr?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-flash-lite-latest)"
     },
     {
       "stars": "★★★★☆",
@@ -329,6 +342,19 @@
     },
     {
       "stars": "★★★★★",
+      "category": "승계·세무·신탁",
+      "title": "개정 민법에 따른 상속제도의 변화와 세법상 쟁점",
+      "desc": "개정 민법에 따른 상속제도 변화와 세법상 쟁점을 다룬 전문가 분석입니다.",
+      "org": "조세금융신문",
+      "date": "2026.12.17",
+      "ts": 1797479284000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12ZEZYZTJqNW1kU2V0RGRCeEpkb2l5WVVPclp0RTdwcWk0RHZ4UGZQaXJPblMyNXVDaG11Qjl5Zzh1cWFPaG1hOUx6RW1SUVM2bFBac0VGNzN3SXYxU0d1X3JVSQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-flash-lite-latest)"
+    },
+    {
+      "stars": "★★★★★",
       "category": "자산배분·시장 전망",
       "title": "미래에셋자산운용, 2027년 투자전략 제시…AI 성장주·인컴 자산에 주목",
       "desc": "미래에셋자산운용이 AI 성장주와 인컴 자산을 주목할 핵심 투자처로 제시한 2027년 자산배분 전망이다.",
@@ -406,19 +432,6 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
-      "stars": "★★★★★",
-      "category": "글로벌 F/O 동향",
-      "title": "2026 패밀리오피스 자금조달 보고서 - 도이치뱅크 웰스매니지먼트",
-      "desc": "글로벌 패밀리오피스의 자금 운용 및 조달 트렌드를 다룬 전문 리서치 자료입니다.",
-      "org": "Deutsche Bank Wealth Management",
-      "date": "2026.12.15",
-      "ts": 1797341405000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSks1RXBURVJxazFuNDhONFhSLW1zQ2NGNGNpZl9KS2h6MEY5RjFmMjJ2S0wta21MZ2JOa1dBbnhqNDlSU3M2V29Sbkx6TVdTQlAwemFGQXBBRVRrd0Ryd3VWQmhES0hqTExHUzZySGFrNHp1dGFNNVhuZDkzTmlYcGxBMk85dWVfbl9UbG1WZ0dTSEE5bzJvamJ0Z1dKMUljRHNwTUVB?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.1-flash-lite)"
-    },
-    {
       "stars": "★★★★☆",
       "category": "대체투자·사모시장",
       "title": "주가급락에 사모펀드 투자회수 '비상'",
@@ -456,6 +469,19 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MYmstdk82RXdFcl9sWVRBUW1kLWF4Mjc2b015QnI3LTF3b2E2alhuanozNkNZdTdaZVA1QjZEMU1YMEJuV3dLcmVWWEVHVzZDZGNDak8wTXFvYVZpR2xpdtIBYEFVX3lxTE5MYmstdk82RXdFcl9sWVRBUW1kLWF4Mjc2b015QnI3LTF3b2E2alhuanozNkNZdTdaZVA1QjZEMU1YMEJuV3dLcmVWWEVHVzZDZGNDak8wTXFvYVZpR2xpdg?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "자산배분·시장 전망",
+      "title": "2027년을 형성하는 신호들 (모건스탠리)",
+      "desc": "모건스탠리가 제시한 2027년 시장 전망 및 투자 신호 보고서입니다.",
+      "org": "Morgan Stanley",
+      "date": "2026.12.15",
+      "ts": 1797291492000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdXRUUUExRkRjdHU3b05nSzZMWkNiWFZtMV84ZF85OUItMi0ySzNrQVdCTGVfNGUwZGJTd21wSnpUbG5NUXFKNUJCMFZTcUYxbXBJRGZqTElaQm9jd3NXaHQ5M1dTZi02X2l1R2FoeFlWOWhMaWFLLUxvTHZxb3g3UFVFTUFneUNPX2dSUG44X0JBRmx5b1A1bw?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-flash-lite-latest)"
     },
     {
       "stars": "★★★★☆",
@@ -871,32 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UMEVfTGZqQUhWeWZtcGN2YjJFekctZE96WEc4Uk11NDE5SlJROFlkRGQtVDRoei1YV1Jld05BRjk5ZWpxcko3VDhzcUNETFRaQzlvYVNBVHdnaWRKR1E?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "ADGM, 패밀리 오피스 및 고액자산가 수요 증가에 맞춰 글로벌 패밀리 오피스 프로그램 공개",
-      "desc": "글로벌 패밀리 오피스와 고액자산가의 수요 증가에 맞춘 프로그램이 공개되었습니다.",
-      "org": "PR Newswire",
-      "date": "2026.12.10",
-      "ts": 1796857920000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOWWl3MUg1aHFHMXQzSGNOVG41OUUxTnNFX08ySVViRGFHUUlFOVBCR3cycklIQ2pLQTlmUmNieWs4MUlGRXdQcVdiNU9uREphaElndDh5eVpac1RxTjItNmxBalV4aERMcU0zWUh2a1RxSTlhV29pemhxeElPODk3eFRZTC1mVUdhSnlialBVLVpSdXJiTWFCV1NLWXp5dU5xNzAzVkJVcTd4ejFQejhkN1d0SnpyanF5YmltMG1HMlo1T0dRSXdvQkZvUVJIOWZ0dWNRZUN2Ui1wQUdUdUFUc1dSeDQwRkpJQ2xsVFpvUS1YdkhwWGlsLXRIVHEzOTZKQXRIYWRDdDY2VXNrbzlQOXkxRl9mSHVLdFZoSDZBelFpV21JNFE?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "자산배분·시장 전망",
-      "title": "투자자들이 2027년 포트폴리오에서 '균형'을 추구해야 하는 이유",
-      "desc": "골드만삭스가 2027년 포트폴리오 구성 시 균형의 필요성을 강조했습니다.",
-      "org": "Goldman Sachs",
-      "date": "2026.12.10",
-      "ts": 1796832260000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWEhQVUpNMlVkTG44X2k2VEg0ZXBlQ1d1UWZ1bENUOFZIWHJWVlk3WHd1NmhvX0w1ejVINGhxcl8tWU1YaHJTWW5wZDJPc1NyQ2lsd3kwVDc3SFU3cEtQSExHZVZVYkNBUGs4alNnWHFCemZHcXhDOWRUbnJnT1poT0VWM0o4QWJTbTNxcUIzcDhCVDFCMHlfNlV4OUFfZ1VHdDhFUDVyRU43Y0s0YjQ5Y3J3?oc=5",
-      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
