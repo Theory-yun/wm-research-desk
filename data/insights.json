@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-23T15:58:54.381Z",
+  "updatedAt": "2026-12-24T02:26:26.786Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -155,6 +155,19 @@
       "ts": 1797905005000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WejRZV3hGVlN1dGJ5YW9uNjFnTG1nTzhwOTAzb3pQaG9wa1JKYWRIUXQ4RFpKbGpSN1VPUi15VVNSbjJRVTQyZmtVSjJjakV1elY0M1RwOXdEaFlTVVJpWkpBN2JrazRaaDFN?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "교보증권, 기관전용 사모펀드 GP 등록…IB 경쟁력 강화",
+      "desc": "사모펀드 시장의 플레이어 확대 동향을 보여줍니다.",
+      "org": "인더스트리뉴스",
+      "date": "2026.12.21",
+      "ts": 1797841186000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84cG1rX1JZYWNvSnVpaGdSZ0lKZUJZUjZFR1lmdjl0VHQwLVFQVTJRbFE0OGxlbHZtaDg4VjhYcWNzNDREWVNCdUZ1dTN1aWROZEEzWkZjdkZMSklnVFFrRmxMaHVIdTBZTUpEVllPcVVqZw?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -442,6 +455,19 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05eTJDOHYxUUxoZVNUX2J2dU90cmRmZ3VGeVRKZkstb3JJRlhUZzdCTVY0S3pIQVdiU3M4cDNOWGo5Z0ViUGI2OV9iM1k5amU1alE?oc=5",
       "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "패밀리오피스는 불확실성 속에서 자금 조달 화력을 보존합니다",
+      "desc": "시장 불확실성에 대응하는 글로벌 패밀리오피스의 자금 운용 기조를 담고 있습니다.",
+      "org": "Deutsche Bank AG",
+      "date": "2026.12.15",
+      "ts": 1797321600000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUGpOMFhTb254VGtDTjZ0QUlSblR5eWlGOENYQ21YbzNMdFdUY3lPbmd6VGFxLUVPTTFValRxclhQOVV6Y2xpRmtsbFR5YjM5WHp5RERURTI4bWJVcFI2cUFyNzFHNkVlOVBobGVCWGZaZ0xoS1dObUFyb2Q0cWNaby0yUWs3eEtrVFVRdlJ3eXh1bVpqakNKWTJTOTJrTGZkalV3VEhmNmw4bEhzVDJKUlJMTU4?oc=5",
+      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
@@ -870,32 +896,6 @@
       "ts": 1796882608000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45ZGpsRXQ4bVV5UVRHLXBEQ3k2TWZjZjJGVWs5M1VvZ25oVTBWbmdhMDFmNklGQnU2b0Y3RTNTbWFkVnozUURmTE5qOUtxaEphaUpMUlotMUlhUQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "승계·세무·신탁",
-      "title": "2026년 상속세 및 증여세법·조세특례제한법 개정: 저PBR 상장주식 평가 특례 및 가업승계 세제 개편",
-      "desc": "2026년 상속세 및 증여세법과 조세특례제한법에서 저PBR 상장주식 평가 특례 및 가업승계 세제가 개편되었습니다.",
-      "org": "법률신문",
-      "date": "2026.12.10",
-      "ts": 1796866347000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55SElpdEQ3V2NNVlVLTWxNV2RmSndibUVxT3BqVXBTMGY4YzB4bmJTVUFhanNnLS1mTzhTUTdCaGN0RjJYenJBdUM1ak5mdDNtSXJKSDlLNlM1Wm53MURLR3FNZ3JTWkxQWDUzYlp30gFyQVVfeXFMTVhxR3FmY1psZ1NnNWIxcGt4UVpDRXpFTmg3SF9ZUlRtbk5UYmNoSVFUdmdkcnB0bWpHd19fQW9GZGltY2FERHlIQW5IQkxkeXdud1dCTnBfaWROUlZ6MjJqY2hkMjhGS2FDbkpxcktrZjl3?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-flash-lite-latest)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "한국 싸지만 미국이 낫다…美 4분기 이익 29.5%↑ 전망",
-      "desc": "미국의 4분기 이익이 29.5% 증가할 것으로 전망되었습니다.",
-      "org": "뉴스투데이",
-      "date": "2026.12.10",
-      "ts": 1796861880000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UMEVfTGZqQUhWeWZtcGN2YjJFekctZE96WEc4Uk11NDE5SlJROFlkRGQtVDRoei1YV1Jld05BRjk5ZWpxcko3VDhzcUNETFRaQzlvYVNBVHdnaWRKR1E?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
