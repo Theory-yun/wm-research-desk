@@ -1,12 +1,12 @@
 {
   "edition": "MORNING",
-  "generatedAt": "2026-12-23T21:32:33.336Z",
-  "generatedAtKST": "2026.12.24 06:32",
+  "generatedAt": "2026-12-24T01:42:23.701Z",
+  "generatedAtKST": "2026.12.24 10:42",
   "sourceStatus": {
     "market": "ok",
     "news": "ok",
     "summary": "ai-gemini",
-    "summaryModel": "gemini-3.1-flash-lite"
+    "summaryModel": "gemini-3.5-flash"
   },
   "market": [
     {
@@ -19,7 +19,7 @@
       "asOfLocal": "국내 정규장 기준",
       "asOfKst": "한국 정규장 12.23 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-23T21:30:32.093Z"
+      "updatedAt": "2026-12-24T01:40:34.191Z"
     },
     {
       "key": "KOSDAQ",
@@ -31,7 +31,7 @@
       "asOfLocal": "국내 정규장 기준",
       "asOfKst": "한국 정규장 12.23 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-23T21:30:32.093Z"
+      "updatedAt": "2026-12-24T01:40:34.191Z"
     },
     {
       "key": "SP500",
@@ -43,7 +43,7 @@
       "asOfLocal": "현지 12.23 16:00 마감",
       "asOfKst": "한국 12.24 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-23T21:30:32.093Z"
+      "updatedAt": "2026-12-24T01:40:34.191Z"
     },
     {
       "key": "NASDAQ",
@@ -55,7 +55,7 @@
       "asOfLocal": "현지 12.23 16:00 마감",
       "asOfKst": "한국 12.24 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-23T21:30:32.093Z"
+      "updatedAt": "2026-12-24T01:40:34.191Z"
     },
     {
       "key": "SOX",
@@ -67,19 +67,19 @@
       "asOfLocal": "현지 12.23 16:00 마감",
       "asOfKst": "한국 12.24 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-23T21:30:32.093Z"
+      "updatedAt": "2026-12-24T01:40:34.191Z"
     },
     {
       "key": "USDKRW",
       "name": "원/달러 환율",
       "group": "fx",
-      "priceStr": "1,337.23",
-      "diffStr": "▲ +5.72",
-      "changePct": 0.43,
+      "priceStr": "1,335.63",
+      "diffStr": "▼ -0.70",
+      "changePct": -0.05,
       "asOfLocal": "집계 기준 확인 중",
       "asOfKst": "집계 기준 확인 중",
       "stale": false,
-      "updatedAt": "2026-12-23T21:30:32.093Z"
+      "updatedAt": "2026-12-24T01:40:34.191Z"
     }
   ],
   "extraMarket": [
@@ -88,8 +88,8 @@
       "name": "미 10년물 금리",
       "unit": "%",
       "priceStr": "5.03",
-      "changePct": 0.36,
-      "diff": 0.018,
+      "changePct": 0.34,
+      "diff": 0.017,
       "chgStr": "+2bp",
       "stale": false
     },
@@ -98,18 +98,18 @@
       "name": "미 5년물 금리",
       "unit": "%",
       "priceStr": "4.87",
-      "changePct": 0.31,
-      "diff": 0.015,
-      "chgStr": "+1bp",
+      "changePct": 0.33,
+      "diff": 0.016,
+      "chgStr": "+2bp",
       "stale": false
     },
     {
       "key": "DXY",
       "name": "달러인덱스",
       "unit": "",
-      "priceStr": "106.34",
-      "changePct": 0.17,
-      "diff": 0.178,
+      "priceStr": "106.33",
+      "changePct": 0.21,
+      "diff": 0.219,
       "stale": false
     },
     {
@@ -117,84 +117,84 @@
       "name": "엔/달러",
       "unit": "엔",
       "priceStr": "161.80",
-      "changePct": 0.07,
-      "diff": 0.112,
+      "changePct": 0.12,
+      "diff": 0.19,
       "stale": false
     },
     {
       "key": "GOLD",
       "name": "금",
       "unit": "달러",
-      "priceStr": "3,637.3",
-      "changePct": 0.83,
-      "diff": 30,
+      "priceStr": "3,624.9",
+      "changePct": 0.17,
+      "diff": 6.3,
       "stale": false
     },
     {
       "key": "WTI",
       "name": "WTI 유가",
       "unit": "달러",
-      "priceStr": "81.27",
-      "changePct": -3.64,
-      "diff": -3.07,
+      "priceStr": "81.22",
+      "changePct": -0.09,
+      "diff": -0.07,
       "stale": false
     },
     {
       "key": "BTC",
       "name": "비트코인",
       "unit": "달러",
-      "priceStr": "46,914",
-      "changePct": -2.23,
-      "diff": -1069.6,
+      "priceStr": "47,058",
+      "changePct": -1.93,
+      "diff": -925.7,
       "stale": false
     }
   ],
   "issues": [
     {
-      "cat": "글로벌 증시",
-      "tag": "나스닥 +1.14% · 필라델피아반도체 +1.75%",
-      "title": "미국 증시, 기술주 주도 반등 성공",
-      "desc": "간밤 뉴욕증시는 기술주가 강세를 보이며 나스닥과 S&P500이 각각 1.14%, 0.82% 상승했습니다. 특히 필라델피아 반도체 지수가 1.75% 급등하며 국내 반도체 관련주에 긍정적인 흐름을 기대하게 합니다."
+      "cat": "증시",
+      "tag": "S&P500 +0.82% · 나스닥 +1.14%",
+      "title": "뉴욕증시, 미중 무역휴전 연장 및 기술주 강세에 반등…나스닥 2만 5,000선 탈환",
+      "desc": "간밤 뉴욕증시는 미중 무역휴전 연장 소식과 주요 기술주 반등에 힘입어 상승 마감했습니다. 나스닥지수는 1.14% 상승한 25,028.96으로 2만 5,000선을 동반 탈환했으며 필라델피아 반도체지수도 1.75% 올랐습니다."
     },
     {
       "cat": "매크로",
-      "tag": "미 11월 PCE 물가 3.8% · 근원 3.4% 상승",
-      "title": "물가 지표 확인 후 연준 긴축 경계감 지속",
-      "desc": "미국 11월 PCE 물가 상승률이 각각 3.8%와 3.4%로 집계되며 시장의 예상 범위를 반영했습니다. 연준이 내년 추가 금리 인상을 시사하면서 미 10년물 금리가 5.03%로 상승세를 이어가고 있어 고금리 장기화 우려가 여전합니다."
+      "tag": "미 10년물 5.03% · PCE 근원 3.4%",
+      "title": "미국 11월 PCE 물가 둔화 속 연준 추가 금리 인상 시사…국채 금리 소폭 상승",
+      "desc": "미국 11월 PCE 물가가 3.8%, 근원 PCE가 3.4% 상승하며 월간 둔화 흐름을 보였으나 연준의 내년 추가 금리 인상 가능성이 시사됐습니다. 이에 따라 미 10년물 국채 금리는 5.03%로 2bp 상승하고 달러인덱스는 106.33으로 0.21% 올랐습니다."
     },
     {
-      "cat": "원자재·환율",
-      "tag": "WTI -3.64% · 원/달러 1,337.23원",
-      "title": "유가 급락과 환율 변동성 주시",
-      "desc": "국제 유가가 3.64% 하락하며 81.27달러에 마감했습니다. 원/달러 환율은 1,337.23원을 기록 중이며, 유가 하락이 향후 물가 지표에 미칠 영향과 환율 변동에 따른 외국인 수급 변화를 살펴볼 필요가 있습니다."
+      "cat": "외환",
+      "tag": "원/달러 1,335.63원 · 달러인덱스 106.33",
+      "title": "원/달러 환율 1,330원대 중반 유지…외국인 수급 및 환율 변동성 관망",
+      "desc": "원/달러 환율은 1,335.63원으로 소폭 하락하며 1,330원대 중반 등락을 이어갔습니다. 미 달러화 강세 속에서도 뉴욕증시 반도체주 반등이 국내 증시 내 외국인 수급에 미칠 영향이 주목됩니다."
     }
   ],
-  "talkingPoint": "12월 24일 목요일 국내 장 개장 전 시장 상황을 전달해 드립니다. 간밤 뉴욕증시는 기술주 중심의 매수세가 유입되면서 나스닥 지수가 1.14% 오르는 등 주요 지수가 반등에 성공했습니다. 반면 국내 시장은 23일 기준 코스피가 5,223.44로 마감했으나 코스닥은 소폭 하락하며 온도 차를 보였습니다. 원/달러 환율은 1,337.23원으로 등락을 거듭하며 시장의 변동성을 키우고 있습니다.\n\n미국 11월 PCE 물가가 전년 대비 상승세를 유지하며 연준의 추가 금리 인상 가능성이 힘을 얻고 있습니다. 이로 인해 미국 10년물 국채 금리가 5.03%까지 오르며 시장의 부담 요인으로 작용하고 있습니다. 한편 국제 유가는 81.27달러로 3.64% 하락하며 물가 압력 완화 기대를 높이고 있으나, 고금리 기조가 이어지는 매크로 환경이 달러 강세와 맞물려 글로벌 자산 시장의 흐름을 지배하는 모습입니다.\n\n오는 24일 미국 증시가 조기 폐장하고, 25일에는 국내외 증시가 모두 휴장하는 연말 일정에 진입합니다. 거래량이 줄어드는 연말 시장 특성상 대외 변수보다는 수급 흐름과 환율 추이에 따라 종목별 등락이 엇갈릴 가능성이 큽니다. 연말 휴장을 앞두고 포트폴리오 내 주요 종목의 가격 민감도와 환율에 따른 체감 수익률 변화를 면밀히 관찰하며 대응하는 것이 중요합니다.",
+  "talkingPoint": "간밤 뉴욕증시는 기술주와 반도체주 강세에 힘입어 반등에 성공했습니다. S&P 500 지수는 0.82% 오른 7,378.44로 마감했으며, 나스닥 지수는 1.14% 상승한 25,028.96을 기록해 2만 5,000선을 탈환했습니다. 필라델피아 반도체 지수 역시 1.75% 오른 9,831.27로 마감했습니다. 외환시장에서 원/달러 환율은 직전 거래일 대비 0.70원 하락한 1,335.63원으로 1,330원대 중반 흐름을 이어갔으며, 국내증시에서 코스피는 0.97% 오른 5,223.44, 코스닥은 0.5% 내린 740.53으로 거래를 마친 바 있습니다.\n\n미중 무역휴전 연장 소식과 기술주 반등이 증시 상승세를 견인했습니다. 함께 발표된 미국 11월 PCE 물가지수는 3.8%, 근원 PCE 지수는 3.4% 상승하며 월간 둔화세를 나타냈으나, 연준이 내년 추가 금리 인상 가능성을 시사함에 따라 국채 금리와 달러화는 상방 압력을 받았습니다. 미 10년물 국채 금리는 5.03%로 2bp 상승했고 달러인덱스는 106.33으로 0.21% 올랐습니다. 상품 시장에서는 WTI 유가가 81.22달러로 0.09% 소폭 하락한 반면 금 가격은 3,624.9달러로 0.17% 상승했으며, 비트코인은 47,058달러로 1.93% 하락했습니다.\n\n금일 12월 24일 목요일은 미국 증시가 조기 폐장될 예정이며, 이어 12월 25일 금요일은 성탄절로 국내외 증시가 일제히 휴장에 들어갑니다. 이후 연말 거래일 단축과 함께 12월 31일 목요일 국내 증시 연말 휴장, 1월 1일 금요일 양국 증시 휴장이 예정되어 있습니다. 휴장일을 앞두고 거래량이 감소하는 성탄절 연휴 국면에서 뉴욕증시의 기술주 반등 온기가 국내 증시 외국인 수급으로 이어지는지 여부와 환율 변동성을 중심으로 지켜볼 필요가 있습니다.",
   "topNews": [
     {
-      "title": "뉴욕증시, 기술주 강세에 하루 만에 반등…나스닥 1.1%↑",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224007700072",
-      "timestamp": 1798060449000,
-      "date": "2026.12.24 06:14",
+      "title": "뉴욕증시, 하루 만에 반등…미중 무역휴전 연장·기술주 강세",
+      "press": "SBS Biz",
+      "url": "https://biz.sbs.co.kr/article/20000354804",
+      "timestamp": 1798067700000,
+      "date": "2026.12.24 08:15",
       "tags": [
         "증시"
       ],
       "tagSource": "ai",
-      "coverage": 41,
+      "coverage": 48,
       "scope": "해외",
       "outlets": [
-        "이투데이",
-        "뉴스투데이",
-        "연합뉴스",
-        "데일리안",
-        "아시아경제",
-        "한국경제"
+        "Investing.com 한국어",
+        "자본시장뉴스",
+        "프라임경제",
+        "SBS Biz",
+        "직썰",
+        "산경투데이"
       ],
-      "rssDate": "2026.12.24 06:14",
+      "rssDate": "2026.12.24 08:15",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13cWd6VDJEcjlqYXpFSTQtM0JuTnZuQk1SQUMtcHpVTFZybWxmeUl0R3haM0hUUWY1Z3J5UUJZZWljLWN1OXNfVjRhMmg3OWFXSzlwS0RxNWhEZXfSAWBBVV95cUxNS0JfQk9BN3E1U1pna1VMRjJoR1hBdGNDMWZyOHRUTGh1bDR2M1Rsb3dZWU9QcTk4blFnLWVPeGFBdFRBSmJQY0U0Tm5GUU4tMW5FU1RZM05oYW1RMFA0VzA?oc=5",
-      "shortUrl": "https://is.gd/1tMw4u"
+      "googleUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VTnd6RGpkMjNZbWVDRjI1MGttNDRVVnBsUEJVZnBPeU1hRlJobktLeGFIOVRiendmZFlTSnp3WEh0dVcyZjhrMGNzOEROZjJDZWxv0gFYQVVfeXFMT0RZclNzVWFSSUI1MnZNdmxJZW4wcUdUOG1VcmM4cFF3dGRoSm1mZ2luWFZsaVFSZmxsTURUb3QyQlcxVGV6cjd4Ymp1Z3VWaG05N0hnRE1yYw?oc=5",
+      "shortUrl": "https://is.gd/c5EmV8"
     },
     {
       "title": "미국 11월 PCE 물가 3.8%·근원 3.4% 상승…연준, 내년 추가 금리 인상 시사",
@@ -207,15 +207,15 @@
         "채권·금리"
       ],
       "tagSource": "ai",
-      "coverage": 11,
+      "coverage": 6,
       "scope": "해외",
       "outlets": [
         "아시아투데이",
-        "더페어",
-        "시애틀N",
-        "연합뉴스",
         "글로벌이코노믹",
-        "포쓰저널"
+        "블루밍비트",
+        "뉴시안",
+        "연합인포맥스",
+        "IDNFinancials"
       ],
       "rssDate": "2026.12.24 05:01",
       "timeSource": "meta",
@@ -223,94 +223,92 @@
       "shortUrl": "https://is.gd/BiTGGT"
     },
     {
-      "title": "국제 금값 4거래일째 하락…3600달러선 턱걸이",
-      "press": "국민기자뉴스",
-      "url": "http://www.kmkj.kr/news/articleViewAmp.html?idxno=152738",
-      "timestamp": 1798053003000,
-      "date": "2026.12.24 04:10",
-      "tags": [
-        "원자재"
-      ],
-      "tagSource": "ai",
-      "coverage": 6,
-      "scope": "해외",
-      "outlets": [
-        "국민기자뉴스",
-        "제민일보",
-        "이코노뉴스",
-        "뉴스핌",
-        "비건뉴스",
-        "갤러리"
-      ],
-      "rssDate": "2026.12.24 04:10",
-      "timeSource": "rss",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kblR4NEcwVG9fc0t1YldFTGxTRVk0U3Y1VGlrQW0zaHFrMlFEWnMtb2tmQWRLRTN2bWk4b0l6dk95bUtXMjVvckg3YXpZeDc5ZzRGOXpWOUdGMDlKdWpiNEJmRk0yREXSAWdBVV95cUxOZG5UeDRHMFRvX3NLdWJXRUxsU0VZNFN2NVRpa0FtM2hxazJRRFpzLW9rZkFkS0Uzdm1pOG9JenZPeW1LVzI1b3JIN2F6WXg3OWc0Rjl6VjlHRjA5SnVqYjRCZkZNMkRF?oc=5",
-      "shortUrl": "https://is.gd/WaCxxR"
-    },
-    {
-      "title": "앤트로픽, 나스닥100 편입 첫날 4% 하락…AI 사전학습에 클로드 이용 금지도 논란",
-      "press": "머니투데이",
-      "url": "https://www.mt.co.kr/world/2026/12/22/2026122209182519587",
-      "timestamp": 1797899689000,
-      "date": "2026.12.22 09:34",
+      "title": "뉴욕증시, 반도체 수출통제법·엔비디아 강등에 하락…나스닥 1.08%↓",
+      "press": "씬짜오베트남",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Ud1JIRGotYVBnMy1PNlYtaFh6WE5FazBQaGRNTjRHU3VJM18xaGFIYnIteEtHck92UHR6RDUwbzFzWUNJOE9KNw?oc=5",
+      "timestamp": 1798075078000,
+      "date": "2026.12.24 10:17",
       "tags": [
         "증시"
       ],
       "tagSource": "ai",
-      "coverage": 2,
+      "coverage": 4,
       "scope": "해외",
       "outlets": [
-        "머니투데이",
-        "연합인포맥스"
+        "씬짜오베트남",
+        "조세일보",
+        "이투데이",
+        "연합뉴스"
       ],
-      "rssDate": "2026.12.23 20:10",
-      "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GQVRWajlOdDN2a0JITUdWTXR5TVZ3eng2S052Y0lrZzU1WEwxSW44N0JIdldPV0ZPWXRPTUFrZGx6Rm9BanZhakoyMEpPamFsSHVZSWV4QVdNM2t6aUJqZFNSMU5FeTB00gFuQVVfeXFMTl9rbjUzaUNMRFJqS2lHbWdUaWpWeTdpeVJwUEgzNUhqMDVRM1pYZlctWDdERkpkSFhDdWlLbjQ0cEcxemo5YzZqZGo1QnJybHd0dkxzZmdBUFNtSHp1a0JQbW5Ja0wxSXZCSEgyOUE?oc=5",
-      "shortUrl": "https://is.gd/9ar1UR"
+      "rssDate": "2026.12.24 10:17",
+      "timeSource": "rss",
+      "shortUrl": "https://is.gd/f3ZVcA"
     },
     {
-      "title": "연준 금리 2회 인상 베팅에도…MUFG, 美 국채 2년물 3.75%로 하락 전망｜Global Money Club",
-      "press": "중앙일보",
-      "url": "https://www.joongang.co.kr/gmc/article/25490450",
-      "timestamp": 1798059199000,
-      "date": "2026.12.24 05:53",
+      "title": "\"연준 금리 인상에 S&P500 내년 상반기 더 하락할 수도…배당주·금 등 주목\"",
+      "press": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451165",
+      "timestamp": 1798071899000,
+      "date": "2026.12.24 09:24",
       "tags": [
-        "채권·금리"
+        "채권·금리",
+        "증시"
       ],
       "tagSource": "ai",
       "coverage": 1,
       "scope": "해외",
       "outlets": [
-        "중앙일보"
+        "연합인포맥스"
       ],
-      "rssDate": "2026.12.24 05:53",
+      "rssDate": "2026.12.24 09:24",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81V01EdTZzb3B1RzlIeWM5elg1cC1mMTBBTDIxQ3UtUlVXUWlYQnR6amNzaEZybVhFaW1KcTRuUDVRdkFkZWJUMEFadzhtcG4yb0dtbElIZjhhUU0?oc=5",
-      "shortUrl": "https://is.gd/8FA8Qg"
+      "googleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wS1A0OHFDRUpQTURiOHdZYVd5RG9DUmNZaks4bGtwRUdrcmotNWd1M0VKY0Utd2pkWmxEVzBVSjV6Z0VWMTd1a2FjNkdUT09Qa0Q0VVN6TnFyRWp6UDdIR2xaTVRSOFJEYm1XbS14SkM?oc=5",
+      "shortUrl": "https://is.gd/ZNVC6w"
     },
     {
-      "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
-      "press": "라디오코리아",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xZDJhUjlhYnpnNW1KTEFtdlc5NjNuV0VvNF9RYk1pZ3F2R0ZWQnhpTGliQmRFVDBNLXpYcVNpXzVBQWo3WTZyYXYyTkZndDlBQl9rUVg4UVlnRHU5UVV3?oc=5",
-      "timestamp": 1798046465000,
-      "date": "2026.12.24 02:21",
+      "title": "월가 “S&P500 8700 간다”…지금보다 18% 뛴다고?",
+      "press": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02820806645681800&mediaCodeNo=257",
+      "timestamp": 1798069313000,
+      "date": "2026.12.24 08:41",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 1,
+      "scope": "해외",
+      "outlets": [
+        "이데일리"
+      ],
+      "rssDate": "2026.12.24 08:41",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM2FiSzdBTXdwd1FDbnpOMHM0anJydjJFMTJMWnNvSXJjU2dFN08tdTVxSUp5NkhnRk1iRjZQa3BSMDNKRzhNQ3RzcXM0aG5LWWdtb1Z2YmtBUXV6WWRpMTRZeXloMGVVVzJzRXN2Z0xWcGVzWlNMQUhXaXdyU29HZw?oc=5",
+      "shortUrl": "https://is.gd/riJiu1"
+    },
+    {
+      "title": "원·달러 환율, 1330원대 중반 등락",
+      "press": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261224_0003922518",
+      "timestamp": 1798076423000,
+      "date": "2026.12.24 10:40",
       "tags": [
         "외환"
       ],
       "tagSource": "ai",
-      "coverage": 20,
+      "coverage": 24,
       "scope": "국내",
       "outlets": [
-        "라디오코리아",
-        "자본시장뉴스",
-        "토큰포스트",
-        "베타뉴스",
-        "데일리안",
-        "산경투데이"
+        "뉴시스",
+        "중기이코노미",
+        "아주경제",
+        "Chosunbiz",
+        "뉴스투데이",
+        "이데일리"
       ],
-      "rssDate": "2026.12.24 02:21",
-      "timeSource": "rss",
-      "shortUrl": "https://is.gd/QnThHG"
+      "rssDate": "2026.12.24 10:07",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfcV91NkVhaFZTSmVfQ2xnbmhiSXQ4Wm1OeFVYbFpJQUdKZXE0a3hYOUdrQkVrYkpwZGh4UVVFUG5iWE9STTVFT2JJX09rN2F6czJ3MkxBM1J4Y013eC1SY9IBeEFVX3lxTE50VjdtaC05YXFLaHJ0cEhnNWJJM2RRTWZZNHZzd0pWSVcxM2NyOHpaX3RzOG93SlJkNDJEdTRvNTZQQW5uSjl6NGRsbTBuay1JWjRjWHI3bmVCUUIzVGZjQUI2VHd1bGZWcXJqRXRQY3o5VGdTbEJJQQ?oc=5",
+      "shortUrl": "https://is.gd/4aziSf"
     },
     {
       "title": "한국 1인당 GDP 5만달러 시대 열리나…내년 연평균 환율 1388.7원이 관건",
@@ -323,15 +321,15 @@
         "외환"
       ],
       "tagSource": "ai",
-      "coverage": 16,
+      "coverage": 14,
       "scope": "국내",
       "outlets": [
         "베타뉴스",
         "한국일보",
         "서울파이낸스",
         "부산일보",
-        "핀포인트뉴스",
-        "천지일보"
+        "천지일보",
+        "뉴데일리 경제"
       ],
       "rssDate": "2026.12.23 17:12",
       "timeSource": "meta",
@@ -339,30 +337,33 @@
       "shortUrl": "https://is.gd/m3gF4U"
     },
     {
-      "title": "전기공사업 가업상속공제 다시 길 열리나…이학영 의원 개정안 대표발의",
-      "press": "전기신문",
-      "url": "https://www.electimes.com/news/articleView.html?idxno=376558",
-      "timestamp": 1798029323000,
-      "date": "2026.12.23 21:35",
+      "title": "국제 유가 하락 속 금값 상승",
+      "press": "IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ3FmamZOQ3BscUhxYWEwX1lJbmVmZjFUVkt3ZVNSWF9mM0xhY1o4YmNka1k3OGpHR0M4VXY0bjFTQzJSZlNmSURuY3VRZnF3TUttY0pTaG5wSW05MVYyaEYwVnFGdVdJU1NfMGRqRWl2Z2RXdkY1OGhodlFFZ3lQYjBaZXREdWdaeGwwNi1Mb25EcHVxS0g5UGJMeE81QmVMQ2gycC1tZmhXNWhQV0RkSUpsY3FHUlNqR3JkNWEwb3JUcnpCWWd5a1g5dEU0QXVULUJGY3ZVeFc5azdjVGRNU2xR?oc=5",
+      "timestamp": 1798066800000,
+      "date": "2026.12.24 08:00",
       "tags": [
-        "TAX"
+        "원자재"
       ],
       "tagSource": "ai",
-      "coverage": 2,
+      "coverage": 12,
       "scope": "국내",
       "outlets": [
-        "전기신문",
-        "세정일보"
+        "IDNFinancials",
+        "초이스경제",
+        "深潮TechFlow",
+        "이코노뉴스",
+        "이투데이",
+        "톱스타뉴스"
       ],
-      "rssDate": "2026.12.23 21:35",
-      "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vMUZDdWxFdkplWlFwcTJaTTFFR19WZ1BxcVFRXzYwZnJZMkZTWElIVVdoNVJPY0RlZVpQYmV0dnljS2hLb0JHZGpYZWVRT3NFNWItdTRCUDlyLUJra1Q2ZHBHMlRSNU8zeU1qbtIBcEFVX3lxTE5pLXNwSDEtM0ZqOG1rcnpoc0lOdGxTZHYwQzctWGt3S252V0dhc1Q2ZEpTR1QzTEp0N01MRkF6SWVrbjA3b3RVVUMxT1c5UlFrVlFRbHZmWXFEYmdPS253M0MtQmVoOTF2bG5Eb1lXUE8?oc=5",
-      "shortUrl": "https://is.gd/bWZhA2"
+      "rssDate": "2026.12.24 08:00",
+      "timeSource": "rss",
+      "shortUrl": "https://is.gd/30D3y3"
     }
   ],
   "assetChecks": {
     "framework": "assets",
-    "generatedAt": "2026-12-23T21:32:33.336Z",
+    "generatedAt": "2026-12-24T01:42:23.701Z",
     "model": "gemini-3.5-flash",
     "cards": [
       {
@@ -402,16 +403,22 @@
         ],
         "news": [
           {
-            "title": "증시 약세에 美 지수 상품·‘파킹형 ETF’에 돈 몰려",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjEwRmhMMGZ2SlJNTm5QVmNzTlBCeFN6d1ZzRG5WeFNlOHNjdTJKS0ExOWVwa2lYNzVucnRrOFA4X1p0bUxBbm80RmFUM1pRbElIaEhTajh5bXl4azFkeGZ2dkdYTThydjdCLXlNVEFTdDVGcHBIcmdqejZ2NGRkMQ?oc=5",
-            "press": "조선일보",
-            "coverage": 1
+            "title": "환율, 1340원대 재진입…美 반도체주 급락에 외국인 이탈 경계",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCc1dEZXAyVTlwbWk1LW9VQlo3SHl4RC1jMm1oV0ZkdjVEdkRnck5VaGJ6amZxY1drSDZyNHpEejBzVUpRdWJ4VlRvZGFtdDZEN3J0cHZ3UEFjUQ?oc=5",
+            "press": "아주경제",
+            "coverage": 3
+          },
+          {
+            "title": "다우 5만·나스닥 2만5,000선 동반 탈환…미 11월 PCE 월간 둔화·엔비디아 반등에 코스피 외국인 순매수 이어갈까",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ybElTT093aG1uTW44clpOWmR0X3FsdGlDcllIR0oxZlhuTlFObGRiNXV5MGNBdEFFNnFmVEtlYkJXaWJkdUoxNm9JdXV1QUdFMTBOSWtLNDM3WThYbUxDVEt5TjlnU25GSy10NnlLSm95QQ?oc=5",
+            "press": "https://www.newscenterkorea.com/",
+            "coverage": 2
           }
         ],
         "level": "주목",
-        "headline": "코스피 상승·코스닥 하락 속 파킹형 ETF 자금 유입",
-        "analysis": "23일 코스피는 5,223.44(+0.97%)로 상승한 반면 코스닥은 740.53(-0.5%)으로 하락하며 혼조세를 보였습니다. 증시 변동성이 이어지는 가운데 미국 지수 상품과 파킹형 ETF 등으로 자금이 몰리는 흐름이 관측되었습니다.",
-        "watch": "12월 25일(금)과 1월 1일(금) 증시 휴장일을 앞두고 연말 거래량 변화를 점검할 필요가 있습니다.",
+        "headline": "코스피 5,223선 상승 속 코스닥 하락…미 증시 반등 호재 반영",
+        "analysis": "코스피는 5,223.44(+0.97%)로 상승한 반면 코스닥은 740.53(-0.5%)으로 하락했습니다. 간밤 미국 나스닥 2만5,000선 탈환과 11월 PCE 둔화 소식에 외국인 순매수 기대감이 고조되었으나, 환율 1,340원대 재진입 및 미 반도체 변동성에 따른 이탈 경계감도 상존합니다.",
+        "watch": "12월 25일(금) 국내 증시 휴장일을 앞두고 외국인 수급 추이와 환율 움직임을 점검할 필요가 있습니다.",
         "textBy": "ai"
       },
       {
@@ -465,22 +472,34 @@
         ],
         "news": [
           {
-            "title": "뉴욕증시, 기술주 강세에 하루 만에 반등…나스닥 1.1%↑",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13cWd6VDJEcjlqYXpFSTQtM0JuTnZuQk1SQUMtcHpVTFZybWxmeUl0R3haM0hUUWY1Z3J5UUJZZWljLWN1OXNfVjRhMmg3OWFXSzlwS0RxNWhEZXfSAWBBVV95cUxNS0JfQk9BN3E1U1pna1VMRjJoR1hBdGNDMWZyOHRUTGh1bDR2M1Rsb3dZWU9QcTk4blFnLWVPeGFBdFRBSmJQY0U0Tm5GUU4tMW5FU1RZM05oYW1RMFA0VzA?oc=5",
-            "press": "연합뉴스",
-            "coverage": 41
+            "title": "뉴욕증시, 하루 만에 반등…미중 무역휴전 연장·기술주 강세",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VTnd6RGpkMjNZbWVDRjI1MGttNDRVVnBsUEJVZnBPeU1hRlJobktLeGFIOVRiendmZFlTSnp3WEh0dVcyZjhrMGNzOEROZjJDZWxv0gFYQVVfeXFMT0RZclNzVWFSSUI1MnZNdmxJZW4wcUdUOG1VcmM4cFF3dGRoSm1mZ2luWFZsaVFSZmxsTURUb3QyQlcxVGV6cjd4Ymp1Z3VWaG05N0hnRE1yYw?oc=5",
+            "press": "SBS Biz",
+            "coverage": 48
           },
           {
-            "title": "앤트로픽, 나스닥100 편입 첫날 4% 하락…AI 사전학습에 클로드 이용 금지도 논란",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GQVRWajlOdDN2a0JITUdWTXR5TVZ3eng2S052Y0lrZzU1WEwxSW44N0JIdldPV0ZPWXRPTUFrZGx6Rm9BanZhakoyMEpPamFsSHVZSWV4QVdNM2t6aUJqZFNSMU5FeTB00gFuQVVfeXFMTl9rbjUzaUNMRFJqS2lHbWdUaWpWeTdpeVJwUEgzNUhqMDVRM1pYZlctWDdERkpkSFhDdWlLbjQ0cEcxemo5YzZqZGo1QnJybHd0dkxzZmdBUFNtSHp1a0JQbW5Ja0wxSXZCSEgyOUE?oc=5",
-            "press": "머니투데이",
-            "coverage": 2
+            "title": "뉴욕증시, 반도체 수출통제법·엔비디아 강등에 하락…나스닥 1.08%↓",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Ud1JIRGotYVBnMy1PNlYtaFh6WE5FazBQaGRNTjRHU3VJM18xaGFIYnIteEtHck92UHR6RDUwbzFzWUNJOE9KNw?oc=5",
+            "press": "씬짜오베트남",
+            "coverage": 4
+          },
+          {
+            "title": "\"연준 금리 인상에 S&P500 내년 상반기 더 하락할 수도…배당주·금 등 주목\"",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wS1A0OHFDRUpQTURiOHdZYVd5RG9DUmNZaks4bGtwRUdrcmotNWd1M0VKY0Utd2pkWmxEVzBVSjV6Z0VWMTd1a2FjNkdUT09Qa0Q0VVN6TnFyRWp6UDdIR2xaTVRSOFJEYm1XbS14SkM?oc=5",
+            "press": "연합인포맥스",
+            "coverage": 1
+          },
+          {
+            "title": "월가 “S&P500 8700 간다”…지금보다 18% 뛴다고?",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM2FiSzdBTXdwd1FDbnpOMHM0anJydjJFMTJMWnNvSXJjU2dFN08tdTVxSUp5NkhnRk1iRjZQa3BSMDNKRzhNQ3RzcXM0aG5LWWdtb1Z2YmtBUXV6WWRpMTRZeXloMGVVVzJzRXN2Z0xWcGVzWlNMQUhXaXdyU29HZw?oc=5",
+            "press": "이데일리",
+            "coverage": 1
           }
         ],
         "level": "주목",
-        "headline": "기술주 강세에 나스닥 1.14% 반등 및 조기 폐장 대기",
-        "analysis": "간밤 뉴욕증시는 기술주 상승에 힘입어 나스닥이 25,028.96(+1.14%), S&P 500이 7,378.44(+0.82%), 필라델피아 반도체 지수가 9,831.27(+1.75%) 오르며 반등했습니다. 한편 나스닥100에 편입된 앤트로픽은 클로드 이용 금지 논란 속에 편입 첫날 4% 하락했습니다.",
-        "watch": "12월 24일(목) 미국 증시 조기 폐장과 12월 25일(금) 휴장에 따른 연휴 전 변동성을 점검할 필요가 있습니다.",
+        "headline": "미중 무역휴전 연장 속 나스닥 2만5천선 탈환…주요 지수 반등",
+        "analysis": "간밤 미국 증시는 미중 무역휴전 연장과 기술주 강세에 힘입어 S&P 500이 7,378.44(+0.82%), 나스닥이 25,028.96(+1.14%)으로 반등했습니다. 필라델피아 반도체 지수도 9,831.27(+1.75%) 올랐으나, 반도체 수출 통제 이슈 및 연준의 금리 인상 경고에 따른 하방 압력도 언급되고 있습니다.",
+        "watch": "12월 24일(목) 조기 폐장과 12월 25일(금) 휴장일을 앞두고 기술주 반등세의 지속성을 관찰할 필요가 있습니다.",
         "textBy": "ai"
       },
       {
@@ -491,7 +510,7 @@
             "key": "US10Y",
             "name": "미 10년물 금리",
             "priceStr": "5.03",
-            "changePct": 0.36,
+            "changePct": 0.34,
             "unit": "%",
             "chgStr": "+2bp"
           },
@@ -499,9 +518,9 @@
             "key": "US5Y",
             "name": "미 5년물 금리",
             "priceStr": "4.87",
-            "changePct": 0.31,
+            "changePct": 0.33,
             "unit": "%",
-            "chgStr": "+1bp"
+            "chgStr": "+2bp"
           }
         ],
         "events": [],
@@ -510,25 +529,25 @@
             "title": "한국 1인당 GDP 5만달러 시대 열리나…내년 연평균 환율 1388.7원이 관건",
             "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtM1JNSmx3c0VMMGNxQ1ZaaFRlY3dCLTZpNUJmT0hfb3JxXzdBN2dueDJfZlpaUE1RZWpBUFpUQlloMDcwYl9JWDh4TkhSLXdLNVFuYjNBUklpc3ZhM0dMSjBHTkU?oc=5",
             "press": "베타뉴스",
-            "coverage": 16
+            "coverage": 14
           },
           {
             "title": "미국 11월 PCE 물가 3.8%·근원 3.4% 상승…연준, 내년 추가 금리 인상 시사",
             "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15aUFVMUZLOEdiM2E4d3pMWTVoS0VfbndGLUpETDNhZmtoM0NhY2xTbUU4NGZRWVBzd21oamNJMFJldFUwVzd2MVdSVUkyUnBXeTZTVTBrTEp6eUJodmJ2OTFoOWxWU0d4RDhSRUJn?oc=5",
             "press": "아시아투데이",
-            "coverage": 11
+            "coverage": 6
           },
           {
-            "title": "연준 금리 2회 인상 베팅에도…MUFG, 美 국채 2년물 3.75%로 하락 전망｜Global Money Club",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81V01EdTZzb3B1RzlIeWM5elg1cC1mMTBBTDIxQ3UtUlVXUWlYQnR6amNzaEZybVhFaW1KcTRuUDVRdkFkZWJUMEFadzhtcG4yb0dtbElIZjhhUU0?oc=5",
-            "press": "중앙일보",
+            "title": "\"연준 금리 인상에 S&P500 내년 상반기 더 하락할 수도…배당주·금 등 주목\"",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wS1A0OHFDRUpQTURiOHdZYVd5RG9DUmNZaks4bGtwRUdrcmotNWd1M0VKY0Utd2pkWmxEVzBVSjV6Z0VWMTd1a2FjNkdUT09Qa0Q0VVN6TnFyRWp6UDdIR2xaTVRSOFJEYm1XbS14SkM?oc=5",
+            "press": "연합인포맥스",
             "coverage": 1
           }
         ],
         "level": "주목",
-        "headline": "미국 PCE 상승에 10년물 국채 금리 5.03%로 상승",
-        "analysis": "미국 11월 PCE 물가가 3.8%, 근원 PCE가 3.4% 상승하며 연준의 추가 금리 인상 가능성이 제기되자 미 국채 10년물 금리는 5.03%(+2bp), 5년물은 4.87%(+1bp)로 올랐습니다. 물가 지표 발표 후 연준의 금리 인상 베팅과 채권 금리 하락 전망이 팽팽히 맞서고 있습니다.",
-        "watch": "연준의 추가 금리 인상 가능성과 미 국채 금리의 상방 압력 지속 여부를 관찰할 필요가 있습니다.",
+        "headline": "미 10년물 금리 5.03% 상승…11월 PCE 3.8% 발표 영향",
+        "analysis": "미 10년물 국채 금리는 5.03%(+2bp), 5년물 금리는 4.87%(+2bp)로 상승했습니다. 미국 11월 PCE 물가가 3.8%, 근원 PCE가 3.4% 상승한 것으로 집계되며 연준이 내년 추가 금리 인상을 시사한 점이 채권 금리 상승 원인으로 작용했습니다.",
+        "watch": "연준의 내년 추가 금리 인상 기조와 물가 지표에 따른 채권 금리 상방 압력을 주시해야 합니다.",
         "textBy": "ai"
       },
       {
@@ -538,38 +557,38 @@
           {
             "key": "USDKRW",
             "name": "원/달러 환율",
-            "priceStr": "1,337.23",
-            "changePct": 0.43,
+            "priceStr": "1,335.63",
+            "changePct": -0.05,
             "unit": ""
           },
           {
             "key": "DXY",
             "name": "달러인덱스",
-            "priceStr": "106.34",
-            "changePct": 0.17,
+            "priceStr": "106.33",
+            "changePct": 0.21,
             "unit": ""
           },
           {
             "key": "USDJPY",
             "name": "엔/달러",
             "priceStr": "161.80",
-            "changePct": 0.07,
+            "changePct": 0.12,
             "unit": "엔"
           }
         ],
         "events": [],
         "news": [
           {
-            "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xZDJhUjlhYnpnNW1KTEFtdlc5NjNuV0VvNF9RYk1pZ3F2R0ZWQnhpTGliQmRFVDBNLXpYcVNpXzVBQWo3WTZyYXYyTkZndDlBQl9rUVg4UVlnRHU5UVV3?oc=5",
-            "press": "라디오코리아",
-            "coverage": 20
+            "title": "원·달러 환율, 1330원대 중반 등락",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfcV91NkVhaFZTSmVfQ2xnbmhiSXQ4Wm1OeFVYbFpJQUdKZXE0a3hYOUdrQkVrYkpwZGh4UVVFUG5iWE9STTVFT2JJX09rN2F6czJ3MkxBM1J4Y013eC1SY9IBeEFVX3lxTE50VjdtaC05YXFLaHJ0cEhnNWJJM2RRTWZZNHZzd0pWSVcxM2NyOHpaX3RzOG93SlJkNDJEdTRvNTZQQW5uSjl6NGRsbTBuay1JWjRjWHI3bmVCUUIzVGZjQUI2VHd1bGZWcXJqRXRQY3o5VGdTbEJJQQ?oc=5",
+            "press": "뉴시스",
+            "coverage": 24
           }
         ],
         "level": "주목",
-        "headline": "달러인덱스 106.34 상승에 원/달러 1,337.23원 상승",
-        "analysis": "미국 국채 금리 상승 영향으로 달러인덱스가 106.34(+0.17%)로 올랐으며, 원/달러 환율도 1,337.23(+0.43%)으로 동반 상승했습니다. 엔/달러 환율 역시 161.80엔(+0.07%)을 기록하며 강달러 흐름이 외환 시장 전반에 반영되었습니다.",
-        "watch": "글로벌 강달러 기조 속에서 원/달러 환율의 1,330원대 안착 여부를 점검할 필요가 있습니다.",
+        "headline": "원/달러 1,335.63원 소폭 하락…달러인덱스 106.33 상승",
+        "analysis": "원/달러 환율은 1,335.63원(-0.05%)으로 1,330원대 중반에서 등락하며 소폭 하락했습니다. 그러나 달러인덱스가 106.33(+0.21%)으로 오르고 엔/달러 환율이 161.80엔(+0.12%)을 기록하는 등 글로벌 달러 강세 흐름은 이어지고 있습니다.",
+        "watch": "달러인덱스 상승 속 원/달러 환율의 1,330원대 중반 등락 지속 여부를 관찰할 필요가 있습니다.",
         "textBy": "ai"
       },
       {
@@ -579,31 +598,31 @@
           {
             "key": "GOLD",
             "name": "금",
-            "priceStr": "3,637.3",
-            "changePct": 0.83,
+            "priceStr": "3,624.9",
+            "changePct": 0.17,
             "unit": "달러"
           },
           {
             "key": "WTI",
             "name": "WTI 유가",
-            "priceStr": "81.27",
-            "changePct": -3.64,
+            "priceStr": "81.22",
+            "changePct": -0.09,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [
           {
-            "title": "국제 금값 4거래일째 하락…3600달러선 턱걸이",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kblR4NEcwVG9fc0t1YldFTGxTRVk0U3Y1VGlrQW0zaHFrMlFEWnMtb2tmQWRLRTN2bWk4b0l6dk95bUtXMjVvckg3YXpZeDc5ZzRGOXpWOUdGMDlKdWpiNEJmRk0yREXSAWdBVV95cUxOZG5UeDRHMFRvX3NLdWJXRUxsU0VZNFN2NVRpa0FtM2hxazJRRFpzLW9rZkFkS0Uzdm1pOG9JenZPeW1LVzI1b3JIN2F6WXg3OWc0Rjl6VjlHRjA5SnVqYjRCZkZNMkRF?oc=5",
-            "press": "국민기자뉴스",
-            "coverage": 6
+            "title": "국제 유가 하락 속 금값 상승",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ3FmamZOQ3BscUhxYWEwX1lJbmVmZjFUVkt3ZVNSWF9mM0xhY1o4YmNka1k3OGpHR0M4VXY0bjFTQzJSZlNmSURuY3VRZnF3TUttY0pTaG5wSW05MVYyaEYwVnFGdVdJU1NfMGRqRWl2Z2RXdkY1OGhodlFFZ3lQYjBaZXREdWdaeGwwNi1Mb25EcHVxS0g5UGJMeE81QmVMQ2gycC1tZmhXNWhQV0RkSUpsY3FHUlNqR3JkNWEwb3JUcnpCWWd5a1g5dEU0QXVULUJGY3ZVeFc5azdjVGRNU2xR?oc=5",
+            "press": "IDNFinancials",
+            "coverage": 12
           }
         ],
-        "level": "변동 큼",
-        "headline": "WTI 유가 3.64% 급락 및 금 시세 3,637달러선 형성",
-        "analysis": "WTI 유가는 81.27달러(-3.64%)로 큰 폭의 하락세를 나타낸 반면, 금 시세는 3,637.3달러(+0.83%)를 기록했습니다. 미 금리 상승과 강달러 환경 속에서 에너지 자원과 귀금속 간 가격 향방이 갈리는 모습입니다.",
-        "watch": "국제 유가의 추가 하락 여부와 달러 강세에 따른 금 가격 변동성을 관찰할 필요가 있습니다.",
+        "level": "주목",
+        "headline": "금 3,624.9달러 상승·유가 81.22달러 하락으로 엇갈림",
+        "analysis": "금 시세는 3,624.9달러(+0.17%)로 상승한 반면, WTI 유가는 81.22달러(-0.09%)로 하락했습니다. 연준의 금리 인상 가능성 등 통화정책 불확실성 속에서 안전자산 선호와 에너지가격 조정이 엇갈린 흐름을 보였습니다.",
+        "watch": "금값의 3,600달러선 안착 여부와 국제 유가의 하락세 지속 여부를 점검할 필요가 있습니다.",
         "textBy": "ai"
       },
       {
@@ -613,17 +632,17 @@
           {
             "key": "BTC",
             "name": "비트코인",
-            "priceStr": "46,914",
-            "changePct": -2.23,
+            "priceStr": "47,058",
+            "changePct": -1.93,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [],
         "level": "평이",
-        "headline": "뚜렷한 신호 없음",
-        "analysis": "비트코인은 46,914달러(-2.23%)로 약세를 보였으나 시장 내 뚜렷한 주요 뉴스나 이벤트는 부재했습니다.",
-        "watch": "연말 글로벌 위험자산 선호 심리 변화가 암호화폐 시장에 미치는 영향을 점검할 필요가 있습니다.",
+        "headline": "비트코인 47,058달러 기록하며 1.93% 하락",
+        "analysis": "비트코인 시세는 47,058달러(-1.93%)를 기록하며 약세를 나타냈습니다.",
+        "watch": "가상자산 시장의 추가 변동성 유입 여부를 살펴볼 필요가 있습니다.",
         "textBy": "ai"
       }
     ],
@@ -632,7 +651,7 @@
         "title": "전기공사업 가업상속공제 다시 길 열리나…이학영 의원 개정안 대표발의",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vMUZDdWxFdkplWlFwcTJaTTFFR19WZ1BxcVFRXzYwZnJZMkZTWElIVVdoNVJPY0RlZVpQYmV0dnljS2hLb0JHZGpYZWVRT3NFNWItdTRCUDlyLUJra1Q2ZHBHMlRSNU8zeU1qbtIBcEFVX3lxTE5pLXNwSDEtM0ZqOG1rcnpoc0lOdGxTZHYwQzctWGt3S252V0dhc1Q2ZEpTR1QzTEp0N01MRkF6SWVrbjA3b3RVVUMxT1c5UlFrVlFRbHZmWXFEYmdPS253M0MtQmVoOTF2bG5Eb1lXUE8?oc=5",
         "press": "전기신문",
-        "coverage": 2
+        "coverage": 4
       }
     ]
   }
