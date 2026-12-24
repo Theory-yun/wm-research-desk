@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-24T02:26:26.786Z",
+  "updatedAt": "2026-12-24T15:53:45.677Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -168,6 +168,19 @@
       "ts": 1797841186000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84cG1rX1JZYWNvSnVpaGdSZ0lKZUJZUjZFR1lmdjl0VHQwLVFQVTJRbFE0OGxlbHZtaDg4VjhYcWNzNDREWVNCdUZ1dTN1aWROZEEzWkZjdkZMSklnVFFrRmxMaHVIdTBZTUpEVllPcVVqZw?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "SC제일은행 “내년 글로벌 증시 상승 지속…미국·아시아 주식 비중확대”",
+      "desc": "내년 글로벌 증시 상승 전망과 미국 및 아시아 주식 비중 확대 전략을 담고 있습니다.",
+      "org": "에너지경제신문",
+      "date": "2026.12.21",
+      "ts": 1797832044000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJcjY1WmpETTZ5c1J5M0lla1d4aWZjUGNMXzJEV1BQNWt2Ry15a2Fwb2duUW1NUU5oN2xGX1kxa2hqTTJGdlU5QXRMSmlKWnVuOWpUVThTc0ZrWXc?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -885,19 +898,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fSkFFTEg4WlZpaDRvOXhfdHlyMzlDZ19kalo5OWIxdG1WcEp0cGdtYVgyYWdaV2ZjVlNBVmlVMzBKR04tUUEwVUJ1elNxajdUYUVTMFFiMmJBRnh1MEtCQ2Q5TDFDRHZHbTRRR056UEdvVms?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.1-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "대체투자·사모시장",
-      "title": "누빈운용 “내년 부동산 투자 적기…AI 2차 수혜 분야 주목”",
-      "desc": "누빈운용이 내년 부동산 투자가 적기이며 AI 2차 수혜 분야에 주목해야 한다고 밝혔습니다.",
-      "org": "한국경제",
-      "date": "2026.12.10",
-      "ts": 1796882608000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45ZGpsRXQ4bVV5UVRHLXBEQ3k2TWZjZjJGVWs5M1VvZ25oVTBWbmdhMDFmNklGQnU2b0Y3RTNTbWFkVnozUURmTE5qOUtxaEphaUpMUlotMUlhUQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
 }

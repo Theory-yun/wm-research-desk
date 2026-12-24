@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:26:19.896Z",
+  "updatedAt": "2026-12-24T15:53:32.088Z",
   "top10": [
     {
       "code": "005930",
@@ -237,6 +237,19 @@
       "title": "현대차 잠정실적 발표",
       "meeting": "영업(잠정)실적(공정공시)",
       "timeKst": "12/01 공시"
+    },
+    {
+      "kind": "earnings_kr",
+      "company": "KB금융",
+      "stockCode": "105560",
+      "rceptNo": "20261224800215",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800215",
+      "auto": "dart",
+      "id": "2027-01-06|earnings_kr|105560|ir",
+      "date": "2027-01-06",
+      "title": "KB금융 기업설명회(IR)",
+      "meeting": "기업설명회(IR)개최(안내공시) (공시일 2026-12-24)",
+      "timeKst": "01/06 (공시 기준)"
     }
   ]
 }
