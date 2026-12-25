@@ -1,7 +1,7 @@
 {
   "edition": "MORNING",
-  "generatedAt": "2026-12-24T21:32:49.439Z",
-  "generatedAtKST": "2026.12.25 06:32",
+  "generatedAt": "2026-12-25T01:33:54.196Z",
+  "generatedAtKST": "2026.12.25 10:33",
   "sourceStatus": {
     "market": "ok",
     "news": "ok",
@@ -19,7 +19,7 @@
       "asOfLocal": "국내 정규장 기준",
       "asOfKst": "한국 정규장 12.24 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-24T21:30:30.196Z"
+      "updatedAt": "2026-12-25T01:31:48.930Z"
     },
     {
       "key": "KOSDAQ",
@@ -31,7 +31,7 @@
       "asOfLocal": "국내 정규장 기준",
       "asOfKst": "한국 정규장 12.24 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-24T21:30:30.196Z"
+      "updatedAt": "2026-12-25T01:31:48.930Z"
     },
     {
       "key": "SP500",
@@ -43,7 +43,7 @@
       "asOfLocal": "현지 12.24 16:00 마감",
       "asOfKst": "한국 12.25 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-24T21:30:30.196Z"
+      "updatedAt": "2026-12-25T01:31:48.930Z"
     },
     {
       "key": "NASDAQ",
@@ -55,7 +55,7 @@
       "asOfLocal": "현지 12.24 16:00 마감",
       "asOfKst": "한국 12.25 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-24T21:30:30.196Z"
+      "updatedAt": "2026-12-25T01:31:48.930Z"
     },
     {
       "key": "SOX",
@@ -67,19 +67,19 @@
       "asOfLocal": "현지 12.24 16:00 마감",
       "asOfKst": "한국 12.25 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-24T21:30:30.196Z"
+      "updatedAt": "2026-12-25T01:31:48.930Z"
     },
     {
       "key": "USDKRW",
       "name": "원/달러 환율",
       "group": "fx",
-      "priceStr": "1,333.09",
-      "diffStr": "▼ -3.24",
+      "priceStr": "1,333.05",
+      "diffStr": "▼ -3.20",
       "changePct": -0.24,
       "asOfLocal": "집계 기준 확인 중",
       "asOfKst": "집계 기준 확인 중",
       "stale": false,
-      "updatedAt": "2026-12-24T21:30:30.196Z"
+      "updatedAt": "2026-12-25T01:31:48.930Z"
     }
   ],
   "extraMarket": [
@@ -116,9 +116,9 @@
       "key": "USDJPY",
       "name": "엔/달러",
       "unit": "엔",
-      "priceStr": "161.93",
-      "changePct": 0.2,
-      "diff": 0.323,
+      "priceStr": "161.90",
+      "changePct": 0.06,
+      "diff": 0.094,
       "stale": false
     },
     {
@@ -143,82 +143,129 @@
       "key": "BTC",
       "name": "비트코인",
       "unit": "달러",
-      "priceStr": "48,465",
-      "changePct": 3.12,
-      "diff": 1466.6,
+      "priceStr": "49,334",
+      "changePct": 4.97,
+      "diff": 2334.8,
       "stale": false
     }
   ],
   "issues": [
     {
       "cat": "증시",
-      "tag": "S&P500 7,430.93(▲0.71%) · 나스닥 25,187.15(▲0.63%)",
-      "title": "뉴욕증시, 산타 랠리 기대감 속 상승 마감",
-      "desc": "간밤 뉴욕증시는 산타 랠리에 대한 기대감이 유입되며 S&P 500과 나스닥이 각각 0.71%, 0.63% 상승 마감했습니다. 다만 필라델피아 반도체 지수는 9,743.25로 0.9% 하락하며 종목별 온도 차를 보였습니다."
+      "tag": "S&P500 +0.71% · 나스닥 +0.63%",
+      "title": "산타랠리 기대감 속 뉴욕증시 일제히 상승",
+      "desc": "뉴욕증시는 산타랠리 기대감이 유입되며 S&P 500과 나스닥이 동반 상승 마감했습니다. 빅테크의 AI 투자 확대 전망과 함께 주요 지수가 견조한 흐름을 보였으나, 필라델피아 반도체 지수는 0.9% 하락하며 혼조세를 나타냈습니다."
     },
     {
-      "cat": "환율",
-      "tag": "원/달러 환율 1,333.09원(▼-0.24%)",
+      "cat": "외환",
+      "tag": "원/달러 환율 1,333.05원",
       "title": "위험선호 심리 회복에 원·달러 환율 하락",
-      "desc": "위험선호 심리가 회복되면서 직전 한국 정규장 기준 코스피는 5,246.43으로 0.44% 상승했고, 원/달러 환율은 3.24원 내린 1,333.09원을 기록했습니다. 달러인덱스도 106.06으로 0.29% 약세를 보였습니다."
+      "desc": "글로벌 위험선호 심리가 회복되면서 원/달러 환율은 직전 거래일 대비 3.20원 내린 1,333.05원을 기록했습니다. 달러인덱스도 106.06으로 하락세를 보이며 환율 하향 안정화에 힘을 보탰습니다."
     },
     {
-      "cat": "채권·금리",
-      "tag": "미 10년물 5.03% · 미 5년물 4.86%",
-      "title": "미 국채 금리 5%대 유지 속 금과 비트코인 반등",
-      "desc": "미 10년물 국채 금리가 5.03%로 보합세를 유지한 가운데, 달러 약세와 맞물려 금은 3,646.7달러로 0.78% 상승했습니다. 비트코인 역시 48,465달러를 기록하며 3.12% 올랐습니다."
+      "cat": "대체투자",
+      "tag": "비트코인 49,334달러 · 금 3,646.7달러",
+      "title": "비트코인 강세 전환 및 금값 상승 흐름",
+      "desc": "비트코인이 4.97% 급등하며 4만 9천 달러선을 공략했고, 금 가격도 0.78% 상승하며 3,646.7달러를 기록했습니다. 위험자산과 안전자산이 동반 반등하는 흐름 속에서 대체투자 자산들의 변동성이 주목받고 있습니다."
     }
   ],
-  "talkingPoint": "간밤 미국 증시는 산타 랠리 기대감에 힘입어 S&P 500이 7,430.93으로 0.71%, 나스닥이 25,187.15로 0.63% 동반 상승했습니다. 국내 코스피는 직전 거래일 5,246.43으로 마감되었고 코스닥은 737.23을 기록했으며, 원/달러 환율은 위험선호 심리 회복으로 3.24원 내린 1,333.09원으로 집계되었습니다.\n\n글로벌 시장에서는 미 국채 10년물 금리가 5.03%로 5%대 흐름을 지속하는 동안 달러인덱스가 106.06으로 0.29% 하락하며 원자재 및 대체자산으로 자금이 유입되었습니다. 달러 약세의 영향으로 금은 3,646.7달러로 0.78% 반등했고 WTI 유가는 80.93달러로 소폭 내렸으며, 비트코인은 48,465달러로 3.12% 상승하며 위험자산 전반의 온기를 반영했습니다. 필라델피아 반도체 지수가 0.9% 하락한 점은 업종별 수급 흐름을 살펴볼 대목입니다.\n\n오늘은 12월 25일 금요일로 국내 증시와 미국 증시 모두 휴장일을 맞이합니다. 다가오는 일정으로는 12월 31일 목요일 국내 증시 연말 휴장과 1월 1일 금요일 국내외 휴장일이 예정되어 있습니다. 연말 휴장일을 앞두고 거래량이 제한되는 시기인 만큼, 글로벌 금리와 환율 변동성이 자산 가격에 미치는 영향을 차분히 관찰할 시점입니다.",
+  "talkingPoint": "미국 증시는 산타랠리 기대감에 힘입어 S&P 500이 7,430.93으로 0.71%, 나스닥이 25,187.15로 0.63% 동반 상승 마감했습니다. 반면 필라델피아 반도체 지수는 9,743.25로 0.9% 하락하며 숨 고르기를 보였고, 원/달러 환율은 위험선호 심리 유입으로 1,333.05원까지 하락했습니다. 국내 증시는 전일 코스피가 5,246.43, 코스닥이 737.23으로 마감된 상태입니다.\n\n글로벌 시장에서는 빅테크의 AI 관련 투자와 자사주 매입 기대감이 증시 상방 압력으로 작용한 반면, 미 10년물 금리는 5.03%로 보합세를 유지했습니다. 달러인덱스가 106.06으로 약세를 보인 가운데 원/달러 환율은 1,330원대 중반으로 내려왔습니다. 비트코인은 49,334달러로 4.97% 급등했고, 금은 3,646.7달러로 상승하며 대체투자 자산으로의 수급 유입이 관찰되었습니다.\n\n오늘은 12월 25일 금요일로 국내와 미국 증시 모두 휴장일을 맞이합니다. 다가오는 일정으로는 12월 31일 국내 증시 연말 휴장이 예정되어 있습니다. 휴장 기간 동안 글로벌 매크로 지표의 변화와 연말 수급 동향을 차분히 점검하는 시기로 삼는 것이 적절합니다.",
   "topNews": [
     {
-      "title": "뉴욕증시, 산타 랠리 기대에 상승 마감⋯나스닥 0.6%↑",
-      "press": "이투데이",
-      "url": "https://www.etoday.co.kr/news/view/2665333",
-      "timestamp": 1798146660000,
-      "date": "2026.12.25 06:11",
+      "title": "‘산타랠리 기대감’ 뉴욕증시, 일제히 상승…엔트로픽 종가 사상 최대 [투자360]",
+      "press": "헤럴드경제",
+      "url": "https://biz.heraldcorp.com/article/10980199",
+      "timestamp": 1798154279000,
+      "date": "2026.12.25 08:17",
       "tags": [
         "증시"
       ],
       "tagSource": "ai",
-      "coverage": 41,
+      "coverage": 43,
       "scope": "해외",
       "outlets": [
-        "이투데이",
-        "국민일보",
+        "헤럴드경제",
+        "공감신문",
+        "월요신문",
         "스페셜타임스",
         "KBS 뉴스",
-        "연합뉴스",
-        "동아일보"
+        "연합뉴스"
       ],
-      "rssDate": "2026.12.25 06:11",
+      "rssDate": "2026.12.25 08:17",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JNmlTNmh2VkhnZkQySEZNdWpLMHNiOFI1OERNR0xsVko2QXpmY1I4cHU0OFROZlcwUWMtMk9EaTh3dnhJYVlmbG9xZGs1NXpGRW9UcA?oc=5",
-      "shortUrl": "https://is.gd/CiewB2"
+      "googleUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyYlMyQ2FQNW1XMEc0SEJlR2lNbXJGMDNyY3U5NDdaRlZYMm84STItaWxMWk5NOEFLLTRRSVplTEh5M09hOWxNcHF1ay1MY29KZHVaWU93?oc=5",
+      "shortUrl": "https://is.gd/nqW1Ru"
     },
     {
-      "title": "12월 25일 금시세는 24일 기준…2027년 전망",
-      "press": "제주교통복지신문",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05WmE5c0hTUGtaZkMySmZXWjNxSVJKd1lnSm5oSnhtMXgzcHVRTlJydk9yeDdIRUFiSm5WR2J5cDBEUFVFaktGaGRZSk5xaXpmSm9WQ25vS3pBWWhXYXl0Yw?oc=5",
-      "timestamp": 1798125295000,
-      "date": "2026.12.25 00:14",
+      "title": "오늘 금(금값, 금시세) 12월 25일 성탄절 순금 18K 등 얼마?",
+      "press": "CBC뉴스",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639189",
+      "timestamp": 1798161439000,
+      "date": "2026.12.25 10:17",
       "tags": [
         "원자재"
       ],
       "tagSource": "ai",
-      "coverage": 8,
+      "coverage": 11,
       "scope": "해외",
       "outlets": [
+        "CBC뉴스",
+        "금강일보",
         "제주교통복지신문",
         "국제뉴스",
-        "금강일보",
         "IDNFinancials",
-        "초이스경제",
-        "이투데이"
+        "초이스경제"
       ],
-      "rssDate": "2026.12.25 00:14",
-      "timeSource": "rss",
-      "shortUrl": "https://is.gd/m5Ianu"
+      "rssDate": "2026.12.25 10:17",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91UTFndzVXamVpOEFDUDhfUnc4dGJRRm9wb2VNYzlMdFVVTEw3elpabUpRZXItNmxaYkF4M3RnY3ctc1lYRjlGaVd2SWhXMVg0WFVyV2x3QVVJYm5hbC1OVUlXcGJ1dWxH?oc=5",
+      "shortUrl": "https://is.gd/UTqppt"
+    },
+    {
+      "title": "빅테크가 AI에 쓴 돈, 공급업체 자사주로…S&P500 매입액 1600조원 전망",
+      "press": "중앙일보",
+      "url": "https://www.joongang.co.kr/article/25490779",
+      "timestamp": 1798161016000,
+      "date": "2026.12.25 10:10",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 4,
+      "scope": "해외",
+      "outlets": [
+        "중앙일보",
+        "Chosunbiz",
+        "매일경제TV",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.25 10:10",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUZTZCT2pxb1huYnVSNEhHaGNtYVJVc0JkcGtCNTU3OXBGSWFZQTg3c3dNQ09uQVg3a1JDR0haU1UyNUg4My1EOWxpRGwzODhORHh6UGhn?oc=5",
+      "shortUrl": "https://is.gd/3XIWoM"
+    },
+    {
+      "title": "올해 달러 7.9% 올라…4년만 최대 상승률 눈앞",
+      "press": "아시아투데이",
+      "url": "http://www.asiatoday.co.kr/kn/view.php?key=20261225010010331",
+      "timestamp": 1798160444000,
+      "date": "2026.12.25 10:00",
+      "tags": [
+        "외환",
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "해외",
+      "outlets": [
+        "아시아투데이",
+        "연합뉴스",
+        "한국정경신문"
+      ],
+      "rssDate": "2026.12.25 10:00",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aQ2szMUM1WmVIUlI4RjdVWHRXRXpCNWxFZUhmQUo3cGg5V2VzLXNjYWpBTExFWUlKVHRBMFp3dm43WVpSNDJvWnJxNmxmaW9zZmtid2JKMFQyaWJvQ19hZncybTg2cndGTHlVRQ?oc=5",
+      "shortUrl": "https://is.gd/Z6i17k"
     },
     {
       "title": "비트코인(BTC) 올해 45% 하락·금 16% 내려…S&P500 홀로 6.9% 올랐다",
@@ -228,15 +275,14 @@
       "date": "2026.12.25 05:26",
       "tags": [
         "대체투자",
-        "원자재"
+        "증시"
       ],
       "tagSource": "ai",
-      "coverage": 3,
+      "coverage": 2,
       "scope": "해외",
       "outlets": [
         "제민일보",
-        "블록미디어",
-        "엠에스투데이"
+        "블록미디어"
       ],
       "rssDate": "2026.12.25 05:26",
       "timeSource": "meta",
@@ -245,36 +291,35 @@
     },
     {
       "title": "트럼프 \"美 최대 문제는 중국이 아니라 연준\"",
-      "press": "연합뉴스 한민족센터",
-      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1459097",
-      "timestamp": 1798115580000,
+      "press": "연합뉴스TV",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224213320yCr",
+      "timestamp": 1798115602000,
       "date": "2026.12.24 21:33",
       "tags": [
         "매크로",
         "채권·금리"
       ],
       "tagSource": "ai",
-      "coverage": 3,
+      "coverage": 2,
       "scope": "해외",
       "outlets": [
-        "연합뉴스 한민족센터",
-        "연합인포맥스",
-        "CEO Economy"
+        "연합뉴스TV",
+        "연합인포맥스"
       ],
       "rssDate": "2026.12.24 21:33",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TWlE1c002UmFYa25yWVlMZTlmX1Z6d0hBSVc4TlJlcmo1YzFsU05iZndxaldhNmdpLUphNGZBdUVPX1lYOVYzelMzTTNqazA3b2FNZEM1cUk3T2xvdEFQcndzZGFSN0w4bVVjRjJ6OXE4Z01y?oc=5",
-      "shortUrl": "https://tinyurl.com/2d66txjz"
+      "googleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdkF0R1IwclNkclFCVlBqSG1RWjhiLWVxVjgwY0FaSFBSWFZkcnFlX2RkbHJ3b2Etd3Vndm84TzNUWHduNHBwRmV6eS1JR1ZTcXlVOHJSN1BYUThqLXAxeGlwYVlsRDA?oc=5",
+      "shortUrl": "https://is.gd/gFQN6f"
     },
     {
-      "title": "[뉴욕 금·채권·달러] 미 국채금리 5%대 유지…달러 약세에 금 반등",
+      "title": "비트코인 5만달러 공략, 산타 랠리 기대감 고조(종합)",
       "press": "블록미디어",
-      "url": "https://www.blockmedia.co.kr/archives/1183559",
-      "timestamp": 1798139396000,
-      "date": "2026.12.25 04:09",
+      "url": "https://www.blockmedia.co.kr/archives/1183647",
+      "timestamp": 1798161165000,
+      "date": "2026.12.25 10:12",
       "tags": [
-        "채권·금리",
-        "원자재"
+        "대체투자",
+        "증시"
       ],
       "tagSource": "ai",
       "coverage": 1,
@@ -282,88 +327,36 @@
       "outlets": [
         "블록미디어"
       ],
-      "rssDate": "2026.12.25 04:09",
+      "rssDate": "2026.12.25 10:12",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VdWxzVGtVTmRDaGI0NVVILXRrdE04ZkhkYjNtSm9TWnpuODhrMldrNlR5Z1NKRk5rclZZcDV5aUZZbzAyV0tYeklGbmktcUxkWnRaamE2Qjg?oc=5",
-      "shortUrl": "https://is.gd/I9ZjuM"
+      "googleUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HSWlTNGtteUZMN0gxNFJ6ZUFJZG94aWxaUENoQlN2R2VrWFRXY1J5cVF5c0xPZWdCcU9sc2xGSVJ4RU10elpIN2JlcUtpWE1TaGlHcUtQaU8?oc=5",
+      "shortUrl": "https://is.gd/P5Qa3s"
     },
     {
-      "title": "원·달러 환율, 위험선호 심리 회복에 1,330원대 중반 하락...3.5원↓",
-      "press": "베타뉴스",
-      "url": "https://www.betanews.net/article/view/beta202612240153",
-      "timestamp": 1798108072000,
-      "date": "2026.12.24 19:27",
+      "title": "SK하이닉스 미국 ADR 124.43달러 마감…HBM 호황에도 나스닥서 2.40% 하락",
+      "press": "제민일보",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=855068",
+      "timestamp": 1798155595000,
+      "date": "2026.12.25 08:39",
       "tags": [
-        "외환"
+        "증시"
       ],
       "tagSource": "ai",
-      "coverage": 16,
-      "scope": "국내",
+      "coverage": 1,
+      "scope": "해외",
       "outlets": [
-        "베타뉴스",
-        "직썰",
-        "연합뉴스",
-        "조세일보",
-        "뉴시스",
-        "m.ajuabc.co.kr"
+        "제민일보"
       ],
-      "rssDate": "2026.12.24 19:27",
+      "rssDate": "2026.12.25 08:39",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1eHJWY0x1Ym1NVkNBTzRGd1NaTjlZdUplTHNad1pKaEVZMXFta0QzVjRiRUNUU2daR1cwQnhjclRWTkV4NlpZU0tCVjc0OWZWWUJpUC1zdzI5OXU0TEJ5NmNYdDU?oc=5",
-      "shortUrl": "https://is.gd/RtoyCF"
-    },
-    {
-      "title": "코스피, 미·중 무역휴전 연장에 0.44% 상승…환율은 3.5원 내린 1천335.4원",
-      "press": "청년일보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HU0gtRmVqU1h1ZVUweWxYVVFfcTVMQXYybTE2bVVfOHhwczlwYm0wNFlGbGkyWHpnWlNkZ1ZQS3VSUU1COTF0MDRmLUs4eE84djNOMHJYd21La1NqbjNwNEhHMVd5Z00?oc=5",
-      "timestamp": 1798099051000,
-      "date": "2026.12.24 16:57",
-      "tags": [
-        "증시",
-        "외환"
-      ],
-      "tagSource": "ai",
-      "coverage": 5,
-      "scope": "국내",
-      "outlets": [
-        "토큰포스트",
-        "청년일보",
-        "산경투데이",
-        "뉴시스",
-        "연합뉴스"
-      ],
-      "rssDate": "2026.12.24 16:57",
-      "timeSource": "rss",
-      "shortUrl": "https://is.gd/n27k8w"
-    },
-    {
-      "title": "가업상속공제서 밀려난 전기공사업, 부활 담은 개정안 발의",
-      "press": "한국신용신문",
-      "url": "https://www.creditnews.kr/news/articleView.html?idxno=34192",
-      "timestamp": 1798085580000,
-      "date": "2026.12.24 13:13",
-      "tags": [
-        "TAX"
-      ],
-      "tagSource": "ai",
-      "coverage": 4,
-      "scope": "국내",
-      "outlets": [
-        "한국신용신문",
-        "축산경제신문",
-        "Traders Union",
-        "전기신문"
-      ],
-      "rssDate": "2026.12.24 13:13",
-      "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lUmJ1VFZ5Q3dWY19UYmktaHRadXB6SDdzWDdWSnJQd29rcjYxSGFZWkNzSkNkZFV0WTR3NWt1cDVERGZ5WjhVOVMzaDNHa2VhNnlOVEpjc0dTVHhyeWc0aGZFUnRqUUJzUkYw?oc=5",
-      "shortUrl": "https://is.gd/eD5ac6"
+      "googleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OM2JReF9sMGk3cXY4WGJDOHRkMUF5bW82Tzk5N0pXM3pLb2tjcUtJQmdjUmF2VWY3MTZtYnhMRE8tMU5YYkRYdWhoUGhfeGl3SUpYZlJVbnBZbE5pcEdvVG1jak91dHc?oc=5",
+      "shortUrl": "https://is.gd/1sTYoP"
     }
   ],
   "assetChecks": {
     "framework": "assets",
-    "generatedAt": "2026-12-24T21:32:49.439Z",
-    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-25T01:33:54.196Z",
+    "model": "gemini-3.5-flash",
     "cards": [
       {
         "key": "kr_equity",
@@ -407,18 +400,11 @@
             "when": "1/6(수)"
           }
         ],
-        "news": [
-          {
-            "title": "코스피, 미·중 무역휴전 연장에 0.44% 상승…환율은 3.5원 내린 1천335.4원",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HU0gtRmVqU1h1ZVUweWxYVVFfcTVMQXYybTE2bVVfOHhwczlwYm0wNFlGbGkyWHpnWlNkZ1ZQS3VSUU1COTF0MDRmLUs4eE84djNOMHJYd21La1NqbjNwNEhHMVd5Z00?oc=5",
-            "press": "청년일보",
-            "coverage": 5
-          }
-        ],
+        "news": [],
         "level": "주목",
-        "headline": "미·중 무역휴전 연장 속 코스피 상승",
-        "analysis": "12월 24일 코스피는 미·중 무역휴전 연장 소식에 힘입어 0.44% 상승한 5,246.43을 기록했습니다. 반면 코스닥은 0.45% 하락한 737.23으로 마감했으며, 원/달러 환율은 3.5원 내린 1,335.4원을 나타냈습니다.",
-        "watch": "12월 25일 국내 증시 휴장 이후 1월 6일 예정된 KB금융 기업설명회(IR) 일정을 주시할 필요가 있습니다.",
+        "headline": "코스피·코스닥 혼조세 속에 12월 25일 휴장 진입",
+        "analysis": "지난 24일(목) 코스피는 5,246.43으로 0.44% 상승한 반면, 코스닥은 737.23으로 0.45% 하락하며 혼조세로 마감했습니다. 25일(금) 성탄절 휴장일을 맞아 증시 거래가 정지된 가운데 대형주와 중소형주 간 차별화 양상이 나타났습니다.",
+        "watch": "오는 1월 6일(수) 예정된 KB금융 기업설명회(IR) 등 주요 기업 일정을 점검할 필요가 있습니다.",
         "textBy": "ai"
       },
       {
@@ -472,16 +458,34 @@
         ],
         "news": [
           {
-            "title": "뉴욕증시, 산타 랠리 기대에 상승 마감⋯나스닥 0.6%↑",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JNmlTNmh2VkhnZkQySEZNdWpLMHNiOFI1OERNR0xsVko2QXpmY1I4cHU0OFROZlcwUWMtMk9EaTh3dnhJYVlmbG9xZGs1NXpGRW9UcA?oc=5",
-            "press": "이투데이",
-            "coverage": 41
+            "title": "‘산타랠리 기대감’ 뉴욕증시, 일제히 상승…엔트로픽 종가 사상 최대 [투자360]",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyYlMyQ2FQNW1XMEc0SEJlR2lNbXJGMDNyY3U5NDdaRlZYMm84STItaWxMWk5NOEFLLTRRSVplTEh5M09hOWxNcHF1ay1MY29KZHVaWU93?oc=5",
+            "press": "헤럴드경제",
+            "coverage": 43
+          },
+          {
+            "title": "빅테크가 AI에 쓴 돈, 공급업체 자사주로…S&P500 매입액 1600조원 전망",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUZTZCT2pxb1huYnVSNEhHaGNtYVJVc0JkcGtCNTU3OXBGSWFZQTg3c3dNQ09uQVg3a1JDR0haU1UyNUg4My1EOWxpRGwzODhORHh6UGhn?oc=5",
+            "press": "중앙일보",
+            "coverage": 4
+          },
+          {
+            "title": "비트코인(BTC) 올해 45% 하락·금 16% 내려…S&P500 홀로 6.9% 올랐다",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xbDZtMjZRS2VrYU5idk1RRFl3ZkJtRml1b19Ibzd6cDFDcHEwNmJPMmhQa0pOcmRfeEdnc3NFMGpnR0tlcDl6RmNEc2hZUG93c2U0T3p3NlhUZEdPcVR5TzFndDUwZGM?oc=5",
+            "press": "제민일보",
+            "coverage": 2
+          },
+          {
+            "title": "비트코인 5만달러 공략, 산타 랠리 기대감 고조(종합)",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HSWlTNGtteUZMN0gxNFJ6ZUFJZG94aWxaUENoQlN2R2VrWFRXY1J5cVF5c0xPZWdCcU9sc2xGSVJ4RU10elpIN2JlcUtpWE1TaGlHcUtQaU8?oc=5",
+            "press": "블록미디어",
+            "coverage": 1
           }
         ],
         "level": "주목",
-        "headline": "산타 랠리 기대감 속 주요 지수 상승",
-        "analysis": "12월 24일 간밤 뉴욕증시는 산타 랠리 기대가 유입되면서 S&P 500이 0.71% 오른 7,430.93, 나스닥이 0.63% 상승한 25,187.15로 마감했습니다. 다만 필라델피아 반도체 지수는 0.9% 하락하며 대조를 보였습니다.",
-        "watch": "12월 25일 미국 증시 휴장을 거쳐 1월 8일 발표될 미국의 비농업 고용 및 실업률 고용보고서를 확인해야 합니다.",
+        "headline": "산타랠리 기대감 속 S&P 500과 나스닥 상승 마감",
+        "analysis": "간밤 뉴욕증시는 산타랠리 기대감에 S&P 500이 7,430.93(+0.71%), 나스닥이 25,187.15(+0.63%)로 상승 마감했으나 필라델피아 반도체 지수는 9,743.25(-0.9%)로 내렸습니다. 빅테크의 AI 투자 확대와 S&P 500 자사주 매입액 1,600조 원 전망이 시장을 뒷받침하며 S&P 500은 올해 6.9% 상승했습니다.",
+        "watch": "12월 25일(금) 휴장 이후 1월 8일(금) 발표되는 미국 고용보고서(비농업 고용·실업률) 결과에 주목해야 합니다.",
         "textBy": "ai"
       },
       {
@@ -516,22 +520,28 @@
         ],
         "news": [
           {
-            "title": "트럼프 \"美 최대 문제는 중국이 아니라 연준\"",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TWlE1c002UmFYa25yWVlMZTlmX1Z6d0hBSVc4TlJlcmo1YzFsU05iZndxaldhNmdpLUphNGZBdUVPX1lYOVYzelMzTTNqazA3b2FNZEM1cUk3T2xvdEFQcndzZGFSN0w4bVVjRjJ6OXE4Z01y?oc=5",
-            "press": "연합뉴스 한민족센터",
+            "title": "올해 달러 7.9% 올라…4년만 최대 상승률 눈앞",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aQ2szMUM1WmVIUlI4RjdVWHRXRXpCNWxFZUhmQUo3cGg5V2VzLXNjYWpBTExFWUlKVHRBMFp3dm43WVpSNDJvWnJxNmxmaW9zZmtid2JKMFQyaWJvQ19hZncybTg2cndGTHlVRQ?oc=5",
+            "press": "아시아투데이",
             "coverage": 3
           },
           {
-            "title": "[뉴욕 금·채권·달러] 미 국채금리 5%대 유지…달러 약세에 금 반등",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VdWxzVGtVTmRDaGI0NVVILXRrdE04ZkhkYjNtSm9TWnpuODhrMldrNlR5Z1NKRk5rclZZcDV5aUZZbzAyV0tYeklGbmktcUxkWnRaamE2Qjg?oc=5",
-            "press": "블록미디어",
+            "title": "트럼프 \"美 최대 문제는 중국이 아니라 연준\"",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdkF0R1IwclNkclFCVlBqSG1RWjhiLWVxVjgwY0FaSFBSWFZkcnFlX2RkbHJ3b2Etd3Vndm84TzNUWHduNHBwRmV6eS1JR1ZTcXlVOHJSN1BYUThqLXAxeGlwYVlsRDA?oc=5",
+            "press": "연합뉴스TV",
+            "coverage": 2
+          },
+          {
+            "title": "트럼프, 반도체 수출 통제법 서명하겠다.",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORVljczlpUlVCcGx3TmQtSF9rMm9NNXdwWlc4d1ZwU1poalA5TnVBczZPU2pYWTZpRGc0ZXBYMnJ0dzZhY1RaQW4xR0tTVU9PNElDc1BFM1RqYUtPb0gyeEhPNjE0VlpfVndHQmhrR19vU2t0ZnJrdEwycXBIeFJGdk1BMA?oc=5",
+            "press": "네이버 프리미엄콘텐츠",
             "coverage": 1
           }
         ],
         "level": "평이",
-        "headline": "미 국채 금리 5%대 유지 및 연준 관련 발언",
-        "analysis": "12월 24일 미국 10년물 금리는 5.03%로 변동이 없었으며, 5년물 금리는 1bp 하락한 4.86%를 기록했습니다. 트럼프의 미국 최대 문제는 중국이 아니라 연준이라는 발언과 함께 달러 약세 속에서 채권·금리 시장 흐름이 이어졌습니다.",
-        "watch": "1월 8일 예정된 미국의 고용보고서 발표를 앞두고 국채 금리의 5%대 안착 여부를 지켜봐야 합니다.",
+        "headline": "미 10년물 금리 5.03% 보합 및 달러 강세 흐름",
+        "analysis": "간밤 미국 10년물 국채 금리는 5.03%로 보합(+0bp)을 나타냈고 5년물 금리는 4.86%로 1bp 하락했습니다. 연준을 향한 트럼프의 비판 발언 속에서도 올해 달러가 7.9% 상승하며 4년 만에 최대 상승률을 눈앞에 두고 있습니다.",
+        "watch": "1월 8일(금) 예정된 미국 고용보고서 지표가 향후 국채 금리 움직임의 핵심 변수가 될 전망입니다.",
         "textBy": "ai"
       },
       {
@@ -541,7 +551,7 @@
           {
             "key": "USDKRW",
             "name": "원/달러 환율",
-            "priceStr": "1,333.09",
+            "priceStr": "1,333.05",
             "changePct": -0.24,
             "unit": ""
           },
@@ -555,8 +565,8 @@
           {
             "key": "USDJPY",
             "name": "엔/달러",
-            "priceStr": "161.93",
-            "changePct": 0.2,
+            "priceStr": "161.90",
+            "changePct": 0.06,
             "unit": "엔"
           }
         ],
@@ -567,12 +577,18 @@
             "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1eHJWY0x1Ym1NVkNBTzRGd1NaTjlZdUplTHNad1pKaEVZMXFta0QzVjRiRUNUU2daR1cwQnhjclRWTkV4NlpZU0tCVjc0OWZWWUJpUC1zdzI5OXU0TEJ5NmNYdDU?oc=5",
             "press": "베타뉴스",
             "coverage": 16
+          },
+          {
+            "title": "삼성·SK하이닉스 성과급 60조…환율 움직일 진짜 달러는 얼마",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jMng4QWstclBrZ1RfdFhPVVA5bDVKazdxUDhOUFRQYkhIRVRTY1BuYjFqbkZCZVl1djZSN014LXBzd1pvLXZIZTVuQXpBZEdHdl9zTlZjR2FqVzk2NURhUDJYdG1HaDhaaUE?oc=5",
+            "press": "OBC 뉴스",
+            "coverage": 1
           }
         ],
         "level": "주목",
-        "headline": "위험선호 심리 회복에 따른 달러 약세",
-        "analysis": "12월 24일 원/달러 환율은 위험선호 심리가 회복되면서 0.24% 하락한 1,333.09원을 기록했습니다. 달러인덱스 또한 0.29% 하락한 106.06을 나타내며 전반적인 달러 약세 흐름을 보였습니다.",
-        "watch": "위험선호 심리의 지속 여부와 함께 주요 통화쌍의 환율 변동 추이를 점검해야 합니다.",
+        "headline": "위험선호 회복에 원/달러 환율 1,333.05원 하락",
+        "analysis": "위험선호 심리가 회복되면서 원/달러 환율은 전일 대비 0.24%(3.5원) 하락한 1,333.05원에 마감했습니다. 달러인덱스는 106.06으로 0.29% 하락한 반면 엔/달러 환율은 161.90엔으로 0.06% 상승했습니다.",
+        "watch": "삼성전자와 SK하이닉스의 60조 원 규모 성과급 지급에 따른 외환시장 내 달러 유출입 흐름을 지켜볼 필요가 있습니다.",
         "textBy": "ai"
       },
       {
@@ -597,22 +613,16 @@
         "events": [],
         "news": [
           {
-            "title": "12월 25일 금시세는 24일 기준…2027년 전망",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05WmE5c0hTUGtaZkMySmZXWjNxSVJKd1lnSm5oSnhtMXgzcHVRTlJydk9yeDdIRUFiSm5WR2J5cDBEUFVFaktGaGRZSk5xaXpmSm9WQ25vS3pBWWhXYXl0Yw?oc=5",
-            "press": "제주교통복지신문",
-            "coverage": 8
-          },
-          {
-            "title": "비트코인(BTC) 올해 45% 하락·금 16% 내려…S&P500 홀로 6.9% 올랐다",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xbDZtMjZRS2VrYU5idk1RRFl3ZkJtRml1b19Ibzd6cDFDcHEwNmJPMmhQa0pOcmRfeEdnc3NFMGpnR0tlcDl6RmNEc2hZUG93c2U0T3p3NlhUZEdPcVR5TzFndDUwZGM?oc=5",
-            "press": "제민일보",
-            "coverage": 3
+            "title": "오늘 금(금값, 금시세) 12월 25일 성탄절 순금 18K 등 얼마?",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91UTFndzVXamVpOEFDUDhfUnc4dGJRRm9wb2VNYzlMdFVVTEw3elpabUpRZXItNmxaYkF4M3RnY3ctc1lYRjlGaVd2SWhXMVg0WFVyV2x3QVVJYm5hbC1OVUlXcGJ1dWxH?oc=5",
+            "press": "CBC뉴스",
+            "coverage": 11
           }
         ],
         "level": "주목",
-        "headline": "달러 약세 속 금 가격 반등 및 유가 하락",
-        "analysis": "12월 24일 금 가격은 달러 약세의 영향으로 0.78% 상승한 온스당 3,646.7달러를 기록했습니다. 반면 WTI 유가는 0.44% 하락한 배럴당 80.93달러로 마감했습니다.",
-        "watch": "향후 원자재 시장의 수급 변화와 인플레이션 관련 지표의 방향성을 모니터링해야 합니다.",
+        "headline": "금 3,646.7달러 상승, WTI 유가 80.93달러 하락",
+        "analysis": "국제 금 가격은 3,646.7달러로 0.78% 상승한 반면 WTI 유가는 80.93달러로 0.44% 하락했습니다. 12월 25일(금) 성탄절을 맞아 시장 거래가 제한적인 상황에서 자산별 가격 변동이 엇갈렸습니다.",
+        "watch": "성탄절 휴장 이후 거래 재개에 따른 글로벌 원자재 수급 동향과 유가 변동성을 관찰해야 합니다.",
         "textBy": "ai"
       },
       {
@@ -622,17 +632,30 @@
           {
             "key": "BTC",
             "name": "비트코인",
-            "priceStr": "48,465",
-            "changePct": 3.12,
+            "priceStr": "49,334",
+            "changePct": 4.97,
             "unit": "달러"
           }
         ],
         "events": [],
-        "news": [],
+        "news": [
+          {
+            "title": "비트코인(BTC) 올해 45% 하락·금 16% 내려…S&P500 홀로 6.9% 올랐다",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xbDZtMjZRS2VrYU5idk1RRFl3ZkJtRml1b19Ibzd6cDFDcHEwNmJPMmhQa0pOcmRfeEdnc3NFMGpnR0tlcDl6RmNEc2hZUG93c2U0T3p3NlhUZEdPcVR5TzFndDUwZGM?oc=5",
+            "press": "제민일보",
+            "coverage": 2
+          },
+          {
+            "title": "비트코인 5만달러 공략, 산타 랠리 기대감 고조(종합)",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HSWlTNGtteUZMN0gxNFJ6ZUFJZG94aWxaUENoQlN2R2VrWFRXY1J5cVF5c0xPZWdCcU9sc2xGSVJ4RU10elpIN2JlcUtpWE1TaGlHcUtQaU8?oc=5",
+            "press": "블록미디어",
+            "coverage": 1
+          }
+        ],
         "level": "주목",
-        "headline": "비트코인 반등세 기록",
-        "analysis": "12월 24일 가상자산 시장에서 비트코인은 위험선호 분위기 속에 3.12% 상승한 48,465달러를 기록했습니다.",
-        "watch": "가상자산 시장의 변동성과 글로벌 위험자산 선호 심리의 연동 흐름을 계속해서 주시해야 합니다.",
+        "headline": "비트코인 49,334달러로 상승하며 5만 달러 재공략",
+        "analysis": "비트코인은 4.97% 상승한 49,334달러를 기록하며 5만 달러 선 돌파를 시도하고 있습니다. 올해 비트코인이 45% 하락하는 등 약세를 보였으나 연말 산타 랠리 기대감이 형성되며 반등세를 나타냈습니다.",
+        "watch": "5만 달러 선 안착 여부와 함께 위험자산 전반으로의 온기 확산 지속성을 주시해야 합니다.",
         "textBy": "ai"
       }
     ],
@@ -641,7 +664,7 @@
         "title": "가업상속공제서 밀려난 전기공사업, 부활 담은 개정안 발의",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lUmJ1VFZ5Q3dWY19UYmktaHRadXB6SDdzWDdWSnJQd29rcjYxSGFZWkNzSkNkZFV0WTR3NWt1cDVERGZ5WjhVOVMzaDNHa2VhNnlOVEpjc0dTVHhyeWc0aGZFUnRqUUJzUkYw?oc=5",
         "press": "한국신용신문",
-        "coverage": 4
+        "coverage": 2
       }
     ]
   }
