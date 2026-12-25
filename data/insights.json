@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-25T02:25:43.384Z",
+  "updatedAt": "2026-12-25T15:57:17.993Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -120,6 +120,32 @@
       "curated": true
     },
     {
+      "stars": "★★★★★",
+      "category": "승계·세무·신탁",
+      "title": "2027년부터 달라지는 부동산 세금…우리 집도 상속세 대상일까??",
+      "desc": "부동산 세금 변화 및 상속세 대상 여부에 관한 세법 제도 관련 내용입니다.",
+      "org": "SK브로드밴드 회사소개",
+      "date": "2026.12.25",
+      "ts": 1798165716000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVcVNsbEdLaDNvMUhGZXFxMEZMNk9kVnM2ckY0Vk1RS3NjRFo5ZGJuekN6RVV5Vmk4eVlwS19YdnhzQ3duQUtuOVFSOENOcVc2U21rVi1zc0V6OHhUeUR5WTZDeUZwWVFiNTdqV01QQzE?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "한국투자증권, 대표 애널리스트 총출동…2027년 증시 투자전략 공개",
+      "desc": "2027년 증시 전망을 담은 자산배분 및 시장 전망 발표입니다.",
+      "org": "파이낸셜뉴스",
+      "date": "2026.12.24",
+      "ts": 1798088459000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SS1yYmM5SlFKTkFpalZRaWNkbzFVQ0tpeWpFVld3RWRyTGc3M1pSMU9aUGxSejl2ajRMZzZmRTJWc2lPc00xWUhtRXJPdVdDbGJ4TWprcTVLZw?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★☆",
       "category": "글로벌 F/O 동향",
       "title": "2026 패밀리오피스 자금조달 보고서 인사이트 및 전략 DXB",
@@ -131,6 +157,19 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZFR4SVJHSnZHaFJ3LVFMRlJnWUk1ZWZKQVVTYjdBZ1MwVUJ2VU5iRGt1d1VGUGplQm00bVNTbnMxWFBQZHJZb2V1Z2tPdjJTT1gza0E2d3Jtb3FabWkweVFsM21FNEh6QWJPSUR2aEJ4aEVyZk44TFJYTkJvZ3M2TElNTjNuQWZRRVBaSzRVMFk5cDZrMUMweU8tU3dEdGRzZ3ZsWnExNUp2d3Rud0lkdUJMN25xc2VyQ0RSaVVtd2hpM3hUMVBuY0pKbEJUdUlLWXZrSnVsQ0QzeUNrUThjNDdROFdPM2Jr?oc=5",
       "lang": "en",
       "classifiedBy": "AI(gemini-flash-lite-latest)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "주가보다 더 큰 상속세…저PBR 지주사 '주주환원' 압박 커진다",
+      "desc": "상속세 부담과 지주사의 주주환원 정책 관련 세무 및 지배구조 이슈입니다.",
+      "org": "조세일보",
+      "date": "2026.12.23",
+      "ts": 1797989400000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OamUwUHVteHhLaVBEcXBEd0tTSkU5NTVVZmNlU1l5QXBTYnVibXJLZlNjWkp1c1JZUzI2Z1oxX2JVTTQ5VDlBYldKblR2MHZmbHBacGlqS1RMd1VtQVVR?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -155,6 +194,19 @@
       "ts": 1797905005000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WejRZV3hGVlN1dGJ5YW9uNjFnTG1nTzhwOTAzb3pQaG9wa1JKYWRIUXQ4RFpKbGpSN1VPUi15VVNSbjJRVTQyZmtVSjJjakV1elY0M1RwOXdEaFlTVVJpWkpBN2JrazRaaDFN?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
+      "desc": "코스피 전망 및 주식 매수 시점에 대한 시장 전망 분석입니다.",
+      "org": "한국경제",
+      "date": "2026.12.22",
+      "ts": 1797888602000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UMGZCYlhIYnZDM192dUJ3TVpobHpqdzFVamx0WlJpZG0yaTJ5NWtrOGg2ZjFGUHFrbF9JMmo5bldTRkpWZ0ZibzhVaEhjT1dLdnFTYU1jd2lYUQ?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -846,58 +898,6 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObU52RDNLcmt4eTV0amdiNEI0R0RaWlN5RzJhajk4b1ZFQWxKVjhlSmdJTGo3V2ZxSUhtWWF4Nk9FUHJ4X1luUFdmdWRld19XdFc4bk4xWU5vdWlqLTRCVHdhMDZvQ0V4SHpmV1RGZTBudGFNNGZISkNQMS1wck1iWFJyTVc2alZsaElNblhqVEtQMWluVWNQRzZpbjJ0ZkVma0F5R0pNQmx1N1Y3?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "부유한 가문들이 사모펀드를 우회하여 직접 더 많은 거래를 수행하고 있다",
-      "desc": "고액자산가 가문들이 사모펀드를 거치지 않고 직접 투자 거래를 늘리고 있습니다.",
-      "org": "Bloomberg",
-      "date": "2026.12.10",
-      "ts": 1796904015000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa1NGamd0b0d4RW9pTm9qemJFdG1NSU9Od01DT2t3Rlhac0puTlY0T05ENzhLNEJ1a1RDXzVWeHlZOFVXZmhlVE9idlRfY0p4NzRGdVVVSHNZSFNtcGtQOTZpOElpeWtudHZMZ01jbXd0Mk9yb0tjTGdIRDdHLTRmN1FUbjN4WWp6R3h6WmhGcjBLUW9feWNhMUFQczQwNVc4ZGpOdUUzZGhqSVE2VTg4am03eXFVVmdOcGxoRFB1U1E2UVJMdkM0TnVB?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "승계·세무·신탁",
-      "title": "가업승계신탁, ‘의결권 15% 제한’ 풀리나",
-      "desc": "가업승계신탁의 의결권 제한 규제 변화 가능성을 다룬 제도 관련 내용입니다.",
-      "org": "법률신문",
-      "date": "2026.12.10",
-      "ts": 1796889600000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CTGNXTVczdW5SbjBMOWJRM0w4Nnc3c0wtSmQ2bVlHZlI0am9XbERZMGJlQXRrWXJxbFR6YUpzMlhoc3REbjZBekhlRE5Zc3FqMllHeFU1eEU2T1N6aWVSNVA5S24xdk1rVFR4ZS1B0gFyQVVfeXFMTlFwRV8wd2F2UEpzYXZCOXFJNTVRTUZKRDFjbjJITEhoYU9hY1JRYzFHbGY5emNzWHVPTE1jZF9SN2Q0NHBzdTllN1NRN1lvaDYwNDlYZFVRYW14aW40SUlVY1NnbHljeXd3WjBrVDlpWjRB?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "대체투자·사모시장",
-      "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
-      "desc": "대체투자 시장과 사모신용 제도의 변화를 보여주는 동향입니다.",
-      "org": "연합뉴스",
-      "date": "2026.12.10",
-      "ts": 1796889600000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rSTVPUjZYRDIyRG5DcU05NFBrNW5SUXF6VU54QVdmMThIRzN1bkU4b2cwMzFCc2I0QTNHMXM4OWdYTEFyZ3g0SW96MFJ2Zkd2RWsteFZ1cm1kTzTSAWBBVV95cUxPdlZCcW42d3NjaU1VWDdRaURmdlNHX0FlZDFUVHZqRlVZQnE0RXNTVS1nNWhhdU9qSmZzOFNlaGpTVUdXU1FFbW1VTndpZkc0eXB2bGZnSGhCRHVYeDdDV3I?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "홍콩, 비트코인·이더리움 투자 수익 세금 혜택…글로벌 큰손 끌어들인다",
-      "desc": "디지털 자산에 대한 세제 혜택이 글로벌 자산가들의 투자 유입을 촉진하는 새로운 시장 환경 변화를 보여줍니다.",
-      "org": "디지털투데이",
-      "date": "2026.12.10",
-      "ts": 1796883576000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fSkFFTEg4WlZpaDRvOXhfdHlyMzlDZ19kalo5OWIxdG1WcEp0cGdtYVgyYWdaV2ZjVlNBVmlVMzBKR04tUUEwVUJ1elNxajdUYUVTMFFiMmJBRnh1MEtCQ2Q5TDFDRHZHbTRRR056UEdvVms?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.1-flash-lite)"
     }
   ]
 }
