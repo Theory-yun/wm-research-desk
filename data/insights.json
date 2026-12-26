@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-26T02:13:48.242Z",
+  "updatedAt": "2026-12-26T15:13:02.905Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -120,6 +120,19 @@
       "curated": true
     },
     {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "증여세 10%로 끝?… 가업승계 막차, 상속 때 다시 계산",
+      "desc": "가업승계 시 증여세와 상속세 정산에 대한 세무 전략 정보입니다.",
+      "org": "한국경제",
+      "date": "2026.12.26",
+      "ts": 1798261206000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mSUY4ZXc5UE1RWEtvMFBZeXZHbGNPS25zMGEwMkFNREl2SmlzVEVyQW5ZNWVuMUFBcG1nbDRfVFJhZnZlRWpXbnJFVXVSSExmT2h4TFZ5SlFLUQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★★",
       "category": "승계·세무·신탁",
       "title": "2027년부터 달라지는 부동산 세금…우리 집도 상속세 대상일까??",
@@ -157,6 +170,19 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZFR4SVJHSnZHaFJ3LVFMRlJnWUk1ZWZKQVVTYjdBZ1MwVUJ2VU5iRGt1d1VGUGplQm00bVNTbnMxWFBQZHJZb2V1Z2tPdjJTT1gza0E2d3Jtb3FabWkweVFsM21FNEh6QWJPSUR2aEJ4aEVyZk44TFJYTkJvZ3M2TElNTjNuQWZRRVBaSzRVMFk5cDZrMUMweU8tU3dEdGRzZ3ZsWnExNUp2d3Rud0lkdUJMN25xc2VyQ0RSaVVtd2hpM3hUMVBuY0pKbEJUdUlLWXZrSnVsQ0QzeUNrUThjNDdROFdPM2Jr?oc=5",
       "lang": "en",
       "classifiedBy": "AI(gemini-flash-lite-latest)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "2027년 투자 전망: 회복력, 위험, 기회의 균형",
+      "desc": "시티즌스 뱅크가 발표한 2027년 자산배분 및 투자 전략 전망입니다.",
+      "org": "Citizens Bank",
+      "date": "2026.12.23",
+      "ts": 1798016290000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeGlZam1pUTNBQTY3ODQ5ZWlmYkhmeWNuOFIwYTJhb3pWaUcyaTN4Y2pUX1RsbXRtVUd3Y0RLT3FfS0pGbExHdGpReE1kdThoeVhyNkpvUnhOekVfUDBhVWVwWk9WRHNVeWF0VjBuVGpNaDJ6WmZjRUxDRk9iaEhLSlh5WTI2Rks2ZXNrVFV3OWdlTE91SUY0cjZqSUQ2RWdEeVA5N1JIUFJEZGpLa1k3Vy1KdFR1R084NDliM25UcXZUbzA?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -870,32 +896,6 @@
       "ts": 1796967443000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qUnJONXVoT2Q5bk5EYWlUV2Vhdk9Cd3QzdURha1Z1Y2lxNlNUNnlkWVlLa3FsVDlSVlQ2NjhlaVZQaGFXZmdqbVRpOFBlYjV6WHc?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.1-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "KKR, 韓 증시 매력 높아졌지만…과거 투자수익률 기대 어려워",
-      "desc": "KK르는 한국 증시의 매력도가 높아졌으나 과거와 같은 투자수익률을 기대하기는 어렵다고 분석했습니다.",
-      "org": "글로벌이코노믹",
-      "date": "2026.12.11",
-      "ts": 1796965971000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjV2UHczZ0xxTVFYa25JbnJhN3k0Q08zR0dFbEVoUFJQNnhHNmRsNlpNU3ptLXZLODl6Y254VElhUnIwNWVFR3JTaG5GWV9XdTFfQm9lSnE0YlpWUHoxWndQWXNIVG5vc0xndFY2cnFsZ0NFMWNON3BXVV9SM1FrS1ZLM3g?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "KKR, 한국 증시 매력 커져…AI·반도체 쏠림은 경계해야",
-      "desc": "글로벌 대체투자사의 시각에서 국내 증시 평가와 섹터별 리스크 관리 전략을 제시합니다.",
-      "org": "뉴시스",
-      "date": "2026.12.11",
-      "ts": 1796954018000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85c1N0d0loeldneVpqNGhvSkc5N2pFUXVzVndiSzcteXkwX2diVHgxUnUxTF9KUlNMT0ZkMEh4Y2QzSi1nVVF4YVlVNVdTVUlsQWxtU1I2Q0EtRzhfUkN5MFlXUmg4anBqTC1Pd1lfRDdyVDVHVkNpRNIBeEFVX3lxTE85c1N0d0loeldneVpqNGhvSkc5N2pFUXVzVndiSzcteXkwX2diVHgxUnUxTF9KUlNMT0ZkMEh4Y2QzSi1nVVF4YVlVNVdTVUlsQWxtU1I2Q0EtRzhfUkN5MFlXUmg4anBqTC1Pd1lfRDdyVDVHVkNpRA?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.1-flash-lite)"
     }
