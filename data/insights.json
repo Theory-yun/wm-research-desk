@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-25T15:57:17.993Z",
+  "updatedAt": "2026-12-26T02:13:48.242Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -135,13 +135,13 @@
     {
       "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
-      "title": "한국투자증권, 대표 애널리스트 총출동…2027년 증시 투자전략 공개",
-      "desc": "2027년 증시 전망을 담은 자산배분 및 시장 전망 발표입니다.",
-      "org": "파이낸셜뉴스",
+      "title": "한국투자증권, 내년 증시 전망 제시…반도체·방산 투자전략 공개",
+      "desc": "증권사의 내년도 증시 전망 및 섹터별 투자 전략입니다.",
+      "org": "일요경제",
       "date": "2026.12.24",
-      "ts": 1798088459000,
+      "ts": 1798090310000,
       "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SS1yYmM5SlFKTkFpalZRaWNkbzFVQ0tpeWpFVld3RWRyTGc3M1pSMU9aUGxSejl2ajRMZzZmRTJWc2lPc00xWUhtRXJPdVdDbGJ4TWprcTVLZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWUjk0X05PYXhfOE5Hb3JoMGl2dkdVQVlwMXZNRTNVR05mNzBxY0d3SmQ0RHByeWlCVW9IenJqQThrYW5JMVF4SmJPb2p2TWptVVNwNkdTTm1FMklxaGdaUk1TZFdBd0hCeVFQYWFn?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -302,6 +302,19 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
+      "stars": "★★★☆☆",
+      "category": "글로벌 F/O 동향",
+      "title": "패밀리오피스, 인력 확충 과정에서 마찰 겪어",
+      "desc": "패밀리오피스 조직 운영 및 인력 확보 관련 동향입니다.",
+      "org": "CNBC",
+      "date": "2026.12.18",
+      "ts": 1797601550000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFZDNHhmYkg5c1l0QmVzZDJJT3I5cGRYRUUwalc0RmZBS1dpakRRQU8yc2FJc0NRdFlQdUJWcW5tWnJURG9Ed285NEg1cE9PUE5xVnNrOEFTaXlLZFV2UEdhWHJaT3dfZlBZTXlaNmhDX2k3djc3RXdKeGg1YmtGTmJMY2Z1RURBekVoQjhVck5JeVd2UlhXR1JUSmJFWUNDWnFKLVNjVdIBrAFBVV95cUxPTkpQckdwNkhlb1AyZTZGYTJNTmlSTTdodFRYeU9FQ21RR094RU16NnNUa001ZE1Ockl5NmRWLS1nLUNub3hIY0xSRGFKNHlidVR6eW9GWGp3SXZSQTdKejNjcjRDOHQ3cFRNQ0U1UXgtMmUtbTNVeHVIN204UXZyWnJjMGJIQWdvVUlKTXVFNmREanpKVl9aR2Etdl90a1V1UWE2VnNEZTBnTlp5?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★☆",
       "category": "글로벌 F/O 동향",
       "title": "After a year of shocks, family offices rewrite the plan for 2027",
@@ -354,6 +367,19 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "주가가 낮다는 이유로 상속세를 더 내야 할까?",
+      "desc": "상속세 과세 기준 및 세법 적용과 관련된 쟁점입니다.",
+      "org": "택스워치",
+      "date": "2026.12.18",
+      "ts": 1797555961000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GWjllMVc2am5MWE1CSmdtR3dxV0tTNTlNSUlrMjRMSVJQcllwcFdxYkRLOEFydFM2dGlDMjZLZ2xOTVUzbVphSVNxc3B1NjJJQVJNRVB2blFyNWdoaFpjekhfRQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★★",
       "category": "글로벌 F/O 동향",
       "title": "Family Offices to Increase Hedge Fund Allocations: Survey",
@@ -403,6 +429,19 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmRoUUhObnpDbUUxbloyNHpzamVJLUwwSUlhbXVCU19KQU5JM1pOOGpPZUo3NVNwQ2pPdHJpbVZXcHYzZmkzOC00SWhTbkd2ZEFDWkhhWWhTSEpQVWFTN1RJQ3dzODRHakVkeEJwblZyNmxLNGJQNTNZSXkyTXpXOE45UFVsc19YMlphY2NBcldRQQ?oc=5",
       "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "주가 누르기 방지법 | 개념 및 쟁점 총정리",
+      "desc": "가업승계 및 자산관리와 관련된 제도 변화 및 쟁점 사항입니다.",
+      "org": "KB Think",
+      "date": "2026.12.17",
+      "ts": 1797494400000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01WWt0ZEJBcGQ4T2ZhQ0cydkNKdVRCTzRiVUtZeGZrQnNvM1RYT3lwZ0tra0RVaFFNXzlwNU5XMlFSOVF6NTM2NUM2eldoR1YwM0s5VS1IMUlnWDBycEJoUDd6dkc4bGNLbjR2MEQ5TTJhUQ?oc=5",
+      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
@@ -859,45 +898,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85c1N0d0loeldneVpqNGhvSkc5N2pFUXVzVndiSzcteXkwX2diVHgxUnUxTF9KUlNMT0ZkMEh4Y2QzSi1nVVF4YVlVNVdTVUlsQWxtU1I2Q0EtRzhfUkN5MFlXUmg4anBqTC1Pd1lfRDdyVDVHVkNpRNIBeEFVX3lxTE85c1N0d0loeldneVpqNGhvSkc5N2pFUXVzVndiSzcteXkwX2diVHgxUnUxTF9KUlNMT0ZkMEh4Y2QzSi1nVVF4YVlVNVdTVUlsQWxtU1I2Q0EtRzhfUkN5MFlXUmg4anBqTC1Pd1lfRDdyVDVHVkNpRA?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.1-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "한국투자공사, 내년 아시아 증시 전망 논의…골드만삭스 “韓·日 비중 확대”",
-      "desc": "기관 투자자의 시각을 통해 향후 아시아 증시의 투자 비중 조절에 관한 참고 자료가 됩니다.",
-      "org": "헤럴드경제",
-      "date": "2026.12.11",
-      "ts": 1796949999000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FUVlRb1pEOE9LOWw0OVMyaFN0MVE1cFZyaHVKOFZVVGhVNDZnOEhnVndYZVlNQno3cWR6U1pUc2FLUFd4dkhadFZEMWZwSGRTSTdpaFVERQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.1-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "KKR, 2027년 전망서 자본지출보다 현금흐름 중시",
-      "desc": "KKR의 2027년 전망에서 자본지출보다 현금흐름을 중시해야 한다고 제시했습니다.",
-      "org": "Investing.com 한국어",
-      "date": "2026.12.11",
-      "ts": 1796917200000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PVDF2b0VBNlE4cWNFbVE0ZmpJTk5HVnRYZWpES3FNSmVLdG9EX0lFbS1YSngwdVZObTNITlZIRTBxblJ1dWtsYlpTRXFTWDFIbTVycWdlaVpSVUgta1cxQ181T3VtZUF4RHc?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "홍콩, 펀드·패밀리 오피스에 대한 암호화폐 세제 혜택 통과",
-      "desc": "홍콩이 펀드와 패밀리 오피스를 대상으로 한 암호화폐 세제 혜택을 통과시켰습니다.",
-      "org": "CoinMarketCap",
-      "date": "2026.12.10",
-      "ts": 1796913900000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObU52RDNLcmt4eTV0amdiNEI0R0RaWlN5RzJhajk4b1ZFQWxKVjhlSmdJTGo3V2ZxSUhtWWF4Nk9FUHJ4X1luUFdmdWRld19XdFc4bk4xWU5vdWlqLTRCVHdhMDZvQ0V4SHpmV1RGZTBudGFNNGZISkNQMS1wck1iWFJyTVc2alZsaElNblhqVEtQMWluVWNQRzZpbjJ0ZkVma0F5R0pNQmx1N1Y3?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
 }
