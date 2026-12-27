@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-27T01:23:12.538Z",
+  "updatedAt": "2026-12-27T15:37:09.233Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -160,6 +160,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "사모시장 전망 2027: 성장, 자본 형성 및 유동성 (반에크)",
+      "desc": "반에크가 발표한 2027년 사모시장(Private Markets) 전망 보고서입니다.",
+      "org": "VanEck",
+      "date": "2026.12.24",
+      "ts": 1798049956000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb0lyalpTNFR5UE13cllaelg2UFdTMklYU0tLUVNwb19nRjVfSVM4UmVzNGZTVGYzc1gtVVdLNDVIWG9RZ2JkaWx6REdGbGRmci14ajZSRjRrcFR1UGdLMjlrWjlRNnFLOFpPeXNlQ0hjVVBRM1NtZHJHZ3BvZ3JwRHhZV09mWGpKb09YaFRqSzBaV1l6NVhzazY1VmNld2dtMFNUaXVwc3BQM0RuMVdzbHFKMFNjOVRXX2pz?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "글로벌 F/O 동향",
       "title": "2026 패밀리오피스 자금조달 보고서 인사이트 및 전략 DXB",
       "desc": "패밀리오피스 자금조달 관련 인사이트와 전략을 담은 글로벌 보고서입니다.",
@@ -182,6 +195,19 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeGlZam1pUTNBQTY3ODQ5ZWlmYkhmeWNuOFIwYTJhb3pWaUcyaTN4Y2pUX1RsbXRtVUd3Y0RLT3FfS0pGbExHdGpReE1kdThoeVhyNkpvUnhOekVfUDBhVWVwWk9WRHNVeWF0VjBuVGpNaDJ6WmZjRUxDRk9iaEhLSlh5WTI2Rks2ZXNrVFV3OWdlTE91SUY0cjZqSUQ2RWdEeVA5N1JIUFJEZGpLa1k3Vy1KdFR1R084NDliM25UcXZUbzA?oc=5",
       "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "[단독]토종 PEF 전주행 신호탄···10조 굴리는 IMM도 사무소 연다",
+      "desc": "국내 사모펀드(PEF) 운용사의 지역 확장 등 대체투자 시장 동향입니다.",
+      "org": "매일경제 마켓",
+      "date": "2026.12.23",
+      "ts": 1798002695000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3bEVrVmtTN19XOWwyQVNMNC1ZRUxOSWQ1WHRybkFIMTd6NjZ2aVBSUVhZYkJxU2NsVEJxVmN3N3dLSWtEUU5HNDU0dDY1Yl8zcHc?oc=5",
+      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
@@ -872,32 +898,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vekItMHlsU1VJZGxIdC1OQzZ0c25Hd3RtclpkQXdDRHlFSTZnQnJGUTk5alJVYVE4bWFJM2ZkcURqVXVVOTUyeFIyXzlSREQ2RE55VHh1MGVwQVlMUm5OelkxUjBxMlprWmhvUGNnM2trQQ?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "승계·세무·신탁",
-      "title": "비상장주식 200억원 자녀 증여...증여세 56억원까지 차이 난다",
-      "desc": "비상장주식 증여 시 방식에 따라 증여세가 수십억 원까지 차이가 날 수 있음을 보여줍니다.",
-      "org": "중기이코노미",
-      "date": "2026.12.11",
-      "ts": 1796973158000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52eElOYlpNa3huZnQxRlV0YkRVY0RvNHdyaFpxZnp3QUN2ZXN1akU0Rktvd2pVRHVjVEFKWmFicFVqZHVEMm9hNjJITGJ1NDdGbnRUVGxnV3kyMEloZDR2ZE1fNWNwTDhqNXc?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "KKR “韓증시 반도체 쏠림 경계…亞에너지서 기회”",
-      "desc": "글로벌 운용사의 시장 견해를 통해 포트폴리오 리밸런싱 및 대체투자 대안을 제시할 수 있습니다.",
-      "org": "매일경제 마켓",
-      "date": "2026.12.11",
-      "ts": 1796967443000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qUnJONXVoT2Q5bk5EYWlUV2Vhdk9Cd3QzdURha1Z1Y2lxNlNUNnlkWVlLa3FsVDlSVlQ2NjhlaVZQaGFXZmdqbVRpOFBlYjV6WHc?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.1-flash-lite)"
     }
   ]
 }
