@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-28T02:02:35.430Z",
+  "updatedAt": "2026-12-28T19:24:09.883Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -130,6 +130,19 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uNFNqc0RKaW1sa3Vxdkh0S1Njb2JvVnkyTEVWdDJ4T2Jtc0hZVm1pSDNaTzdOV2RhRnFwOFFWY2FLR2w4RC1vZ243eWZwMjdybldaUjRFS0haSGNoUDdWVnB5Tnc3MVB3VC1iWDB2VQ?oc=5",
       "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★☆☆",
+      "category": "글로벌 F/O 동향",
+      "title": "2027년 패밀리오피스 인재 시장 더욱 경색될 전망",
+      "desc": "패밀리오피스 운영 및 인력 확보 관련 전망을 제공합니다.",
+      "org": "WealthBriefing",
+      "date": "2026.12.28",
+      "ts": 1798385692000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV0tYTGk0eC05YS1BQTNaelRwYTA0T2FuNy0yX0kycHctZjI2eGtXMV90QTJybzhhN3R2S2poeFRGLS1XdnhEY2tBc0RWMTBBTkp6NzlScVJLOS1xMXNjcXV3ejBIVl9nM0NDenpTQlB1MEZPVjBRd1M2OFY1OWhEOEJ3Ylg?oc=5",
+      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
@@ -884,19 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40X2hycEk2ZnVxSWwxX1Q1OXBIQnJDRmJ3anJSdW1OckI0cHI5TXZ2ZEVmeUZXbkE4WkppdFF1cndob1laOVJQMjczZElfNnlyTTVaVE44ZG9TUQ?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "대체투자·사모시장",
-      "title": "KKR, 2027년 전망에서 실물자산 투자 강력 촉구",
-      "desc": "KKR이 발표한 2027년 실물자산 중심의 대체투자 시장 전망입니다.",
-      "org": "Alternative Credit Investor",
-      "date": "2026.12.11",
-      "ts": 1796991129000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlNxTUJ0MlotTmI2Vk1JcTA2bEp3NXFCOGxweEpCWTZjV2RPMEZBdExJaGxKNDE4c0RyZjUtb0UwdWhscUFZa3RCZEJ5RzUyV0JOczdNMTQxQWZ4UG5wWFFDZ1o3TUMxOS1ocTdxdzBIZTdOaWRlMTk2aVUtbzRDVEJWdDJyR2lXTXBZTkRQbU9ISmEyZXNKaGpQZllHazZfRmcwa0Jn?oc=5",
-      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
