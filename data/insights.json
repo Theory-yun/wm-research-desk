@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-27T15:37:09.233Z",
+  "updatedAt": "2026-12-28T02:02:35.430Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,19 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "자기주식 거래 통한 이익도 증여세 과세체계에 반영 [2027 새해부터 달라지는 세법]",
+      "desc": "자기주식 거래 관련 증여세 과세체계 개편 내용을 담고 있습니다.",
+      "org": "조세일보",
+      "date": "2026.12.28",
+      "ts": 1798419600000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uNFNqc0RKaW1sa3Vxdkh0S1Njb2JvVnkyTEVWdDJ4T2Jtc0hZVm1pSDNaTzdOV2RhRnFwOFFWY2FLR2w4RC1vZ243eWZwMjdybldaUjRFS0haSGNoUDdWVnB5Tnc3MVB3VC1iWDB2VQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -884,19 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlNxTUJ0MlotTmI2Vk1JcTA2bEp3NXFCOGxweEpCWTZjV2RPMEZBdExJaGxKNDE4c0RyZjUtb0UwdWhscUFZa3RCZEJ5RzUyV0JOczdNMTQxQWZ4UG5wWFFDZ1o3TUMxOS1ocTdxdzBIZTdOaWRlMTk2aVUtbzRDVEJWdDJyR2lXTXBZTkRQbU9ISmEyZXNKaGpQZllHazZfRmcwa0Jn?oc=5",
       "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "AI 쏠림 피할 곳 '한국·일본'…골드만삭스의 내년 아시아 투자전략",
-      "desc": "글로벌 투자은행의 아시아 지역 자산배분 및 시장 전망 데이터입니다.",
-      "org": "마켓인",
-      "date": "2026.12.11",
-      "ts": 1796976000000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vekItMHlsU1VJZGxIdC1OQzZ0c25Hd3RtclpkQXdDRHlFSTZnQnJGUTk5alJVYVE4bWFJM2ZkcURqVXVVOTUyeFIyXzlSREQ2RE55VHh1MGVwQVlMUm5OelkxUjBxMlprWmhvUGNnM2trQQ?oc=5",
-      "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
