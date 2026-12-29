@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-29T04:11:56.705Z",
+  "updatedAt": "2026-12-29T16:45:47.349Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,32 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "물가 85% 뛰었는데… 상속·증여세 공제한도 26년째 제자리",
+      "desc": "상속·증여세 제도 및 공제한도와 관련된 세법 현황을 다룹니다.",
+      "org": "조선일보",
+      "date": "2026.12.30",
+      "ts": 1798559220000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHRhdUF6SXVmZzhQMkx0dlIzSkVEMlFuSmtKMHdMTGhXMWFxdFNqdjFfZFN0M2RVZkhiX2RaaHE1Y1BZWGs5N2FvVXJKclV3UnBXdXZGNk85Z3pHUTBKWThNc0VyeFR3VDBMcmtZV0FrRlVvYVNTUGxZeC1odmhBQUoyMGpiMnF2Z1ZkS3V3?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "주식 쏠린 내 계좌, 새해엔 어떻게…월가의 자산배분 해법은",
+      "desc": "시장 상황에 따른 글로벌 자산배분 해법을 제시하는 전망 기사입니다.",
+      "org": "마켓인",
+      "date": "2026.12.29",
+      "ts": 1798488004000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EVkpId2J0TC1VSkpNRE9hM2hRXy1zaGdCM2hHUlR1dS03UUVVTUhQdUY5UkxmNTViSmhhYThuZHZuWjAwZVBwRnlGQk5CWWIxYzVUd2treWxhSXNySm1JbTJSa0JnTU9NaTk2dHNMR3dVaVk?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -870,32 +896,6 @@
       "ts": 1797147480000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16NlN4dEt1aFdDSFN1S2F2NXlUSkxncDlucG82LWZPYlRHeGZwLUlPaDdYTmxCRHRUNlc4dWpDQWRLUHp0cWw2Z2hfaFZiR1BLOW92R3hR?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★☆☆",
-      "category": "글로벌 F/O 동향",
-      "title": "패밀리오피스 CEO, 비트코인 건너뛴 이유 설명할 날 온다",
-      "desc": "패밀리오피스 최고경영자들이 비트코인 투자를 건너뛴 이유에 대해 설명해야 할 시점이 온다는 글로벌 시장 시각을 다룬다.",
-      "org": "BeInCrypto",
-      "date": "2026.12.12",
-      "ts": 1797057919000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtSzdDNmEyWDdjMjUyZ20yYy1tUG5QNU1OU2thY29FZ2NTaGZ6YmZpYk1tTWJiZHNhRWtmS00yNEVkcEI4RHJoV1F1X0FEQzY0WkhJQVZKUE41aTRSMGhMNTZRc21DLU84QjdFaXdudWZYSE51RkE?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "60대 창업주 \"저평가된 회사 주식, 자녀에게 미리 증여할까요\"",
-      "desc": "저평가된 회사 주식의 자녀 사전 증여에 대한 세무적 고민을 다루고 있습니다.",
-      "org": "파이낸셜뉴스",
-      "date": "2026.12.12",
-      "ts": 1797030000000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40X2hycEk2ZnVxSWwxX1Q1OXBIQnJDRmJ3anJSdW1OckI0cHI5TXZ2ZEVmeUZXbkE4WkppdFF1cndob1laOVJQMjczZElfNnlyTTVaVE44ZG9TUQ?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
