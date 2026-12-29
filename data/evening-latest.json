@@ -1,7 +1,7 @@
 {
   "edition": "EVENING",
-  "generatedAt": "2026-12-28T17:39:19.054Z",
-  "generatedAtKST": "2026.12.29 02:39",
+  "generatedAt": "2026-12-29T07:02:34.639Z",
+  "generatedAtKST": "2026.12.29 16:02",
   "sourceStatus": {
     "market": "ok",
     "news": "ok",
@@ -13,73 +13,73 @@
       "key": "KOSPI",
       "name": "코스피",
       "group": "domestic",
-      "priceStr": "5,139.09",
-      "diffStr": "▼ -107.34",
-      "changePct": -2.05,
+      "priceStr": "5,238.44",
+      "diffStr": "▲ +99.35",
+      "changePct": 1.93,
       "asOfLocal": "국내 정규장 기준",
-      "asOfKst": "한국 정규장 12.28 15:30 마감",
+      "asOfKst": "한국 정규장 12.29 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-28T17:37:01.083Z"
+      "updatedAt": "2026-12-29T07:00:48.764Z"
     },
     {
       "key": "KOSDAQ",
       "name": "코스닥",
       "group": "domestic",
-      "priceStr": "737.70",
-      "diffStr": "▲ +0.47",
-      "changePct": 0.06,
+      "priceStr": "761.80",
+      "diffStr": "▲ +24.10",
+      "changePct": 3.27,
       "asOfLocal": "국내 정규장 기준",
-      "asOfKst": "한국 정규장 12.28 15:30 마감",
+      "asOfKst": "한국 정규장 12.29 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-28T17:37:01.083Z"
+      "updatedAt": "2026-12-29T07:00:48.764Z"
     },
     {
       "key": "SP500",
       "name": "S&P 500",
       "group": "global",
-      "priceStr": "7,405.03",
-      "diffStr": "▼ -25.90",
-      "changePct": -0.35,
+      "priceStr": "7,418.97",
+      "diffStr": "▼ -11.96",
+      "changePct": -0.16,
       "asOfLocal": "현지 12.28 16:00 마감",
       "asOfKst": "한국 12.29 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-28T17:37:01.083Z"
+      "updatedAt": "2026-12-29T07:00:48.764Z"
     },
     {
       "key": "NASDAQ",
       "name": "나스닥",
       "group": "global",
-      "priceStr": "25,009.75",
-      "diffStr": "▼ -177.40",
-      "changePct": -0.7,
+      "priceStr": "25,090.63",
+      "diffStr": "▼ -96.52",
+      "changePct": -0.38,
       "asOfLocal": "현지 12.28 16:00 마감",
       "asOfKst": "한국 12.29 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-28T17:37:01.083Z"
+      "updatedAt": "2026-12-29T07:00:48.764Z"
     },
     {
       "key": "SOX",
       "name": "필라델피아 반도체",
       "group": "global",
-      "priceStr": "9,675.40",
-      "diffStr": "▼ -67.85",
-      "changePct": -0.7,
+      "priceStr": "9,825.07",
+      "diffStr": "▲ +81.82",
+      "changePct": 0.84,
       "asOfLocal": "현지 12.28 16:00 마감",
       "asOfKst": "한국 12.29 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-28T17:37:01.083Z"
+      "updatedAt": "2026-12-29T07:00:48.764Z"
     },
     {
       "key": "USDKRW",
       "name": "원/달러 환율",
       "group": "fx",
-      "priceStr": "1,337.87",
-      "diffStr": "▲ +1.62",
-      "changePct": 0.12,
+      "priceStr": "1,331.68",
+      "diffStr": "▼ -1.57",
+      "changePct": -0.12,
       "asOfLocal": "집계 기준 확인 중",
       "asOfKst": "집계 기준 확인 중",
       "stale": false,
-      "updatedAt": "2026-12-28T17:37:01.083Z"
+      "updatedAt": "2026-12-29T07:00:48.764Z"
     }
   ],
   "extraMarket": [
@@ -108,222 +108,160 @@
       "name": "달러인덱스",
       "unit": "",
       "priceStr": "106.46",
-      "changePct": 0.38,
-      "diff": 0.4,
+      "changePct": 0.06,
+      "diff": 0.061,
       "stale": false
     },
     {
       "key": "USDJPY",
       "name": "엔/달러",
       "unit": "엔",
-      "priceStr": "162.67",
-      "changePct": 0.53,
-      "diff": 0.859,
+      "priceStr": "162.71",
+      "changePct": 0.5,
+      "diff": 0.805,
       "stale": false
     },
     {
       "key": "GOLD",
       "name": "금",
       "unit": "달러",
-      "priceStr": "3,604.0",
-      "changePct": -1.17,
-      "diff": -42.7,
+      "priceStr": "3,628.7",
+      "changePct": 0.71,
+      "diff": 25.6,
       "stale": false
     },
     {
       "key": "WTI",
       "name": "WTI 유가",
       "unit": "달러",
-      "priceStr": "79.59",
-      "changePct": -1.66,
-      "diff": -1.34,
+      "priceStr": "80.62",
+      "changePct": 0.91,
+      "diff": 0.73,
       "stale": false
     },
     {
       "key": "BTC",
       "name": "비트코인",
       "unit": "달러",
-      "priceStr": "48,536",
-      "changePct": -1.42,
-      "diff": -700.7,
+      "priceStr": "48,875",
+      "changePct": -0.74,
+      "diff": -362.1,
       "stale": false
     }
   ],
   "issues": [
     {
-      "cat": "국내증시",
-      "tag": "코스피 5,139.09 (-2.05%)",
-      "title": "코스피 2%대 급락, 개인 배당락 전 2조원대 순매도",
-      "desc": "12월 28일 한국 정규장 마감 기준 코스피는 개인의 2조원대 대규모 순매도세가 집중되며 5,139.09로 급락했습니다. 반면 코스닥은 737.70으로 강보합 마감하며 차별화된 흐름을 보였습니다."
+      "cat": "증시",
+      "tag": "코스피 5,238.44 (+1.93%) · 코스닥 761.80 (+3.27%)",
+      "title": "국내 증시 동반 상승 마감, 정부의 주가 누르기 방지 기준 마련 추진",
+      "desc": "12월 29일 국내 증시는 코스피와 코스닥 모두 큰 폭으로 상승하며 마감했습니다. 정부가 배당 및 자사주 소각 평가와 물납 검토 등 주가 누르기를 방지하기 위한 기준 마련에 나선 점이 증시에 긍정적으로 작용했습니다. 다만 개인 투자자의 누적 손실 규모와 본전 회복에 대한 시장의 관심도 지속되는 모습입니다."
     },
     {
-      "cat": "글로벌증시",
-      "tag": "나스닥 -0.7% · S&P500 -0.35%",
-      "title": "12월 28일 뉴욕증시 하락 마감 및 지정학적 리스크 부각",
-      "desc": "12월 28일(월) 뉴욕증시는 S&P 500이 7,405.03으로 0.35% 하락했고 나스닥은 25,009.75로 0.7% 하락했습니다. 트럼프의 쿠바 공습 등 지정학적 긴장이 고조되며 글로벌 증시의 산타랠리에 제동이 걸렸습니다."
+      "cat": "외환",
+      "tag": "원/달러 환율 1,331.68원 (▼ -1.57)",
+      "title": "원/달러 환율 하락 안정세 속 글로벌 시장 혼조세",
+      "desc": "원/달러 환율은 전일 대비 소폭 하락한 1,331.68원을 기록하며 안정세를 보였습니다. 12월 28일 뉴욕증시는 S&P 500과 나스닥이 각각 소폭 하락한 반면 필라델피아 반도체 지수는 상승세를 기록하는 등 혼조세로 마감되었습니다. 미 10년물 금리와 달러인덱스는 소폭 상승하며 시장의 경계감이 유지되고 있습니다."
     },
     {
-      "cat": "외환시장",
-      "tag": "원/달러 환율 1,337.87원",
-      "title": "지정학적 충격과 쿠바 공습 여파에 환율 상승세",
-      "desc": "지정학적 리스크와 쿠바 공습 여파로 안전자산 선호가 강화되면서 12월 28일 원/달러 환율은 1,337.87원으로 상승했습니다. 달러인덱스 또한 106.46으로 동반 강세를 나타냈습니다."
+      "cat": "정책",
+      "tag": "블록체인 규제 완화 · 소득세 과표 물가연동제",
+      "title": "금융권 블록체인 규제 완화와 세제 개편 움직임 주목",
+      "desc": "금융권의 블록체인 활용 빗장이 풀리며 송금 및 결제 분야의 망분리 규제가 완화될 예정입니다. 이와 함께 소득세 과표 물가연동제 추진 등 월급쟁이 세 부담을 낮추기 위한 정책적 변화도 함께 다뤄지고 있습니다. 이는 향후 자산관리 및 금융 생태계 전반에 새로운 변화 요인으로 작용할 전망입니다."
     }
   ],
-  "talkingPoint": "12월 28일 한국 정규장 마감 기준 코스피는 전 거래일 대비 107.34포인트 내린 5,139.09를 기록하며 2.05% 급락했습니다. 코스닥은 737.70으로 강보합세를 지켰으나 코스피의 낙폭이 컸습니다. 12월 28일(월) 뉴욕증시 역시 S&P 500이 7,405.03으로 0.35% 내렸고 나스닥은 25,009.75로 0.7% 하락 마감했습니다. 원/달러 환율은 1,337.87원으로 1.62원 올랐고 미 10년물 금리는 5.04%를 기록했습니다.\n\n국내 증시의 급락은 배당락을 앞두고 개인이 2조원대 물량을 대거 순매도한 수급 요인이 직접적인 원인으로 작용했습니다. 이와 함께 트럼프의 쿠바 공습 등 돌발적인 지정학적 이슈가 불거지면서 글로벌 시장 전반에 경계감이 확산되었습니다. 달러인덱스가 106.46으로 상승하고 WTI 유가는 79.59달러로 하락하는 등 원자재와 환율 시장에서도 위험 회피 심리가 반영되었습니다.\n\n다가오는 일정으로는 12월 31일 국내 증시 연말 휴장과 1월 1일 신년 휴장이 예정되어 있습니다. 연초에는 1월 6일 KB금융 기업설명회와 1월 8일 미국의 12월 고용보고서 발표가 대기하고 있습니다. 연휴를 앞둔 국내외 시장의 수급 변화와 매크로 지표의 흐름을 차분히 관찰할 시점입니다.",
+  "talkingPoint": "12월 29일 국내 증시는 코스피가 5,238.44포인트로 1.93% 상승하고 코스닥도 761.80포인트로 3.27% 오르며 강세로 마감했습니다. 원/달러 환율은 1,331.68원으로 소폭 하락했고 앞서 12월 28일(월) 뉴욕증시는 S&P 500이 0.16%, 나스닥이 0.38% 하락한 반면 필라델피아 반도체 지수는 0.84% 상승하며 혼조세를 보였습니다.\n\n미국 10년물 금리는 5.04%로 1bp 상승했고 달러인덱스는 106.46을 기록했습니다. 국내 증시는 정부의 배당 및 자사주 소각 평가 등 주가 누르기 방지 기준 마련 추진 소식이 전해지며 투자 심리에 긍정적인 영향을 미쳤습니다. 국제 유가는 WTI 기준 80.62달러로 상승했고 금 가격도 3,628.7달러로 오르며 안전자산 선호와 인플레이션 압력이 혼재된 흐름을 나타냈습니다.\n\n다가오는 일정으로는 12월 31일 국내 증시 연말 휴장과 1월 1일 국내 및 미국 증시 휴장일이 예정되어 있습니다. 새해 1월 6일에는 KB금융의 기업설명회가 있고 1월 8일에는 미국의 12월 고용보고서 발표가 대기하고 있습니다. 연말 휴장을 앞두고 주요 매크로 지표 발표와 고용 시장 동향이 향후 증시 방향성을 가늠할 주요 변수가 될 것으로 보입니다.",
   "topNews": [
     {
-      "title": "코스피 2.05% 급락…개인, 배당락 전 2조원대 순매도",
-      "press": "재경일보",
-      "url": "https://news.jkn.co.kr/post/1204087",
-      "timestamp": 1798452574000,
-      "date": "2026.12.28 19:09",
+      "title": "개인 28조 손실·외국인 48조 이익… 코스피 7700선 넘어야 본전",
+      "press": "천지일보",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3461473",
+      "timestamp": 1798503860000,
+      "date": "2026.12.29 09:24",
       "tags": [
         "증시"
       ],
       "tagSource": "ai",
-      "coverage": 22,
+      "coverage": 19,
       "scope": "국내",
       "outlets": [
-        "재경일보",
-        "https://www.newscenterkorea.com/",
-        "자본시장뉴스",
-        "한국면세뉴스",
-        "강원도민일보",
-        "포커스타임즈"
+        "천지일보",
+        "워크투데이",
+        "서울타임즈뉴스",
+        "리더스팩트",
+        "뉴스1",
+        "재경일보"
       ],
-      "rssDate": "2026.12.28 19:09",
-      "timeSource": "rss",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nZlY2M05nQU1nLU1XM1drN0ZzSW91OHBRTFZoQUNCQkdPbmFuSVVET1ZLdHZGcENhZ0JUT3MyWEV6Z0RodG5mekZNQQ?oc=5",
-      "shortUrl": "https://is.gd/r8KVfc"
+      "rssDate": "2026.12.29 09:24",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzRmFUSjhLMV8zWjB3WTI3d0I3c3Q2NTN4UW51NDlHWkVFeDNIVmJnSy1BTkFMU1hsQ3dFQjlFSm9QWVdIVy1UWjUyOHF5dWNoRDJtYndxcEt1R3VBZW81ZlZ0TkZQNTVxVUE?oc=5",
+      "shortUrl": "https://is.gd/W9cjbc"
     },
     {
-      "title": "“주가 누르기 방지법 자·손자회사에도 적용”",
-      "press": "에너지경제신문",
-      "url": "https://www.ekn.kr/web/view.php?key=20261228025388600",
-      "timestamp": 1798434676000,
-      "date": "2026.12.28 14:11",
+      "title": "정부 ‘주가 누르기’ 방지 기준 마련…배당·자사주 소각 평가하고 물납 검토",
+      "press": "산경일보",
+      "url": "https://www.sankyungilbo.com/news/articleView.html?idxno=545595",
+      "timestamp": 1798434800000,
+      "date": "2026.12.28 14:13",
       "tags": [
         "증시",
         "TAX"
       ],
       "tagSource": "ai",
-      "coverage": 9,
+      "coverage": 10,
       "scope": "국내",
       "outlets": [
-        "에너지경제신문",
-        "파이낸셜뉴스",
-        "부산일보",
-        "재경일보",
-        "K뉴스통신",
-        "산경일보"
+        "산경일보",
+        "코리아리포트",
+        "금융소비자뉴스",
+        "뉴시스",
+        "포커스경제",
+        "K뉴스통신"
       ],
-      "rssDate": "2026.12.28 14:11",
+      "rssDate": "2026.12.28 14:13",
       "timeSource": "meta",
-      "googleUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoRkNoZEpuMktYdGk3ZGJZZzAyUVEyNTFuTllfVmdGRThaVUFiOHlMWlpXTlpMNmlSMndaaFpGMXlUemtQckU5Sl85c2x5b20xcjNXNXBNNmxZWldzbk1aYzN6Zw?oc=5",
-      "shortUrl": "https://is.gd/4wrJbM"
+      "googleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54b0dJQzNQY2swUFp6aDBlNXdrcXdwRkhORXRUalo0ZGdEdVJiUDdtbmJoSTVYQzBOeVhleTdoaWNReThzM3FzSmhkY1lESjUwbmdvYW41eV9WcXdxTkpsYTlER0ZSbm91bUpBYTd6emw?oc=5",
+      "shortUrl": "https://is.gd/Nducct"
     },
     {
-      "title": "황병우 iM금융 회장 연임…\"시중금융그룹 안착 적임자\"",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122868521",
-      "timestamp": 1798416000000,
-      "date": "2026.12.28 09:00",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai",
-      "coverage": 3,
-      "scope": "국내",
-      "outlets": [
-        "한국경제",
-        "매일경제",
-        "연합뉴스"
-      ],
-      "rssDate": "2026.12.28 19:55",
-      "timeSource": "meta",
-      "shortUrl": "https://is.gd/7nYEoW"
-    },
-    {
-      "title": "신임 금감원 수석부원장에 안창국",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122864961",
-      "timestamp": 1798416000000,
-      "date": "2026.12.28 09:00",
-      "tags": [
-        "매크로"
-      ],
-      "tagSource": "ai",
-      "coverage": 3,
-      "scope": "국내",
-      "outlets": [
-        "한국경제",
-        "매일경제",
-        "연합뉴스"
-      ],
-      "rssDate": "2026.12.28 17:53",
-      "timeSource": "meta",
-      "shortUrl": "https://is.gd/UsCHSi"
-    },
-    {
-      "title": "외환당국·국민연금 외환스왑 1년 연장",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12244427",
-      "timestamp": 1798447360000,
-      "date": "2026.12.28 17:42",
+      "title": "원·달러 환율 5.5원 내린 1330.3원",
+      "press": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612291537363894",
+      "timestamp": 1798526350000,
+      "date": "2026.12.29 15:39",
       "tags": [
         "외환"
       ],
       "tagSource": "ai",
-      "coverage": 3,
+      "coverage": 2,
       "scope": "국내",
       "outlets": [
-        "매일경제",
         "파이낸셜뉴스",
         "연합뉴스"
       ],
-      "rssDate": "2026.12.28 17:42",
+      "rssDate": "2026.12.29 15:39",
       "timeSource": "meta",
-      "shortUrl": "https://is.gd/CbDmn4"
+      "shortUrl": "https://is.gd/iejHMj"
     },
     {
-      "title": "DN솔루션즈, BNK경남은행과 맞손…협력기업 금융지원",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261228153500003",
-      "timestamp": 1798449523000,
-      "date": "2026.12.28 18:18",
+      "title": "금융권 블록체인 활용 빗장 푼다…송금·결제 망분리 규제 완화",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12244983",
+      "timestamp": 1798519621000,
+      "date": "2026.12.29 13:47",
       "tags": [
+        "증시",
         "매크로"
       ],
       "tagSource": "ai",
       "coverage": 2,
       "scope": "국내",
       "outlets": [
-        "연합뉴스",
-        "매일경제"
-      ],
-      "rssDate": "2026.12.28 18:18",
-      "timeSource": "meta",
-      "shortUrl": "https://is.gd/22k4BH"
-    },
-    {
-      "title": "IPARK현대산업개발, 용산 강변강서 재건축 수주…올해 누적 6.8조원",
-      "press": "한국경제",
-      "url": "https://www.hankyung.com/article/202612286056i",
-      "timestamp": 1798416000000,
-      "date": "2026.12.28 09:00",
-      "tags": [
-        "부동산"
-      ],
-      "tagSource": "ai",
-      "coverage": 2,
-      "scope": "국내",
-      "outlets": [
-        "한국경제",
+        "매일경제",
         "연합뉴스"
       ],
-      "rssDate": "2026.12.28 18:10",
+      "rssDate": "2026.12.29 13:47",
       "timeSource": "meta",
-      "shortUrl": "https://is.gd/aiycus"
+      "shortUrl": "https://is.gd/J7Aq6Y"
     },
     {
       "title": "\"1월은 비수기? 다 옛말\"…새해 첫 달부터 1만6000가구 쏟아진다",
@@ -344,11 +282,69 @@
       "rssDate": "2026.12.28 14:41",
       "timeSource": "meta",
       "shortUrl": "https://is.gd/dv2Mcm"
+    },
+    {
+      "title": "[특징주] 안랩, 8거래일만에 하락 마감…코스닥 시총 9위(종합)",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229042051008",
+      "timestamp": 1798526584000,
+      "date": "2026.12.29 15:43",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 1,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.29 15:43",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/cXegoB"
+    },
+    {
+      "title": "[특징주] 고려아연, 3% 하락 마감…경영권 분쟁 소강 가능성(종합)",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229049451008",
+      "timestamp": 1798526523000,
+      "date": "2026.12.29 15:42",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 1,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.29 15:42",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/Sq7miu"
+    },
+    {
+      "title": "[특징주] '태양광 생산량 조정' 中발표에 국내 관련주 급등(종합)",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229095651008",
+      "timestamp": 1798526492000,
+      "date": "2026.12.29 15:41",
+      "tags": [
+        "증시",
+        "원자재"
+      ],
+      "tagSource": "ai",
+      "coverage": 1,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.29 15:41",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/g1Ycwq"
     }
   ],
   "assetChecks": {
     "framework": "assets",
-    "generatedAt": "2026-12-28T17:39:19.054Z",
+    "generatedAt": "2026-12-29T07:02:34.639Z",
     "model": "gemini-3.5-flash-lite",
     "cards": [
       {
@@ -358,15 +354,15 @@
           {
             "key": "KOSPI",
             "name": "코스피",
-            "priceStr": "5,139.09",
-            "changePct": -2.05,
+            "priceStr": "5,238.44",
+            "changePct": 1.93,
             "unit": ""
           },
           {
             "key": "KOSDAQ",
             "name": "코스닥",
-            "priceStr": "737.70",
-            "changePct": 0.06,
+            "priceStr": "761.80",
+            "changePct": 3.27,
             "unit": ""
           }
         ],
@@ -388,34 +384,34 @@
         ],
         "news": [
           {
-            "title": "코스피 2.05% 급락…개인, 배당락 전 2조원대 순매도",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nZlY2M05nQU1nLU1XM1drN0ZzSW91OHBRTFZoQUNCQkdPbmFuSVVET1ZLdHZGcENhZ0JUT3MyWEV6Z0RodG5mekZNQQ?oc=5",
-            "press": "재경일보",
-            "coverage": 22
+            "title": "개인 28조 손실·외국인 48조 이익… 코스피 7700선 넘어야 본전",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzRmFUSjhLMV8zWjB3WTI3d0I3c3Q2NTN4UW51NDlHWkVFeDNIVmJnSy1BTkFMU1hsQ3dFQjlFSm9QWVdIVy1UWjUyOHF5dWNoRDJtYndxcEt1R3VBZW81ZlZ0TkZQNTVxVUE?oc=5",
+            "press": "천지일보",
+            "coverage": 19
           },
           {
-            "title": "“주가 누르기 방지법 자·손자회사에도 적용”",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoRkNoZEpuMktYdGk3ZGJZZzAyUVEyNTFuTllfVmdGRThaVUFiOHlMWlpXTlpMNmlSMndaaFpGMXlUemtQckU5Sl85c2x5b20xcjNXNXBNNmxZWldzbk1aYzN6Zw?oc=5",
-            "press": "에너지경제신문",
-            "coverage": 9
+            "title": "정부 ‘주가 누르기’ 방지 기준 마련…배당·자사주 소각 평가하고 물납 검토",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54b0dJQzNQY2swUFp6aDBlNXdrcXdwRkhORXRUalo0ZGdEdVJiUDdtbmJoSTVYQzBOeVhleTdoaWNReThzM3FzSmhkY1lESjUwbmdvYW41eV9WcXdxTkpsYTlER0ZSbm91bUpBYTd6emw?oc=5",
+            "press": "산경일보",
+            "coverage": 10
           },
           {
-            "title": "황병우 iM금융 회장 연임…\"시중금융그룹 안착 적임자\"",
-            "url": "https://www.hankyung.com/article/2026122868521",
-            "press": "한국경제",
-            "coverage": 3
+            "title": "금융권 블록체인 활용 빗장 푼다…송금·결제 망분리 규제 완화",
+            "url": "https://www.mk.co.kr/news/economy/12244983",
+            "press": "매일경제",
+            "coverage": 2
           },
           {
-            "title": "빛줄기 뻗은 여의도…2027년 정미년 증시에 훈풍 불길",
-            "url": "https://www.hankyung.com/article/202612286983i",
-            "press": "한국경제",
+            "title": "[특징주] 안랩, 8거래일만에 하락 마감…코스닥 시총 9위(종합)",
+            "url": "https://www.yna.co.kr/view/AKR20261229042051008",
+            "press": "연합뉴스",
             "coverage": 1
           }
         ],
         "level": "변동 큼",
-        "headline": "코스피 2.05% 급락, 배당락 앞둔 개인 순매도",
-        "analysis": "12월 28일(월) 코스피는 개인의 2조원대 순매도 영향으로 2.05% 하락한 5,139.09를 기록한 반면, 코스닥은 737.70으로 0.06% 소폭 상승 마감했다. 주가 누르기 방지법이 자·손자회사에도 적용된다는 소식과 함께 iM금융 회장 연임 소식이 전해졌다.",
-        "watch": "1월 1일(금) 국내 증시 휴장일과 1월 6일(수) KB금융 기업설명회(IR) 일정을 앞두고 있다.",
+        "headline": "코스피 5,238선 마감 및 주주가치 제고 정책 주목",
+        "analysis": "12월 29일(화) 코스피는 5,238.44(+1.93%), 코스닥은 761.80(+3.27%)으로 마감했습니다. 정부가 배당과 자사주 소각을 평가하고 물납을 검토하는 등 '주가 누르기' 방지 기준을 마련한다는 소식이 전해진 가운데, 개인의 누적 손실과 외국인의 이익 대조 보도가 이어졌습니다.",
+        "watch": "1월 6일 예정된 KB금융 기업설명회(IR)와 관련 제도 구체화 과정을 지켜봐야 합니다.",
         "textBy": "ai"
       },
       {
@@ -425,22 +421,22 @@
           {
             "key": "SP500",
             "name": "S&P 500",
-            "priceStr": "7,405.03",
-            "changePct": -0.35,
+            "priceStr": "7,418.97",
+            "changePct": -0.16,
             "unit": ""
           },
           {
             "key": "NASDAQ",
             "name": "나스닥",
-            "priceStr": "25,009.75",
-            "changePct": -0.7,
+            "priceStr": "25,090.63",
+            "changePct": -0.38,
             "unit": ""
           },
           {
             "key": "SOX",
             "name": "필라델피아 반도체",
-            "priceStr": "9,675.40",
-            "changePct": -0.7,
+            "priceStr": "9,825.07",
+            "changePct": 0.84,
             "unit": ""
           }
         ],
@@ -460,24 +456,11 @@
             "when": "1/8(금)"
           }
         ],
-        "news": [
-          {
-            "title": "트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만]",
-            "url": "https://www.hankyung.com/article/202612297029i",
-            "press": "한국경제",
-            "coverage": 1
-          },
-          {
-            "title": "트럼프도 반대한 '中반도체봉쇄법'1월 성립…삼성·SK에도 불똥",
-            "url": "https://www.hankyung.com/article/202612286987i",
-            "press": "한국경제",
-            "coverage": 1
-          }
-        ],
+        "news": [],
         "level": "주목",
-        "headline": "트럼프 쿠바 공습 및 반도체법 우려로 뉴욕증시 하락",
-        "analysis": "12월 28일(월) 뉴욕증시는 트럼프의 쿠바 공습 소식에 산타랠리가 급제동이 걸리며 S&P 500은 7,405.03으로 0.35%, 나스닥은 25,009.75로 0.7% 하락했다. 트럼프도 반대한 중국 반도체 봉쇄법이 1월 성립될 예정이라는 소식이 전해지며 필라델피아 반도체 지수도 9,675.40으로 0.7% 내렸다.",
-        "watch": "1월 1일(금) 미국 증시 휴장일과 1월 8일(금) 예정된 미국 고용보고서를 주시해야 한다.",
+        "headline": "12월 28일 뉴욕증시 혼조세 마감, 반도체는 상승",
+        "analysis": "12월 28일(월) 뉴욕증시는 S&P 500이 7,418.97(-0.16%), 나스닥이 25,090.63(-0.38%)으로 소폭 하락한 반면, 필라델피아 반도체는 9,825.07(+0.84%)로 상승 마감했습니다. 연말 휴장일을 앞두고 지수별로 차별화된 움직임을 보였습니다.",
+        "watch": "1월 1일 휴장 이후 1월 8일 발표될 미국 고용보고서를 주시해야 합니다.",
         "textBy": "ai"
       },
       {
@@ -512,22 +495,34 @@
         ],
         "news": [
           {
-            "title": "신임 금감원 수석부원장에 안창국",
-            "url": "https://www.hankyung.com/article/2026122864961",
-            "press": "한국경제",
-            "coverage": 3
+            "title": "금융권 블록체인 활용 빗장 푼다…송금·결제 망분리 규제 완화",
+            "url": "https://www.mk.co.kr/news/economy/12244983",
+            "press": "매일경제",
+            "coverage": 2
           },
           {
-            "title": "DN솔루션즈, BNK경남은행과 맞손…협력기업 금융지원",
-            "url": "https://www.yna.co.kr/view/AKR20261228153500003",
+            "title": "내년 실업급여 보험료율 0.2%p 인상…상·하한 역전 방지장치 마련",
+            "url": "https://www.fnnews.com/news/202612291510406690",
+            "press": "파이낸셜뉴스",
+            "coverage": 1
+          },
+          {
+            "title": "재경부, 공급망 안정화 선도사업자 28개 신규 선정…누적 244개",
+            "url": "https://www.yna.co.kr/view/AKR20261229127000002",
             "press": "연합뉴스",
-            "coverage": 2
+            "coverage": 1
+          },
+          {
+            "title": "월급쟁이 세 부담 낮춘다…소득세 과표 물가연동제 추진",
+            "url": "https://www.yna.co.kr/view/AKR20261229120000002",
+            "press": "연합뉴스",
+            "coverage": 1
           }
         ],
         "level": "평이",
-        "headline": "미국 국채 금리 소폭 상승, 평이한 흐름 유지",
-        "analysis": "12월 28일(월) 미국 10년물 금리는 5.04%, 5년물 금리는 4.87%로 각각 1bp씩 상승했다. 국내에서는 신임 금감원 수석부원장 임명과 DN솔루션즈의 BNK경남은행 협력기업 금융지원 소식이 있었다.",
-        "watch": "1월 8일(금) 발표되는 미국 고용보고서가 금리 방향성을 가를 주요 변수다.",
+        "headline": "미 10년물 금리 5.04% 기록하며 소폭 상승",
+        "analysis": "미 10년물 금리는 5.04%(+1bp), 5년물 금리는 4.87%(+1bp)로 전 거래일 대비 소폭 올랐습니다. 국내에서는 금융권 블록체인 규제 완화와 소득세 과표 물가연동제 추진 등의 정책 뉴스가 있었습니다.",
+        "watch": "1월 8일 발표되는 미국의 비농업 고용 및 실업률 지표가 채권 금리 방향성을 결정할 변수입니다.",
         "textBy": "ai"
       },
       {
@@ -537,44 +532,38 @@
           {
             "key": "USDKRW",
             "name": "원/달러 환율",
-            "priceStr": "1,337.87",
-            "changePct": 0.12,
+            "priceStr": "1,331.68",
+            "changePct": -0.12,
             "unit": ""
           },
           {
             "key": "DXY",
             "name": "달러인덱스",
             "priceStr": "106.46",
-            "changePct": 0.38,
+            "changePct": 0.06,
             "unit": ""
           },
           {
             "key": "USDJPY",
             "name": "엔/달러",
-            "priceStr": "162.67",
-            "changePct": 0.53,
+            "priceStr": "162.71",
+            "changePct": 0.5,
             "unit": "엔"
           }
         ],
         "events": [],
         "news": [
           {
-            "title": "외환당국·국민연금 외환스왑 1년 연장",
-            "url": "https://www.mk.co.kr/news/economy/12244427",
-            "press": "매일경제",
-            "coverage": 3
-          },
-          {
-            "title": "“쿠바 공습 영향”…원·달러 환율 1340원 돌파",
-            "url": "https://www.mk.co.kr/news/economy/12244321",
-            "press": "매일경제",
-            "coverage": 3
+            "title": "원·달러 환율 5.5원 내린 1330.3원",
+            "url": "https://www.fnnews.com/news/202612291537363894",
+            "press": "파이낸셜뉴스",
+            "coverage": 2
           }
         ],
         "level": "주목",
-        "headline": "쿠바 공습 영향으로 원·달러 환율 1,340원 돌파",
-        "analysis": "12월 28일(월) 원/달러 환율은 0.12% 오른 1,337.87원을 기록했으며 트럼프의 쿠바 공습 영향으로 장중 1,340원을 돌파했다. 달러인덱스는 106.46으로 0.38% 상승했고, 엔/달러 환율은 162.67엔으로 0.53% 올랐으며, 외환당국과 국민연금의 외환스왑 1년 연장 소식도 전해졌다.",
-        "watch": "지정학적 리스크에 따른 달러화 흐름과 외환당국 움직임을 계속 살펴야 한다.",
+        "headline": "원/달러 환율 1,331원대 및 달러인덱스 보합세",
+        "analysis": "12월 29일 원/달러 환율은 1,331.68(-0.12%)로 하락했고, 달러인덱스는 106.46(+0.06%)으로 소폭 올랐습니다. 엔/달러 환율은 162.71엔(+0.5%)으로 상승세를 나타냈습니다.",
+        "watch": "글로벌 달러 흐름과 연말외환시장 수급 변화를 지속해서 확인해야 합니다.",
         "textBy": "ai"
       },
       {
@@ -584,31 +573,31 @@
           {
             "key": "GOLD",
             "name": "금",
-            "priceStr": "3,604.0",
-            "changePct": -1.17,
+            "priceStr": "3,628.7",
+            "changePct": 0.71,
             "unit": "달러"
           },
           {
             "key": "WTI",
             "name": "WTI 유가",
-            "priceStr": "79.59",
-            "changePct": -1.66,
+            "priceStr": "80.62",
+            "changePct": 0.91,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [
           {
-            "title": "\"전쟁 나면 금사라\"옛말 되나…고점 대비 35% 추락",
-            "url": "https://www.hankyung.com/article/202612286919i",
-            "press": "한국경제",
+            "title": "[특징주] '태양광 생산량 조정' 中발표에 국내 관련주 급등(종합)",
+            "url": "https://www.yna.co.kr/view/AKR20261229095651008",
+            "press": "연합뉴스",
             "coverage": 1
           }
         ],
-        "level": "주목",
-        "headline": "금과 유가 동반 하락, 금은 고점 대비 35% 하락",
-        "analysis": "12월 28일(월) 금 가격은 3,604.0달러로 1.17% 하락했으며, 전쟁 시 안전자산이라는 옛말과 달리 고점 대비 35% 추락했다. WTI 유가도 79.59달러로 1.66% 하락 마감했다.",
-        "watch": "글로벌 지정학적 이슈와 원자재 수급 상황의 변화를 모니터링해야 한다.",
+        "level": "평이",
+        "headline": "금과 유가 동반 상승, 중국 태양광 발표 영향",
+        "analysis": "금은 3,628.7달러(+0.71%), WTI 유가는 80.62달러(+0.91%)로 각각 상승 마감했습니다. 중국의 태양광 생산량 조정 발표로 국내 관련주가 급등하는 등 원자재 및 관련 산업의 변동성이 나타났습니다.",
+        "watch": "주요 원자재 가격의 수급 요인과 중국발 정책 뉴스를 점검해야 합니다.",
         "textBy": "ai"
       },
       {
@@ -618,49 +607,37 @@
           {
             "key": "BTC",
             "name": "비트코인",
-            "priceStr": "48,536",
-            "changePct": -1.42,
+            "priceStr": "48,875",
+            "changePct": -0.74,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [
           {
-            "title": "IPARK현대산업개발, 용산 강변강서 재건축 수주…올해 누적 6.8조원",
-            "url": "https://www.hankyung.com/article/202612286056i",
-            "press": "한국경제",
-            "coverage": 2
-          },
-          {
             "title": "\"1월은 비수기? 다 옛말\"…새해 첫 달부터 1만6000가구 쏟아진다",
             "url": "https://www.hankyung.com/article/202612285610i",
             "press": "한국경제",
             "coverage": 2
-          },
-          {
-            "title": "어머니 집 물려받았는데…무주택자라면 취득세 0.8%",
-            "url": "https://www.hankyung.com/article/202612286881i",
-            "press": "한국경제",
-            "coverage": 1
           }
         ],
         "level": "평이",
-        "headline": "비트코인 하락 및 주택시장 재건축 수주 이어져",
-        "analysis": "비트코인은 48,536달러로 1.42% 하락했다. 부동산 시장에서는 IPARK현대산업개발의 용산 강변강서 재건축 수주로 올해 누적 6.8조원을 기록했으며, 새해 첫 달부터 1만6천가구 분양이 예고되고 무주택자 상속 취득세 관련 소식이 전해졌다.",
-        "watch": "1월 비수기 우려를 깨고 공급되는 신규 분양 물량과 시장 반응을 주시해야 한다.",
+        "headline": "비트코인 하락 및 연초 부동산 공급 물량 예고",
+        "analysis": "비트코인은 48,875달러(-0.74%)로 하락했습니다. 부동산 부문에서는 새해 첫 달부터 전국적으로 1만 6,000가구의 분양 물량이 쏟아지며 비수기 우식을 지우는 움직임이 나타났습니다.",
+        "watch": "1월 예정된 신규 부동산 물량의 청약 성적과 가상자산 가격 변동성을 확인해야 합니다.",
         "textBy": "ai"
       }
     ],
     "taxNews": [
       {
-        "title": "“주가 누르기 방지법 자·손자회사에도 적용”",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoRkNoZEpuMktYdGk3ZGJZZzAyUVEyNTFuTllfVmdGRThaVUFiOHlMWlpXTlpMNmlSMndaaFpGMXlUemtQckU5Sl85c2x5b20xcjNXNXBNNmxZWldzbk1aYzN6Zw?oc=5",
-        "press": "에너지경제신문",
-        "coverage": 9
+        "title": "정부 ‘주가 누르기’ 방지 기준 마련…배당·자사주 소각 평가하고 물납 검토",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54b0dJQzNQY2swUFp6aDBlNXdrcXdwRkhORXRUalo0ZGdEdVJiUDdtbmJoSTVYQzBOeVhleTdoaWNReThzM3FzSmhkY1lESjUwbmdvYW41eV9WcXdxTkpsYTlER0ZSbm91bUpBYTd6emw?oc=5",
+        "press": "산경일보",
+        "coverage": 10
       },
       {
-        "title": "IPARK현대산업개발, 용산 강변강서 재건축 수주…올해 누적 6.8조원",
-        "url": "https://www.hankyung.com/article/202612286056i",
+        "title": "\"1월은 비수기? 다 옛말\"…새해 첫 달부터 1만6000가구 쏟아진다",
+        "url": "https://www.hankyung.com/article/202612285610i",
         "press": "한국경제",
         "coverage": 2
       }
