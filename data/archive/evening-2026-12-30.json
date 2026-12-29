@@ -1,0 +1,662 @@
+{
+  "edition": "EVENING",
+  "generatedAt": "2026-12-29T15:45:04.211Z",
+  "generatedAtKST": "2026.12.30 00:45",
+  "sourceStatus": {
+    "market": "ok",
+    "news": "ok",
+    "summary": "ai-gemini",
+    "summaryModel": "gemini-3.5-flash-lite"
+  },
+  "market": [
+    {
+      "key": "KOSPI",
+      "name": "코스피",
+      "group": "domestic",
+      "priceStr": "5,238.44",
+      "diffStr": "▲ +99.35",
+      "changePct": 1.93,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.29 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-29T15:41:14.059Z"
+    },
+    {
+      "key": "KOSDAQ",
+      "name": "코스닥",
+      "group": "domestic",
+      "priceStr": "761.80",
+      "diffStr": "▲ +24.10",
+      "changePct": 3.27,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.29 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-29T15:41:14.059Z"
+    },
+    {
+      "key": "SP500",
+      "name": "S&P 500",
+      "group": "global",
+      "priceStr": "7,404.23",
+      "diffStr": "▼ -14.74",
+      "changePct": -0.2,
+      "asOfLocal": "현지 12.29 16:00 마감",
+      "asOfKst": "한국 12.30 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-29T15:41:14.059Z"
+    },
+    {
+      "key": "NASDAQ",
+      "name": "나스닥",
+      "group": "global",
+      "priceStr": "25,077.19",
+      "diffStr": "▼ -13.44",
+      "changePct": -0.05,
+      "asOfLocal": "현지 12.29 16:00 마감",
+      "asOfKst": "한국 12.30 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-29T15:41:14.059Z"
+    },
+    {
+      "key": "SOX",
+      "name": "필라델피아 반도체",
+      "group": "global",
+      "priceStr": "9,736.39",
+      "diffStr": "▼ -88.69",
+      "changePct": -0.9,
+      "asOfLocal": "현지 12.29 16:00 마감",
+      "asOfKst": "한국 12.30 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-29T15:41:14.059Z"
+    },
+    {
+      "key": "USDKRW",
+      "name": "원/달러 환율",
+      "group": "fx",
+      "priceStr": "1,331.56",
+      "diffStr": "▼ -1.69",
+      "changePct": -0.13,
+      "asOfLocal": "집계 기준 확인 중",
+      "asOfKst": "집계 기준 확인 중",
+      "stale": false,
+      "updatedAt": "2026-12-29T15:41:14.059Z"
+    }
+  ],
+  "extraMarket": [
+    {
+      "key": "US10Y",
+      "name": "미 10년물 금리",
+      "unit": "%",
+      "priceStr": "5.06",
+      "changePct": 0.48,
+      "diff": 0.024,
+      "chgStr": "+2bp",
+      "stale": false
+    },
+    {
+      "key": "US5Y",
+      "name": "미 5년물 금리",
+      "unit": "%",
+      "priceStr": "4.90",
+      "changePct": 0.57,
+      "diff": 0.028,
+      "chgStr": "+3bp",
+      "stale": false
+    },
+    {
+      "key": "DXY",
+      "name": "달러인덱스",
+      "unit": "",
+      "priceStr": "106.39",
+      "changePct": -0.01,
+      "diff": -0.013,
+      "stale": false
+    },
+    {
+      "key": "USDJPY",
+      "name": "엔/달러",
+      "unit": "엔",
+      "priceStr": "162.70",
+      "changePct": 0.49,
+      "diff": 0.79,
+      "stale": false
+    },
+    {
+      "key": "GOLD",
+      "name": "금",
+      "unit": "달러",
+      "priceStr": "3,575.3",
+      "changePct": -0.77,
+      "diff": -27.8,
+      "stale": false
+    },
+    {
+      "key": "WTI",
+      "name": "WTI 유가",
+      "unit": "달러",
+      "priceStr": "80.17",
+      "changePct": 0.35,
+      "diff": 0.28,
+      "stale": false
+    },
+    {
+      "key": "BTC",
+      "name": "비트코인",
+      "unit": "달러",
+      "priceStr": "48,195",
+      "changePct": -1.57,
+      "diff": -770.3,
+      "stale": false
+    }
+  ],
+  "issues": [
+    {
+      "cat": "국내증시",
+      "tag": "코스피 5,238.44 (▲1.93%) · 코스닥 761.80 (▲3.27%)",
+      "title": "코스피 5,200선 돌파 및 양대 시장 동반 강세 마감",
+      "desc": "12월 29일 국내 증시는 코스피가 1.93% 상승한 5,238.44에, 코스닥은 3.27% 상승한 761.80에 정규장을 마감했습니다. 반도체 호황과 수도권 경제 비중 확대 소식이 전해진 가운데 양시장 모두 큰 폭의 상승세를 기록했습니다. 원/달러 환율은 1,331.56원으로 소폭 하락하며 원화 강세 흐름을 보였습니다."
+    },
+    {
+      "cat": "해외증시",
+      "tag": "S&P500 -0.2% · 나스닥 -0.05% · 필라델피아 반도체 -0.9%",
+      "title": "12월 29일 뉴욕증시 혼조세 마감 및 반도체 약세",
+      "desc": "12월 29일(화) 뉴욕증시에서 S&P 500은 0.2% 하락한 7,404.23으로, 나스닥은 0.05% 하락한 25,077.19로 마감했습니다. 필라델피아 반도체 지수는 0.9% 내린 9,736.39를 기록하며 숨 고르기 장세를 나타냈습니다. 미 10년물 금리는 5.06%로 소폭 상승했습니다."
+    },
+    {
+      "cat": "제도·정책",
+      "tag": "국고채 219.8조원 발행 · 블록체인 규제 완화",
+      "title": "내년 국고채 발행 계획 발표 및 금융권 블록체인 규제 완화 추진",
+      "desc": "정부는 내년 219.8조원 규모의 국고채를 발행할 예정이며 1만원으로도 국채 투자가 가능해집니다. 또한 금융권의 송금 및 결제 망분리 규제가 완화되면서 블록체인 활용에 대한 빗장이 풀릴 전망입니다. 과표 하위 2구간 상향을 통한 감세 정책과 금융지주 슈퍼앱 경쟁도 주요 이슈로 다뤄졌습니다."
+    }
+  ],
+  "talkingPoint": "12월 29일 한국 정규장 마감 기준 코스피는 5,238.44로 1.93% 상승했고 코스닥은 761.80으로 3.27% 올랐습니다. 반면 12월 29일(화) 뉴욕증시에서는 S&P 500이 0.2% 하락하고 나스닥이 0.05% 내리는 등 혼조세를 보였으며 필라델피아 반도체 지수는 0.9% 하락했습니다. 원/달러 환율은 1,331.56원으로 전일 대비 내렸고 미 10년물 금리는 5.06%로 소폭 상승했습니다.\n\n국내 증시는 반도체 호황 기대감과 수급 유입에 힘입어 강한 상승 흐름을 보이며 마감했습니다. 뉴욕증시에서는 국채 금리 소폭 상승과 함께 숨 고르기 장세가 나타났으나 달러인덱스는 106.39로 전과 유사한 수준을 유지했습니다. WTI 유가는 0.35% 오른 80.17달러를 기록했고 금은 0.77% 하락한 3,575.3달러를 나타내며 원자재 가격은 엇갈린 방향성을 보였습니다.\n\n오는 12월 31일 국내 증시가 연말 휴장에 들어가며 1월 1일에는 국내외 증시가 모두 휴장합니다. 연휴 이후 1월 6일에는 KB금융 기업설명회가 예정되어 있으며 1월 8일에는 미국의 12월 비농업 고용보고서와 실업률 발표가 대기하고 있습니다. 연초 주요 경제 지표 발표를 앞두고 글로벌 금리 흐름과 고용 지표가 자산 시장에 미칠 영향을 점검할 시점입니다.",
+  "topNews": [
+    {
+      "title": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12245420",
+      "timestamp": 1798541154000,
+      "date": "2026.12.29 19:45",
+      "tags": [
+        "TAX"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "파이낸셜뉴스"
+      ],
+      "rssDate": "2026.12.29 19:45",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/20h7eN"
+    },
+    {
+      "title": "iM금융지주 황병우 회장 연임",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12244489",
+      "timestamp": 1798452503000,
+      "date": "2026.12.28 19:08",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.28 19:08",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/GcsErr"
+    },
+    {
+      "title": "내년엔 4500피? 7800피?…투자 고수들의 증시 전망 [2027 대예측]",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/stock/12245369",
+      "timestamp": 1798534573000,
+      "date": "2026.12.29 17:56",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.29 17:56",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/ILGb6x"
+    },
+    {
+      "title": "신한 슈퍼SOL 이용자 1300만명 돌파…금융지주 ‘슈퍼앱’ 경쟁 가열",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12244898",
+      "timestamp": 1798508619000,
+      "date": "2026.12.29 10:43",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.29 10:43",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/IFzBA4"
+    },
+    {
+      "title": "반도체 호황에 … 수도권 경제비중 53% 최대",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12245330",
+      "timestamp": 1798533486000,
+      "date": "2026.12.29 17:38",
+      "tags": [
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.29 17:38",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/XkHXy7"
+    },
+    {
+      "title": "내년 국고채 219.8조원 발행…1만원으로도 국채 투자",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229142900002",
+      "timestamp": 1798531203000,
+      "date": "2026.12.29 17:00",
+      "tags": [
+        "채권·금리"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "파이낸셜뉴스"
+      ],
+      "rssDate": "2026.12.29 17:00",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/A6dkax"
+    },
+    {
+      "title": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229140100002",
+      "timestamp": 1798528257000,
+      "date": "2026.12.29 16:10",
+      "tags": [
+        "외환"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "파이낸셜뉴스"
+      ],
+      "rssDate": "2026.12.29 16:10",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/ndA5Qh"
+    },
+    {
+      "title": "금융권 블록체인 활용 빗장 푼다…송금·결제 망분리 규제 완화",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12244983",
+      "timestamp": 1798519621000,
+      "date": "2026.12.29 13:47",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.29 13:47",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/J7Aq6Y"
+    }
+  ],
+  "assetChecks": {
+    "framework": "assets",
+    "generatedAt": "2026-12-29T15:45:04.211Z",
+    "model": "gemini-3.5-flash-lite",
+    "cards": [
+      {
+        "key": "kr_equity",
+        "name": "국내 주식",
+        "market": [
+          {
+            "key": "KOSPI",
+            "name": "코스피",
+            "priceStr": "5,238.44",
+            "changePct": 1.93,
+            "unit": ""
+          },
+          {
+            "key": "KOSDAQ",
+            "name": "코스닥",
+            "priceStr": "761.80",
+            "changePct": 3.27,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2027-01-01",
+            "kind": "kr_holiday",
+            "dday": 2,
+            "label": "국내 증시 휴장일",
+            "when": "1/1(금)"
+          },
+          {
+            "date": "2027-01-06",
+            "kind": "earnings_kr",
+            "dday": 7,
+            "label": "KB금융 기업설명회(IR)",
+            "when": "1/6(수)"
+          }
+        ],
+        "news": [
+          {
+            "title": "iM금융지주 황병우 회장 연임",
+            "url": "https://www.mk.co.kr/news/economy/12244489",
+            "press": "매일경제",
+            "coverage": 2
+          },
+          {
+            "title": "내년엔 4500피? 7800피?…투자 고수들의 증시 전망 [2027 대예측]",
+            "url": "https://www.mk.co.kr/news/stock/12245369",
+            "press": "매일경제",
+            "coverage": 2
+          },
+          {
+            "title": "신한 슈퍼SOL 이용자 1300만명 돌파…금융지주 ‘슈퍼앱’ 경쟁 가열",
+            "url": "https://www.mk.co.kr/news/economy/12244898",
+            "press": "매일경제",
+            "coverage": 2
+          },
+          {
+            "title": "금융권 블록체인 활용 빗장 푼다…송금·결제 망분리 규제 완화",
+            "url": "https://www.mk.co.kr/news/economy/12244983",
+            "press": "매일경제",
+            "coverage": 2
+          }
+        ],
+        "level": "변동 큼",
+        "headline": "코스피 상승 마감, 금융주 및 신기술 규제 완화 주목",
+        "analysis": "12월 29일(화) 코스피는 1.93% 오른 5,238.44로, 코스닥은 3.27% 상승한 761.80으로 마감했다. iM금융지주 황병우 회장 연임과 금융권 블록체인 활용 망분리 규제 완화 소식이 전해진 가운데, 금융지주의 슈퍼앱 경쟁 가열 뉴스가 보도되었다.",
+        "watch": "1월 1일(금) 휴장 이후 1월 6일(수) 예정된 KB금융 기업설명회(IR)를 살펴봐야 한다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "us_equity",
+        "name": "해외 주식",
+        "market": [
+          {
+            "key": "SP500",
+            "name": "S&P 500",
+            "priceStr": "7,404.23",
+            "changePct": -0.2,
+            "unit": ""
+          },
+          {
+            "key": "NASDAQ",
+            "name": "나스닥",
+            "priceStr": "25,077.19",
+            "changePct": -0.05,
+            "unit": ""
+          },
+          {
+            "key": "SOX",
+            "name": "필라델피아 반도체",
+            "priceStr": "9,736.39",
+            "changePct": -0.9,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2027-01-01",
+            "kind": "us_holiday",
+            "dday": 2,
+            "label": "미국 증시 휴장일",
+            "when": "1/1(금)"
+          },
+          {
+            "date": "2027-01-08",
+            "kind": "jobs_us",
+            "dday": 9,
+            "label": "미국 고용보고서 (비농업 고용·실업률)",
+            "when": "1/8(금)"
+          },
+          {
+            "date": "2027-01-13",
+            "kind": "cpi_us",
+            "dday": 14,
+            "label": "미국 소비자물가지수(CPI) 발표",
+            "when": "1/13(수)"
+          }
+        ],
+        "news": [
+          {
+            "title": "[2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다",
+            "url": "https://www.mk.co.kr/news/stock/12245604",
+            "press": "매일경제",
+            "coverage": 1
+          },
+          {
+            "title": "“전쟁 나면 결국 드론 싸움이더라”…美 쿠바 공습에 들썩이는 드론주",
+            "url": "https://www.mk.co.kr/news/stock/12245375",
+            "press": "매일경제",
+            "coverage": 1
+          }
+        ],
+        "level": "주목",
+        "headline": "뉴욕증시 혼조세 마감, 지정학적 이슈 속 반도체 약세",
+        "analysis": "12월 29일(화) 뉴욕증시는 S&P 500이 7,404.23으로 0.2%, 나스닥이 25,077.19로 0.05%, 필라델피아 반도체지수가 9,736.39로 0.9% 하락하며 마감했다. 미국 쿠바 공습으로 드론주가 들썩였으며, 대만 증시와 AI 및 배당 관련 신년기획 보도가 있었다.",
+        "watch": "1월 1일(금) 휴장 이후 1월 8일(금) 미국 고용보고서와 1월 13일 소비자물가지수(CPI) 발표를 주시해야 한다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "bonds",
+        "name": "채권·금리",
+        "market": [
+          {
+            "key": "US10Y",
+            "name": "미 10년물 금리",
+            "priceStr": "5.06",
+            "changePct": 0.48,
+            "unit": "%",
+            "chgStr": "+2bp"
+          },
+          {
+            "key": "US5Y",
+            "name": "미 5년물 금리",
+            "priceStr": "4.90",
+            "changePct": 0.57,
+            "unit": "%",
+            "chgStr": "+3bp"
+          }
+        ],
+        "events": [
+          {
+            "date": "2027-01-08",
+            "kind": "jobs_us",
+            "dday": 9,
+            "label": "미국 고용보고서 (비농업 고용·실업률)",
+            "when": "1/8(금)"
+          },
+          {
+            "date": "2027-01-13",
+            "kind": "cpi_us",
+            "dday": 14,
+            "label": "미국 소비자물가지수(CPI) 발표",
+            "when": "1/13(수)"
+          }
+        ],
+        "news": [
+          {
+            "title": "반도체 호황에 … 수도권 경제비중 53% 최대",
+            "url": "https://www.mk.co.kr/news/economy/12245330",
+            "press": "매일경제",
+            "coverage": 2
+          },
+          {
+            "title": "내년 국고채 219.8조원 발행…1만원으로도 국채 투자",
+            "url": "https://www.yna.co.kr/view/AKR20261229142900002",
+            "press": "연합뉴스",
+            "coverage": 2
+          },
+          {
+            "title": "경제허리 휘청 … 중산층 소득 비중 8년래 최저",
+            "url": "https://www.mk.co.kr/news/economy/12245357",
+            "press": "매일경제",
+            "coverage": 1
+          }
+        ],
+        "level": "평이",
+        "headline": "미국 국채 금리 소폭 상승, 국내 국고채 발행 계획 발표",
+        "analysis": "미 10년물 금리는 5.06%로 2bp, 5년물 금리는 4.90%로 3bp 상승했다. 국내에서는 내년 국고채 219조 8천억원 발행 계획과 함께 1만원으로도 국채 투자가 가능하다는 소식이 전해졌고, 수도권 경제 비중 확대와 중산층 소득 비중 최저 소식이 보도되었다.",
+        "watch": "1월 8일(금) 미국 고용보고서와 1월 13일 미국 소비자물가지수(CPI) 발표가 금리 방향성을 결정할 변수이다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "fx",
+        "name": "외환",
+        "market": [
+          {
+            "key": "USDKRW",
+            "name": "원/달러 환율",
+            "priceStr": "1,331.56",
+            "changePct": -0.13,
+            "unit": ""
+          },
+          {
+            "key": "DXY",
+            "name": "달러인덱스",
+            "priceStr": "106.39",
+            "changePct": -0.01,
+            "unit": ""
+          },
+          {
+            "key": "USDJPY",
+            "name": "엔/달러",
+            "priceStr": "162.70",
+            "changePct": 0.49,
+            "unit": "엔"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저",
+            "url": "https://www.yna.co.kr/view/AKR20261229140100002",
+            "press": "연합뉴스",
+            "coverage": 2
+          }
+        ],
+        "level": "평이",
+        "headline": "원/달러 환율 하락 및 달러인덱스 보합세",
+        "analysis": "12월 29일(화) 원/달러 환율은 1,331.56으로 0.13% 하락했고, 달러인덱스는 106.39로 0.01% 내렸다. 엔/달러 환율은 162.70엔으로 0.49% 상승했으며, 원/달러 환율은 장중 2주 만에 최저를 기록했다.",
+        "watch": "미국 고용지표와 물가 지표 발표에 따른 글로벌 달러화의 방향성을 확인해야 한다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "commodities",
+        "name": "원자재",
+        "market": [
+          {
+            "key": "GOLD",
+            "name": "금",
+            "priceStr": "3,575.3",
+            "changePct": -0.77,
+            "unit": "달러"
+          },
+          {
+            "key": "WTI",
+            "name": "WTI 유가",
+            "priceStr": "80.17",
+            "changePct": 0.35,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [],
+        "level": "평이",
+        "headline": "금 가격 하락 및 WTI 유가 소폭 상승",
+        "analysis": "금 시세는 3,575.3달러로 0.77% 하락했고, WTI 유가는 80.17달러로 0.35% 상승했다. 미 국채 금리 상승과 연동하여 원자재 시장에서 귀금속과 에너지의 움직임이 엇갈렸다.",
+        "watch": "글로벌 달러화 움직임과 지정학적 리스크에 따른 원자재 가격 변동성을 지켜봐야 한다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "alternatives",
+        "name": "부동산·대체투자",
+        "market": [
+          {
+            "key": "BTC",
+            "name": "비트코인",
+            "priceStr": "48,195",
+            "changePct": -1.57,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "원룸도 서울 원룸은 다릅니다…한 달새 25% 뛴 중랑구, 월세 ‘87만원’",
+            "url": "https://www.mk.co.kr/news/realestate/12245429",
+            "press": "매일경제",
+            "coverage": 1
+          },
+          {
+            "title": "'876가구 공급' 서울 미아16구역 도심복합사업 무산",
+            "url": "https://www.yna.co.kr/view/AKR20261229174400003",
+            "press": "연합뉴스",
+            "coverage": 1
+          },
+          {
+            "title": "분양주택 6만호·주택대출 지원…세종가는 행정기관 지원한다",
+            "url": "https://www.yna.co.kr/view/AKR20261229163700001",
+            "press": "연합뉴스",
+            "coverage": 1
+          },
+          {
+            "title": "세제 개편·재초환·월세 뉴노멀…이런 부동산 시장 세계에 또 있나 [부동산 손품노트]",
+            "url": "https://www.mk.co.kr/news/realestate/12245370",
+            "press": "매일경제",
+            "coverage": 1
+          }
+        ],
+        "level": "평이",
+        "headline": "비트코인 하락 및 서울 지역 월세 상승세 지속",
+        "analysis": "비트코인은 48,195달러로 1.57% 하락했다. 부동산 시장에서는 서울 중랑구 원룸 월세가 한 달 새 25% 뛰는 등 월세 뉴노멀 현상이 나타났고, 미아16구역 도심복합사업 무산 및 행정기관 세종 이전 지원 소식이 전해졌다.",
+        "watch": "세제 개편과 재초환 등 부동산 정책 변화와 가상자산 가격 변동 요인을 점검해야 한다.",
+        "textBy": "ai"
+      }
+    ],
+    "taxNews": [
+      {
+        "title": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
+        "url": "https://www.mk.co.kr/news/economy/12245420",
+        "press": "매일경제",
+        "coverage": 2
+      }
+    ]
+  }
+}
