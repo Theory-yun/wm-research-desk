@@ -1,7 +1,7 @@
 {
   "edition": "EVENING",
-  "generatedAt": "2026-12-29T15:45:04.211Z",
-  "generatedAtKST": "2026.12.30 00:45",
+  "generatedAt": "2026-12-30T07:02:43.724Z",
+  "generatedAtKST": "2026.12.30 16:02",
   "sourceStatus": {
     "market": "ok",
     "news": "ok",
@@ -13,73 +13,73 @@
       "key": "KOSPI",
       "name": "코스피",
       "group": "domestic",
-      "priceStr": "5,238.44",
-      "diffStr": "▲ +99.35",
-      "changePct": 1.93,
+      "priceStr": "5,177.80",
+      "diffStr": "▼ -60.64",
+      "changePct": -1.16,
       "asOfLocal": "국내 정규장 기준",
-      "asOfKst": "한국 정규장 12.29 15:30 마감",
+      "asOfKst": "한국 정규장 12.30 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-29T15:41:14.059Z"
+      "updatedAt": "2026-12-30T07:00:53.375Z"
     },
     {
       "key": "KOSDAQ",
       "name": "코스닥",
       "group": "domestic",
-      "priceStr": "761.80",
-      "diffStr": "▲ +24.10",
-      "changePct": 3.27,
+      "priceStr": "779.11",
+      "diffStr": "▲ +17.31",
+      "changePct": 2.27,
       "asOfLocal": "국내 정규장 기준",
-      "asOfKst": "한국 정규장 12.29 15:30 마감",
+      "asOfKst": "한국 정규장 12.30 15:30 마감",
       "stale": false,
-      "updatedAt": "2026-12-29T15:41:14.059Z"
+      "updatedAt": "2026-12-30T07:00:53.375Z"
     },
     {
       "key": "SP500",
       "name": "S&P 500",
       "group": "global",
-      "priceStr": "7,404.23",
-      "diffStr": "▼ -14.74",
-      "changePct": -0.2,
+      "priceStr": "7,393.40",
+      "diffStr": "▼ -25.57",
+      "changePct": -0.34,
       "asOfLocal": "현지 12.29 16:00 마감",
       "asOfKst": "한국 12.30 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-29T15:41:14.059Z"
+      "updatedAt": "2026-12-30T07:00:53.375Z"
     },
     {
       "key": "NASDAQ",
       "name": "나스닥",
       "group": "global",
-      "priceStr": "25,077.19",
-      "diffStr": "▼ -13.44",
-      "changePct": -0.05,
+      "priceStr": "24,936.33",
+      "diffStr": "▼ -154.30",
+      "changePct": -0.62,
       "asOfLocal": "현지 12.29 16:00 마감",
       "asOfKst": "한국 12.30 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-29T15:41:14.059Z"
+      "updatedAt": "2026-12-30T07:00:53.375Z"
     },
     {
       "key": "SOX",
       "name": "필라델피아 반도체",
       "group": "global",
-      "priceStr": "9,736.39",
-      "diffStr": "▼ -88.69",
-      "changePct": -0.9,
+      "priceStr": "9,634.80",
+      "diffStr": "▼ -190.28",
+      "changePct": -1.94,
       "asOfLocal": "현지 12.29 16:00 마감",
       "asOfKst": "한국 12.30 06:00 마감",
       "stale": false,
-      "updatedAt": "2026-12-29T15:41:14.059Z"
+      "updatedAt": "2026-12-30T07:00:53.375Z"
     },
     {
       "key": "USDKRW",
       "name": "원/달러 환율",
       "group": "fx",
-      "priceStr": "1,331.56",
-      "diffStr": "▼ -1.69",
-      "changePct": -0.13,
+      "priceStr": "1,331.98",
+      "diffStr": "▼ -5.16",
+      "changePct": -0.39,
       "asOfLocal": "집계 기준 확인 중",
       "asOfKst": "집계 기준 확인 중",
       "stale": false,
-      "updatedAt": "2026-12-29T15:41:14.059Z"
+      "updatedAt": "2026-12-30T07:00:53.375Z"
     }
   ],
   "extraMarket": [
@@ -88,9 +88,9 @@
       "name": "미 10년물 금리",
       "unit": "%",
       "priceStr": "5.06",
-      "changePct": 0.48,
-      "diff": 0.024,
-      "chgStr": "+2bp",
+      "changePct": 0.56,
+      "diff": 0.028,
+      "chgStr": "+3bp",
       "stale": false
     },
     {
@@ -98,8 +98,8 @@
       "name": "미 5년물 금리",
       "unit": "%",
       "priceStr": "4.90",
-      "changePct": 0.57,
-      "diff": 0.028,
+      "changePct": 0.53,
+      "diff": 0.026,
       "chgStr": "+3bp",
       "stale": false
     },
@@ -107,235 +107,254 @@
       "key": "DXY",
       "name": "달러인덱스",
       "unit": "",
-      "priceStr": "106.39",
+      "priceStr": "106.80",
       "changePct": -0.01,
-      "diff": -0.013,
+      "diff": -0.012,
       "stale": false
     },
     {
       "key": "USDJPY",
       "name": "엔/달러",
       "unit": "엔",
-      "priceStr": "162.70",
-      "changePct": 0.49,
-      "diff": 0.79,
+      "priceStr": "162.47",
+      "changePct": -0.07,
+      "diff": -0.113,
       "stale": false
     },
     {
       "key": "GOLD",
       "name": "금",
       "unit": "달러",
-      "priceStr": "3,575.3",
-      "changePct": -0.77,
-      "diff": -27.8,
+      "priceStr": "3,577.5",
+      "changePct": 0.37,
+      "diff": 13.3,
       "stale": false
     },
     {
       "key": "WTI",
       "name": "WTI 유가",
       "unit": "달러",
-      "priceStr": "80.17",
-      "changePct": 0.35,
-      "diff": 0.28,
+      "priceStr": "78.16",
+      "changePct": -0.98,
+      "diff": -0.77,
       "stale": false
     },
     {
       "key": "BTC",
       "name": "비트코인",
       "unit": "달러",
-      "priceStr": "48,195",
-      "changePct": -1.57,
-      "diff": -770.3,
+      "priceStr": "48,565",
+      "changePct": -0.82,
+      "diff": -399.6,
       "stale": false
     }
   ],
   "issues": [
     {
       "cat": "국내증시",
-      "tag": "코스피 5,238.44 (▲1.93%) · 코스닥 761.80 (▲3.27%)",
-      "title": "코스피 5,200선 돌파 및 양대 시장 동반 강세 마감",
-      "desc": "12월 29일 국내 증시는 코스피가 1.93% 상승한 5,238.44에, 코스닥은 3.27% 상승한 761.80에 정규장을 마감했습니다. 반도체 호황과 수도권 경제 비중 확대 소식이 전해진 가운데 양시장 모두 큰 폭의 상승세를 기록했습니다. 원/달러 환율은 1,331.56원으로 소폭 하락하며 원화 강세 흐름을 보였습니다."
+      "tag": "코스피 5,177.80 ▼ -1.16% · 코스닥 779.11 ▲ +2.27%",
+      "title": "코스피, 올해 마지막 거래일 하락 마감 속 코스닥은 강세",
+      "desc": "12월 30일 코스피는 전 거래일 대비 60.64포인트 하락한 5,177.80으로 올해 마지막 정규장 거래를 마쳤습니다. 반면 코스닥은 17.31포인트 상승한 779.11을 기록하며 반도체 약세 속에서도 2차전지와 바이오 등으로 자금이 이동하는 모습을 보였습니다. 외국인들은 삼성전자와 SK하이닉스 등 대형주 위주로 매도 우상을 나타냈습니다."
     },
     {
       "cat": "해외증시",
-      "tag": "S&P500 -0.2% · 나스닥 -0.05% · 필라델피아 반도체 -0.9%",
-      "title": "12월 29일 뉴욕증시 혼조세 마감 및 반도체 약세",
-      "desc": "12월 29일(화) 뉴욕증시에서 S&P 500은 0.2% 하락한 7,404.23으로, 나스닥은 0.05% 하락한 25,077.19로 마감했습니다. 필라델피아 반도체 지수는 0.9% 내린 9,736.39를 기록하며 숨 고르기 장세를 나타냈습니다. 미 10년물 금리는 5.06%로 소폭 상승했습니다."
+      "tag": "S&P500 -0.34% · 나스닥 -0.62% · 필라델피아 반도체 -1.94%",
+      "title": "12월 29일 뉴욕증시 하락 마감 및 반도체 지수 약세",
+      "desc": "12월 29일 뉴욕증시는 S&P 500이 0.34%, 나스닥이 0.62% 하락하며 마감되었습니다. 특히 필라델피아 반도체 지수가 1.94% 큰 폭으로 하락하며 국내 증시의 반도체 업종 투자 심리에 부담으로 작용했습니다. 미 10년물 금리가 5.06%로 상승세를 보인 점도 글로벌 성장주 전반에 하방 압력을 가했습니다."
     },
     {
-      "cat": "제도·정책",
-      "tag": "국고채 219.8조원 발행 · 블록체인 규제 완화",
-      "title": "내년 국고채 발행 계획 발표 및 금융권 블록체인 규제 완화 추진",
-      "desc": "정부는 내년 219.8조원 규모의 국고채를 발행할 예정이며 1만원으로도 국채 투자가 가능해집니다. 또한 금융권의 송금 및 결제 망분리 규제가 완화되면서 블록체인 활용에 대한 빗장이 풀릴 전망입니다. 과표 하위 2구간 상향을 통한 감세 정책과 금융지주 슈퍼앱 경쟁도 주요 이슈로 다뤄졌습니다."
+      "cat": "산업규제",
+      "tag": "네이버·두나무 합병 불허",
+      "title": "공정위, 시장 독과점 우려로 네이버·두나무 합병 불허",
+      "desc": "공정거래위원회가 시장 독과점 우려를 이유로 네이버와 두나무의 합병을 최종 불허했습니다. 이에 따라 관련 플랫폼 및 핀테크 부문의 사업 구상에 제동이 걸리며 관련 업계의 수급과 전략 변화가 불가피해졌습니다. 이는 연말 증시를 마감하는 시점에서 국내 주요 플랫폼 기업들의 규제 리스크를 다시 한번 상기시키는 계기가 되었습니다."
     }
   ],
-  "talkingPoint": "12월 29일 한국 정규장 마감 기준 코스피는 5,238.44로 1.93% 상승했고 코스닥은 761.80으로 3.27% 올랐습니다. 반면 12월 29일(화) 뉴욕증시에서는 S&P 500이 0.2% 하락하고 나스닥이 0.05% 내리는 등 혼조세를 보였으며 필라델피아 반도체 지수는 0.9% 하락했습니다. 원/달러 환율은 1,331.56원으로 전일 대비 내렸고 미 10년물 금리는 5.06%로 소폭 상승했습니다.\n\n국내 증시는 반도체 호황 기대감과 수급 유입에 힘입어 강한 상승 흐름을 보이며 마감했습니다. 뉴욕증시에서는 국채 금리 소폭 상승과 함께 숨 고르기 장세가 나타났으나 달러인덱스는 106.39로 전과 유사한 수준을 유지했습니다. WTI 유가는 0.35% 오른 80.17달러를 기록했고 금은 0.77% 하락한 3,575.3달러를 나타내며 원자재 가격은 엇갈린 방향성을 보였습니다.\n\n오는 12월 31일 국내 증시가 연말 휴장에 들어가며 1월 1일에는 국내외 증시가 모두 휴장합니다. 연휴 이후 1월 6일에는 KB금융 기업설명회가 예정되어 있으며 1월 8일에는 미국의 12월 비농업 고용보고서와 실업률 발표가 대기하고 있습니다. 연초 주요 경제 지표 발표를 앞두고 글로벌 금리 흐름과 고용 지표가 자산 시장에 미칠 영향을 점검할 시점입니다.",
+  "talkingPoint": "오늘 코스피는 전 거래일보다 60.64포인트 내린 5,177.80으로 올해 마지막 정규장 거래를 마쳤고, 코스닥은 779.11로 상승 마감했습니다. 12월 29일 뉴욕증시는 S&P 500과 나스닥이 각각 0.34%와 0.62% 하락했고 필라델피아 반도체 지수도 1.94% 내렸습니다. 원/달러 환율은 1,331.98원으로 소폭 하락했습니다.\n\n간밤 뉴욕증시에서 필라델피아 반도체 지수가 큰 폭으로 조정을 받고 미 10년물 금리가 5.06%로 상승한 점이 국내 증시의 투자 심리를 위축시켰습니다. 외국인 투자자들이 삼성전자와 SK하이닉스를 중심으로 매물을 출회하면서 지수 하락을 주도했습니다. 다만 코스닥 시장에서는 반도체 약세 속에서도 2차전지와 바이오 업종으로 자금이 유입되며 차별화된 흐름을 나타냈습니다.\n\n다가오는 일정으로는 12월 31일과 내년 1월 1일 양일간 국내 증시가 연말 휴장에 돌입하며, 미국 증시도 1월 1일에 휴장합니다. 새해 첫 주인 1월 6일에는 KB금융의 기업설명회가 예정되어 있으며, 1월 8일에는 미국의 12월 고용보고서 발표가 기다리고 있습니다. 연휴 이후 재개될 글로벌 금리 흐름과 고용 지표가 자산 시장에 미칠 영향을 차분히 주시할 시점입니다.",
   "topNews": [
     {
-      "title": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12245420",
-      "timestamp": 1798541154000,
-      "date": "2026.12.29 19:45",
+      "title": "코스피, 올해 마지막 거래일 1.57% 하락…5,100선 등락",
+      "press": "산경투데이",
+      "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=65149",
+      "timestamp": 1798599403000,
+      "date": "2026.12.30 11:56",
       "tags": [
-        "TAX"
+        "증시"
       ],
       "tagSource": "ai",
-      "coverage": 2,
+      "coverage": 22,
       "scope": "국내",
       "outlets": [
+        "산경투데이",
+        "강원도민일보",
+        "잡포스트",
+        "https://www.ppss.kr/",
+        "뉴시안",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.30 11:56",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5RVI3aHppQXE4QmQ4NDJEbkFEN2drbVFBc1RBODNjeXFlWWgtNGRnT2VHa1VtZ2l1YXVLQ1Fib2VCamFTVEpKYWwyLTlkV0Z1ek9vVTJTS3FnZkJ1SHVGRHprLUcyYksyckxxRVZSUk_SAXRBVV95cUxNYVdfOFVsNGVpNUJCcGxkZ1BjLWN0a0d0YkgwWTRUZjFTbjExUUN1Yk8tVmtDVmJ5OUREY0JMMGthdVpIT2MtQjJkeGNWVlRKb2pTcFB3RUlobEUzd3RESVJkRks5akRuTlUyaWpncXpZMk1IdQ?oc=5",
+      "shortUrl": "https://is.gd/HrcxCK"
+    },
+    {
+      "title": "코스피 5200선 회복에도…외국인, 삼성전자·SK하이닉스 7000억 팔았다",
+      "press": "녹색경제신문",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=358981",
+      "timestamp": 1798536008000,
+      "date": "2026.12.29 18:20",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 7,
+      "scope": "국내",
+      "outlets": [
+        "데일리25",
+        "녹색경제신문",
+        "연합뉴스",
         "매일경제",
-        "파이낸셜뉴스"
+        "한국경제",
+        "한국면세뉴스"
       ],
-      "rssDate": "2026.12.29 19:45",
+      "rssDate": "2026.12.29 18:20",
       "timeSource": "meta",
-      "shortUrl": "https://is.gd/20h7eN"
+      "googleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FbFZwdmJhM3UxWmExQ0ZLYmJfcnh6WGdCcllOOUtoVmRzVmx0ckxKLWJ2ZWJoWk92MXJFSnNWNlZ2NUN1ZjZNWlhicHgxVTdCSkhMS1lyU3M0eWREYU9DLWtKcU5tVy1T?oc=5",
+      "shortUrl": "https://is.gd/UdyIQC"
     },
     {
-      "title": "iM금융지주 황병우 회장 연임",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12244489",
-      "timestamp": 1798452503000,
-      "date": "2026.12.28 19:08",
+      "title": "'국내 첫 영구임대' 하계5단지 재정비…고품질 임대주택으로",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230068400004",
+      "timestamp": 1798608601000,
+      "date": "2026.12.30 14:30",
       "tags": [
-        "증시"
+        "부동산"
       ],
       "tagSource": "ai",
-      "coverage": 2,
+      "coverage": 4,
       "scope": "국내",
       "outlets": [
         "연합뉴스",
-        "매일경제"
+        "매일경제",
+        "한국경제",
+        "뉴스웍스"
       ],
-      "rssDate": "2026.12.28 19:08",
+      "rssDate": "2026.12.30 14:30",
       "timeSource": "meta",
-      "shortUrl": "https://is.gd/GcsErr"
+      "shortUrl": "https://is.gd/lNZWXO"
     },
     {
-      "title": "내년엔 4500피? 7800피?…투자 고수들의 증시 전망 [2027 대예측]",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/stock/12245369",
-      "timestamp": 1798534573000,
-      "date": "2026.12.29 17:56",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai",
-      "coverage": 2,
-      "scope": "국내",
-      "outlets": [
-        "연합뉴스",
-        "매일경제"
-      ],
-      "rssDate": "2026.12.29 17:56",
-      "timeSource": "meta",
-      "shortUrl": "https://is.gd/ILGb6x"
-    },
-    {
-      "title": "신한 슈퍼SOL 이용자 1300만명 돌파…금융지주 ‘슈퍼앱’ 경쟁 가열",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12244898",
-      "timestamp": 1798508619000,
-      "date": "2026.12.29 10:43",
-      "tags": [
-        "증시"
-      ],
-      "tagSource": "ai",
-      "coverage": 2,
-      "scope": "국내",
-      "outlets": [
-        "연합뉴스",
-        "매일경제"
-      ],
-      "rssDate": "2026.12.29 10:43",
-      "timeSource": "meta",
-      "shortUrl": "https://is.gd/IFzBA4"
-    },
-    {
-      "title": "반도체 호황에 … 수도권 경제비중 53% 최대",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12245330",
-      "timestamp": 1798533486000,
-      "date": "2026.12.29 17:38",
+      "title": "반도체 호황에 충북 3분기 17.6% 성장…역대 최고",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230061500002",
+      "timestamp": 1798599620000,
+      "date": "2026.12.30 12:00",
       "tags": [
         "매크로"
       ],
       "tagSource": "ai",
-      "coverage": 2,
+      "coverage": 4,
       "scope": "국내",
       "outlets": [
+        "연합뉴스",
+        "파이낸셜뉴스",
         "매일경제",
-        "연합뉴스"
+        "한국경제"
       ],
-      "rssDate": "2026.12.29 17:38",
+      "rssDate": "2026.12.30 12:00",
       "timeSource": "meta",
-      "shortUrl": "https://is.gd/XkHXy7"
+      "shortUrl": "https://is.gd/Pjtshv"
     },
     {
-      "title": "내년 국고채 219.8조원 발행…1만원으로도 국채 투자",
+      "title": "공정위, 네이버·두나무 합병 불허…시장 독과점 우려(종합)",
       "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261229142900002",
-      "timestamp": 1798531203000,
-      "date": "2026.12.29 17:00",
-      "tags": [
-        "채권·금리"
-      ],
-      "tagSource": "ai",
-      "coverage": 2,
-      "scope": "국내",
-      "outlets": [
-        "연합뉴스",
-        "파이낸셜뉴스"
-      ],
-      "rssDate": "2026.12.29 17:00",
-      "timeSource": "meta",
-      "shortUrl": "https://is.gd/A6dkax"
-    },
-    {
-      "title": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저",
-      "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261229140100002",
-      "timestamp": 1798528257000,
-      "date": "2026.12.29 16:10",
-      "tags": [
-        "외환"
-      ],
-      "tagSource": "ai",
-      "coverage": 2,
-      "scope": "국내",
-      "outlets": [
-        "연합뉴스",
-        "파이낸셜뉴스"
-      ],
-      "rssDate": "2026.12.29 16:10",
-      "timeSource": "meta",
-      "shortUrl": "https://is.gd/ndA5Qh"
-    },
-    {
-      "title": "금융권 블록체인 활용 빗장 푼다…송금·결제 망분리 규제 완화",
-      "press": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12244983",
-      "timestamp": 1798519621000,
-      "date": "2026.12.29 13:47",
+      "url": "https://www.yna.co.kr/view/AKR20261230081551002",
+      "timestamp": 1798611603000,
+      "date": "2026.12.30 15:20",
       "tags": [
         "증시"
       ],
       "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "한국경제",
+        "파이낸셜뉴스"
+      ],
+      "rssDate": "2026.12.30 15:20",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/LON3FH"
+    },
+    {
+      "title": "수원 장안·팔달·영통구, 토지거래허가구역 6개월 연장",
+      "press": "한국주택경제신문",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=71350",
+      "timestamp": 1798508373000,
+      "date": "2026.12.29 10:39",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "뉴스웍스",
+        "한국주택경제신문",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.29 10:39",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VMHU5RmJMMGlQTXMyOUpVZXhoeTQ1T08xelB1WGdTcHh4ZTBnTEIwcTg2Q09sUnppNmNfWGZkbjNydGhMNFUzNmxLSkk5REdJNXNqSkZpbG9hZGp3NF9GTlFpU3g0bXJ4?oc=5",
+      "shortUrl": "https://is.gd/5wW3se"
+    },
+    {
+      "title": "건설업계, 이브이시스㈜와 전기차 충전 인프라 구축 MOU 체결·강민석 대표이사 목련마을 재건축 현장 점검",
+      "press": "여성소비자신문",
+      "url": "https://www.wsobi.com/news/articleView.html?idxno=401016",
+      "timestamp": 1798612474000,
+      "date": "2026.12.30 15:34",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "여성소비자신문",
+        "연합뉴스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.30 15:34",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tR2ZsWUdXeUFwLTY5c3c3MzRSbm94Wkp4bGZ4R0NxUWk2dmF5bjl5R1FRanhCV2Y5a0VjMHNQd0Y2NTJHem5kakVsTjFUN1duenE3MjVWUzRhV0NwSEozeGpxRXB1REk?oc=5",
+      "shortUrl": "https://is.gd/2luJZb"
+    },
+    {
+      "title": "IPARK현산 올해 도시정비 6조8천216억원 수주…역대 최고 실적",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230128900003",
+      "timestamp": 1798612645000,
+      "date": "2026.12.30 15:37",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
       "coverage": 2,
       "scope": "국내",
       "outlets": [
-        "매일경제",
-        "연합뉴스"
+        "연합뉴스",
+        "매일경제"
       ],
-      "rssDate": "2026.12.29 13:47",
+      "rssDate": "2026.12.30 15:37",
       "timeSource": "meta",
-      "shortUrl": "https://is.gd/J7Aq6Y"
+      "shortUrl": "https://is.gd/Q6Qsh3"
     }
   ],
   "assetChecks": {
     "framework": "assets",
-    "generatedAt": "2026-12-29T15:45:04.211Z",
-    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-30T07:02:43.724Z",
+    "model": "gemini-3.5-flash",
     "cards": [
       {
         "key": "kr_equity",
@@ -344,15 +363,15 @@
           {
             "key": "KOSPI",
             "name": "코스피",
-            "priceStr": "5,238.44",
-            "changePct": 1.93,
+            "priceStr": "5,177.80",
+            "changePct": -1.16,
             "unit": ""
           },
           {
             "key": "KOSDAQ",
             "name": "코스닥",
-            "priceStr": "761.80",
-            "changePct": 3.27,
+            "priceStr": "779.11",
+            "changePct": 2.27,
             "unit": ""
           }
         ],
@@ -374,34 +393,34 @@
         ],
         "news": [
           {
-            "title": "iM금융지주 황병우 회장 연임",
-            "url": "https://www.mk.co.kr/news/economy/12244489",
-            "press": "매일경제",
-            "coverage": 2
+            "title": "코스피, 올해 마지막 거래일 1.57% 하락…5,100선 등락",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5RVI3aHppQXE4QmQ4NDJEbkFEN2drbVFBc1RBODNjeXFlWWgtNGRnT2VHa1VtZ2l1YXVLQ1Fib2VCamFTVEpKYWwyLTlkV0Z1ek9vVTJTS3FnZkJ1SHVGRHprLUcyYksyckxxRVZSUk_SAXRBVV95cUxNYVdfOFVsNGVpNUJCcGxkZ1BjLWN0a0d0YkgwWTRUZjFTbjExUUN1Yk8tVmtDVmJ5OUREY0JMMGthdVpIT2MtQjJkeGNWVlRKb2pTcFB3RUlobEUzd3RESVJkRks5akRuTlUyaWpncXpZMk1IdQ?oc=5",
+            "press": "산경투데이",
+            "coverage": 22
           },
           {
-            "title": "내년엔 4500피? 7800피?…투자 고수들의 증시 전망 [2027 대예측]",
-            "url": "https://www.mk.co.kr/news/stock/12245369",
-            "press": "매일경제",
-            "coverage": 2
+            "title": "코스피 5200선 회복에도…외국인, 삼성전자·SK하이닉스 7000억 팔았다",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FbFZwdmJhM3UxWmExQ0ZLYmJfcnh6WGdCcllOOUtoVmRzVmx0ckxKLWJ2ZWJoWk92MXJFSnNWNlZ2NUN1ZjZNWlhicHgxVTdCSkhMS1lyU3M0eWREYU9DLWtKcU5tVy1T?oc=5",
+            "press": "녹색경제신문",
+            "coverage": 7
           },
           {
-            "title": "신한 슈퍼SOL 이용자 1300만명 돌파…금융지주 ‘슈퍼앱’ 경쟁 가열",
-            "url": "https://www.mk.co.kr/news/economy/12244898",
-            "press": "매일경제",
-            "coverage": 2
+            "title": "공정위, 네이버·두나무 합병 불허…시장 독과점 우려(종합)",
+            "url": "https://www.yna.co.kr/view/AKR20261230081551002",
+            "press": "연합뉴스",
+            "coverage": 3
           },
           {
-            "title": "금융권 블록체인 활용 빗장 푼다…송금·결제 망분리 규제 완화",
-            "url": "https://www.mk.co.kr/news/economy/12244983",
+            "title": "‘운용자산 100조’ 눈앞 NH아문디운용…‘마케팅 전문가’ 신용인 대표 선임",
+            "url": "https://www.mk.co.kr/news/stock/12246048",
             "press": "매일경제",
             "coverage": 2
           }
         ],
         "level": "변동 큼",
-        "headline": "코스피 상승 마감, 금융주 및 신기술 규제 완화 주목",
-        "analysis": "12월 29일(화) 코스피는 1.93% 오른 5,238.44로, 코스닥은 3.27% 상승한 761.80으로 마감했다. iM금융지주 황병우 회장 연임과 금융권 블록체인 활용 망분리 규제 완화 소식이 전해진 가운데, 금융지주의 슈퍼앱 경쟁 가열 뉴스가 보도되었다.",
-        "watch": "1월 1일(금) 휴장 이후 1월 6일(수) 예정된 KB금융 기업설명회(IR)를 살펴봐야 한다.",
+        "headline": "코스피 대형주 외국인 매도에 약세, 코스닥은 상승",
+        "analysis": "12월 30일(수) 코스피는 외국인이 삼성전자와 SK하이닉스를 7,000억 원가량 순매도하며 5,177.80(-1.16%)으로 하락 마감했습니다. 반면 코스닥은 779.11(+2.27%)로 상승세를 나타냈으며, 기업 뉴스 측면에서는 공정위의 네이버·두나무 합병 불허 결정이 발표되었습니다.",
+        "watch": "1월 1일(금) 휴장 이후 1월 6일(수) 예정된 KB금융 기업설명회(IR) 등 주요 기업 일정을 점검할 필요가 있습니다.",
         "textBy": "ai"
       },
       {
@@ -411,22 +430,22 @@
           {
             "key": "SP500",
             "name": "S&P 500",
-            "priceStr": "7,404.23",
-            "changePct": -0.2,
+            "priceStr": "7,393.40",
+            "changePct": -0.34,
             "unit": ""
           },
           {
             "key": "NASDAQ",
             "name": "나스닥",
-            "priceStr": "25,077.19",
-            "changePct": -0.05,
+            "priceStr": "24,936.33",
+            "changePct": -0.62,
             "unit": ""
           },
           {
             "key": "SOX",
             "name": "필라델피아 반도체",
-            "priceStr": "9,736.39",
-            "changePct": -0.9,
+            "priceStr": "9,634.80",
+            "changePct": -1.94,
             "unit": ""
           }
         ],
@@ -453,24 +472,11 @@
             "when": "1/13(수)"
           }
         ],
-        "news": [
-          {
-            "title": "[2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다",
-            "url": "https://www.mk.co.kr/news/stock/12245604",
-            "press": "매일경제",
-            "coverage": 1
-          },
-          {
-            "title": "“전쟁 나면 결국 드론 싸움이더라”…美 쿠바 공습에 들썩이는 드론주",
-            "url": "https://www.mk.co.kr/news/stock/12245375",
-            "press": "매일경제",
-            "coverage": 1
-          }
-        ],
+        "news": [],
         "level": "주목",
-        "headline": "뉴욕증시 혼조세 마감, 지정학적 이슈 속 반도체 약세",
-        "analysis": "12월 29일(화) 뉴욕증시는 S&P 500이 7,404.23으로 0.2%, 나스닥이 25,077.19로 0.05%, 필라델피아 반도체지수가 9,736.39로 0.9% 하락하며 마감했다. 미국 쿠바 공습으로 드론주가 들썩였으며, 대만 증시와 AI 및 배당 관련 신년기획 보도가 있었다.",
-        "watch": "1월 1일(금) 휴장 이후 1월 8일(금) 미국 고용보고서와 1월 13일 소비자물가지수(CPI) 발표를 주시해야 한다.",
+        "headline": "뉴욕증시 필라델피아 반도체 지수 하락 속 약보합",
+        "analysis": "12월 29일(화) 뉴욕증시는 필라델피아 반도체 지수가 1.94% 하락한 9,634.80을 기록하며 기술주 중심으로 밀려났습니다. 이에 따라 나스닥(-0.62%)과 S&P 500(-0.34%) 모두 하락세를 나타내며 거래를 마쳤습니다.",
+        "watch": "1월 1일(금) 휴장 이후 1월 8일(금) 미국 고용보고서와 1월 13일(수) 소비자물가지수(CPI) 발표가 핵심 변수입니다.",
         "textBy": "ai"
       },
       {
@@ -481,15 +487,15 @@
             "key": "US10Y",
             "name": "미 10년물 금리",
             "priceStr": "5.06",
-            "changePct": 0.48,
+            "changePct": 0.56,
             "unit": "%",
-            "chgStr": "+2bp"
+            "chgStr": "+3bp"
           },
           {
             "key": "US5Y",
             "name": "미 5년물 금리",
             "priceStr": "4.90",
-            "changePct": 0.57,
+            "changePct": 0.53,
             "unit": "%",
             "chgStr": "+3bp"
           }
@@ -512,28 +518,22 @@
         ],
         "news": [
           {
-            "title": "반도체 호황에 … 수도권 경제비중 53% 최대",
-            "url": "https://www.mk.co.kr/news/economy/12245330",
-            "press": "매일경제",
-            "coverage": 2
-          },
-          {
-            "title": "내년 국고채 219.8조원 발행…1만원으로도 국채 투자",
-            "url": "https://www.yna.co.kr/view/AKR20261229142900002",
+            "title": "반도체 호황에 충북 3분기 17.6% 성장…역대 최고",
+            "url": "https://www.yna.co.kr/view/AKR20261230061500002",
             "press": "연합뉴스",
-            "coverage": 2
+            "coverage": 4
           },
           {
-            "title": "경제허리 휘청 … 중산층 소득 비중 8년래 최저",
-            "url": "https://www.mk.co.kr/news/economy/12245357",
+            "title": "오화경 저축은행중앙회장 “자금조달 부담에도 생산적·포용금융 확대”",
+            "url": "https://www.mk.co.kr/news/economy/12246034",
             "press": "매일경제",
-            "coverage": 1
+            "coverage": 2
           }
         ],
         "level": "평이",
-        "headline": "미국 국채 금리 소폭 상승, 국내 국고채 발행 계획 발표",
-        "analysis": "미 10년물 금리는 5.06%로 2bp, 5년물 금리는 4.90%로 3bp 상승했다. 국내에서는 내년 국고채 219조 8천억원 발행 계획과 함께 1만원으로도 국채 투자가 가능하다는 소식이 전해졌고, 수도권 경제 비중 확대와 중산층 소득 비중 최저 소식이 보도되었다.",
-        "watch": "1월 8일(금) 미국 고용보고서와 1월 13일 미국 소비자물가지수(CPI) 발표가 금리 방향성을 결정할 변수이다.",
+        "headline": "미 국채 금리 소폭 상승하며 5%대 유지",
+        "analysis": "12월 29일(화) 미 국채 10년물 금리는 5.06%(+3bp), 5년물 금리는 4.90%(+3bp)로 각각 상승했습니다. 주요 매크로 지표 발표를 앞두고 금리가 상방 압력을 받으며 정체 흐름을 보였습니다.",
+        "watch": "향후 금리 향방은 1월 8일(금) 미국 고용보고서 및 1월 13일(수) 소비자물가지수(CPI) 결과에 영향받을 전망입니다.",
         "textBy": "ai"
       },
       {
@@ -543,38 +543,44 @@
           {
             "key": "USDKRW",
             "name": "원/달러 환율",
-            "priceStr": "1,331.56",
-            "changePct": -0.13,
+            "priceStr": "1,331.98",
+            "changePct": -0.39,
             "unit": ""
           },
           {
             "key": "DXY",
             "name": "달러인덱스",
-            "priceStr": "106.39",
+            "priceStr": "106.80",
             "changePct": -0.01,
             "unit": ""
           },
           {
             "key": "USDJPY",
             "name": "엔/달러",
-            "priceStr": "162.70",
-            "changePct": 0.49,
+            "priceStr": "162.47",
+            "changePct": -0.07,
             "unit": "엔"
           }
         ],
         "events": [],
         "news": [
           {
-            "title": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저",
-            "url": "https://www.yna.co.kr/view/AKR20261229140100002",
+            "title": "외국환시세(12월30일·15:30 기준가)",
+            "url": "https://www.yna.co.kr/view/AKR20261230133300002",
+            "press": "연합뉴스",
+            "coverage": 2
+          },
+          {
+            "title": "내년 원/위안 직거래시장 조성자에 은행 10곳 선정",
+            "url": "https://www.yna.co.kr/view/AKR20261230041700002",
             "press": "연합뉴스",
             "coverage": 2
           }
         ],
         "level": "평이",
-        "headline": "원/달러 환율 하락 및 달러인덱스 보합세",
-        "analysis": "12월 29일(화) 원/달러 환율은 1,331.56으로 0.13% 하락했고, 달러인덱스는 106.39로 0.01% 내렸다. 엔/달러 환율은 162.70엔으로 0.49% 상승했으며, 원/달러 환율은 장중 2주 만에 최저를 기록했다.",
-        "watch": "미국 고용지표와 물가 지표 발표에 따른 글로벌 달러화의 방향성을 확인해야 한다.",
+        "headline": "달러인덱스 보합 흐름 속 원/달러 환율 소폭 하락",
+        "analysis": "12월 30일(수) 원/달러 환율은 1,331.98원(-0.39%)으로 소폭 하락 마감했습니다. 달러인덱스는 106.80(-0.01%), 엔/달러 환율은 162.47엔(-0.07%)을 기록하며 주요 통화 흐름은 전반적으로 제한된 움직임을 보였습니다.",
+        "watch": "내년 원/위안 직거래시장 조성자 은행 10곳 선정 등 외환시장 제도 변화와 글로벌 달러 향방을 주시할 필요가 있습니다.",
         "textBy": "ai"
       },
       {
@@ -584,24 +590,24 @@
           {
             "key": "GOLD",
             "name": "금",
-            "priceStr": "3,575.3",
-            "changePct": -0.77,
+            "priceStr": "3,577.5",
+            "changePct": 0.37,
             "unit": "달러"
           },
           {
             "key": "WTI",
             "name": "WTI 유가",
-            "priceStr": "80.17",
-            "changePct": 0.35,
+            "priceStr": "78.16",
+            "changePct": -0.98,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [],
         "level": "평이",
-        "headline": "금 가격 하락 및 WTI 유가 소폭 상승",
-        "analysis": "금 시세는 3,575.3달러로 0.77% 하락했고, WTI 유가는 80.17달러로 0.35% 상승했다. 미 국채 금리 상승과 연동하여 원자재 시장에서 귀금속과 에너지의 움직임이 엇갈렸다.",
-        "watch": "글로벌 달러화 움직임과 지정학적 리스크에 따른 원자재 가격 변동성을 지켜봐야 한다.",
+        "headline": "금 가격 소폭 상승, WTI 유가는 약세",
+        "analysis": "금 가격은 온스당 3,577.5달러(+0.37%)로 소폭 상승하며 강보합세를 나타냈습니다. 반면 WTI 원유 선물 가격은 배럴당 78.16달러(-0.98%)로 내리며 원자재별로 혼조세를 보였습니다.",
+        "watch": "글로벌 경기 지표와 연계된 원유 수요 변화 및 금 가격의 변동성을 지속적으로 관찰해야 합니다.",
         "textBy": "ai"
       },
       {
@@ -611,51 +617,57 @@
           {
             "key": "BTC",
             "name": "비트코인",
-            "priceStr": "48,195",
-            "changePct": -1.57,
+            "priceStr": "48,565",
+            "changePct": -0.82,
             "unit": "달러"
           }
         ],
         "events": [],
         "news": [
           {
-            "title": "원룸도 서울 원룸은 다릅니다…한 달새 25% 뛴 중랑구, 월세 ‘87만원’",
-            "url": "https://www.mk.co.kr/news/realestate/12245429",
-            "press": "매일경제",
-            "coverage": 1
-          },
-          {
-            "title": "'876가구 공급' 서울 미아16구역 도심복합사업 무산",
-            "url": "https://www.yna.co.kr/view/AKR20261229174400003",
+            "title": "'국내 첫 영구임대' 하계5단지 재정비…고품질 임대주택으로",
+            "url": "https://www.yna.co.kr/view/AKR20261230068400004",
             "press": "연합뉴스",
-            "coverage": 1
+            "coverage": 4
           },
           {
-            "title": "분양주택 6만호·주택대출 지원…세종가는 행정기관 지원한다",
-            "url": "https://www.yna.co.kr/view/AKR20261229163700001",
+            "title": "수원 장안·팔달·영통구, 토지거래허가구역 6개월 연장",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VMHU5RmJMMGlQTXMyOUpVZXhoeTQ1T08xelB1WGdTcHh4ZTBnTEIwcTg2Q09sUnppNmNfWGZkbjNydGhMNFUzNmxLSkk5REdJNXNqSkZpbG9hZGp3NF9GTlFpU3g0bXJ4?oc=5",
+            "press": "한국주택경제신문",
+            "coverage": 3
+          },
+          {
+            "title": "건설업계, 이브이시스㈜와 전기차 충전 인프라 구축 MOU 체결·강민석 대표이사 목련마을 재건축 현장 점검",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tR2ZsWUdXeUFwLTY5c3c3MzRSbm94Wkp4bGZ4R0NxUWk2dmF5bjl5R1FRanhCV2Y5a0VjMHNQd0Y2NTJHem5kakVsTjFUN1duenE3MjVWUzRhV0NwSEozeGpxRXB1REk?oc=5",
+            "press": "여성소비자신문",
+            "coverage": 3
+          },
+          {
+            "title": "IPARK현산 올해 도시정비 6조8천216억원 수주…역대 최고 실적",
+            "url": "https://www.yna.co.kr/view/AKR20261230128900003",
             "press": "연합뉴스",
-            "coverage": 1
-          },
-          {
-            "title": "세제 개편·재초환·월세 뉴노멀…이런 부동산 시장 세계에 또 있나 [부동산 손품노트]",
-            "url": "https://www.mk.co.kr/news/realestate/12245370",
-            "press": "매일경제",
-            "coverage": 1
+            "coverage": 2
           }
         ],
         "level": "평이",
-        "headline": "비트코인 하락 및 서울 지역 월세 상승세 지속",
-        "analysis": "비트코인은 48,195달러로 1.57% 하락했다. 부동산 시장에서는 서울 중랑구 원룸 월세가 한 달 새 25% 뛰는 등 월세 뉴노멀 현상이 나타났고, 미아16구역 도심복합사업 무산 및 행정기관 세종 이전 지원 소식이 전해졌다.",
-        "watch": "세제 개편과 재초환 등 부동산 정책 변화와 가상자산 가격 변동 요인을 점검해야 한다.",
+        "headline": "비트코인 소폭 하락 및 부동산 정비사업 성과",
+        "analysis": "비트코인은 48,565달러(-0.82%)로 소폭 하락했습니다. 부동산 시장에서는 HDC현대산업개발의 올해 도시정비 수주액이 6조 8,216억 원으로 역대 최고 실적을 기록했고 수원의 일부 구는 토지거래허가구역이 6개월 연장되었습니다.",
+        "watch": "가상자산 시장의 변동성과 함께 수도권 토지거래허가구역 연장 등 부동산 규제 향방을 살펴볼 필요가 있습니다.",
         "textBy": "ai"
       }
     ],
     "taxNews": [
       {
-        "title": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
-        "url": "https://www.mk.co.kr/news/economy/12245420",
-        "press": "매일경제",
-        "coverage": 2
+        "title": "'국내 첫 영구임대' 하계5단지 재정비…고품질 임대주택으로",
+        "url": "https://www.yna.co.kr/view/AKR20261230068400004",
+        "press": "연합뉴스",
+        "coverage": 4
+      },
+      {
+        "title": "수원 장안·팔달·영통구, 토지거래허가구역 6개월 연장",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VMHU5RmJMMGlQTXMyOUpVZXhoeTQ1T08xelB1WGdTcHh4ZTBnTEIwcTg2Q09sUnppNmNfWGZkbjNydGhMNFUzNmxLSkk5REdJNXNqSkZpbG9hZGp3NF9GTlFpU3g0bXJ4?oc=5",
+        "press": "한국주택경제신문",
+        "coverage": 3
       }
     ]
   }
