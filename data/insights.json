@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-29T16:45:47.349Z",
+  "updatedAt": "2026-12-30T02:37:18.341Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -134,6 +134,45 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "블랙스톤 “내년 전력 인프라에 기회”…국방·생명과학도 주목",
+      "desc": "글로벌 대체투자 운용사가 주목하는 전력 인프라, 국방, 생명과학 등의 유망 투자 테마를 제시합니다.",
+      "org": "서울경제",
+      "date": "2026.12.29",
+      "ts": 1798522608000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LNEtfcXJjbG5TQnk4blQ2TlRzSDNfdW1VN21oWFR4T3JSOXhaSVBKQ2tmQkctZlhva0RNWGlOLTE0dHdjSG5uY3BiQjk0d05xZTBr0gFTQVVfeXFMTUs0S19xcmNsblNCeThuVDZOVHNIM191bVU3bWhYVHhPclI5eFpJUEpDa2ZCRy1mWG9rRE1YaU4tMTR0d2NIbm5jcGJCOTR3TnFlMGs?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "자산배분·시장 전망",
+      "title": "글로벌 슈퍼리치들, 2027년 '선진국 주식' 담는다…AI 투자는 선별, 사모대출은 축소",
+      "desc": "2027년 글로벌 자산가들의 선진국 주식 선호와 AI 선별 투자, 사모대출 축소 방향성을 보여주는 자산배분 참고 자료입니다.",
+      "org": "뉴스핌",
+      "date": "2026.12.29",
+      "ts": 1798512000000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92ZEFNcVZ5cHZmb1A0UjlEakJaT08wVkowZGVlaVJHNG1UODA2QlBhQVdJaTBscjBsMHp5aXF5cVdHTEgtOC1KbXFhaFhJSWpyR2p3cTQ1N3hSakNm?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "승계·세무·신탁",
+      "title": "[절세가인] 높아진 ‘가업상속공제 요건’…“6월 말까지 사전증여 서둘러야”",
+      "desc": "강화된 가업상속공제 요건에 대응하기 위한 사전증여 시기 조율 관련 세무 정보입니다.",
+      "org": "세정일보",
+      "date": "2026.12.29",
+      "ts": 1798497952000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkWjRybkUwREdpQzk2blNzMFB0dHZPSmY1R1JJd05QNUFDaWw1c25VVU8tOF9VSUJicGt4R2JvM0d3aXFzeXFENzBSTE1pMzZvSExsNWRrQW52eDNIYllMOGNvZkx3eTVUTkxadQ?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
       "title": "주식 쏠린 내 계좌, 새해엔 어떻게…월가의 자산배분 해법은",
       "desc": "시장 상황에 따른 글로벌 자산배분 해법을 제시하는 전망 기사입니다.",
@@ -194,6 +233,19 @@
       "ts": 1798165716000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVcVNsbEdLaDNvMUhGZXFxMEZMNk9kVnM2ckY0Vk1RS3NjRFo5ZGJuekN6RVV5Vmk4eVlwS19YdnhzQ3duQUtuOVFSOENOcVc2U21rVi1zc0V6OHhUeUR5WTZDeUZwWVFiNTdqV01QQzE?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "승계·세무·신탁",
+      "title": "가업상속공제 최대 1000억원⋯사후관리 기간은 강화 [2027 새해부터 달라지는 세법]",
+      "desc": "2027년 개정 세법에 따른 가업상속공제 한도 확대와 사후관리 요건 강화 내용을 담고 있습니다.",
+      "org": "조세일보",
+      "date": "2026.12.25",
+      "ts": 1798149600000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YU9MWjc2Z0JuTWg0XzFITGxkU0ZJNTFTUlhnTlZRdGdaU0duU29BMGRjaFRpeVNMLUkyU24wVmU1bGNsUnhfVVVHOUxKWkRGQUpxNVJkb0ZNdnljdTJV?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -846,58 +898,6 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZZ2lLWEl2UDZNSU1vaFhBYUJCYXotaVEwMjZJaHhlQXFmR2lzTEp1WXhrX1ctTllhcGQtMkpXY2FHTjd4YWpBUDNGXy0xLU0?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.1-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "승계·세무·신탁",
-      "title": "한국이 세금지옥 유럽 이겼다…재산세·상속세 비중 OECD 1위",
-      "desc": "상속세 및 재산세 부담이 OECD 최고 수준임을 확인하여 가업 승계 및 절세 솔루션의 필요성을 강조합니다.",
-      "org": "매일경제",
-      "date": "2026.12.14",
-      "ts": 1797196458000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42R0lNVUhhTThjbmdtY0Vla3paTWMzeHNHMm1YdU5NMTJyZWJ2cGxVQklCbEFQYXhZa3BVcEhDMW5DTzk5ZU1ITEo2UFoyWVNrZTZKeg?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.1-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "AI 다음은 채권과 헬스케어…월가 2027년 자산 배분",
-      "desc": "월가에서 AI 다음 투자처로 채권과 헬스케어를 지목하며 2027년 자산 배분 방향을 제시함.",
-      "org": "뉴스핌",
-      "date": "2026.12.14",
-      "ts": 1797192000000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rNllYQkkwU3FIZWtIRE1yMnFSLUc2VHBxeUNGSWloeDhSQXVoSy0wbWNwRkI3LW83OEc3N2tEdExJUTZGNEZHTkRCXzI2VkVjQllycDZ0T2wzaXh0?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★☆☆",
-      "category": "글로벌 F/O 동향",
-      "title": "노던 트러스트, 걸프 자본시장 확장에 베팅",
-      "desc": "글로벌 주요 금융사의 패밀리오피스 및 자산관리 관련 지역 확장 동향을 보여줍니다.",
-      "org": "IndexBox",
-      "date": "2026.12.13",
-      "ts": 1797156648000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMFNrZ0ZlcnRJaGZaUU1BYmIteU42MXRtcEtrV19Za2psaG9aYUJibVBrRGY3ZHJrR0tjT0k2cHphWHRDTjl1dFRHQm9rd0ZwS1ZheTlUQUdWcl9PYmlmdFphWHpzYWtoZDJpU2xtRjFfMmpHb0pnaHhnNU1ldlB1MzVfcDBCMkRUVlJCVndfdw?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "“집 한 채 물려받아도 세금 폭탄”… 30년 묶인 상속세, '중산층·다자녀 완화'로 물꼬 트나",
-      "desc": "상속세 제도 변화 논의와 관련하여 세무 및 상속 설계 상담 시 이슈 점검 자료로 활용할 수 있습니다.",
-      "org": "위키트리",
-      "date": "2026.12.13",
-      "ts": 1797147480000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16NlN4dEt1aFdDSFN1S2F2NXlUSkxncDlucG82LWZPYlRHeGZwLUlPaDdYTmxCRHRUNlc4dWpDQWRLUHp0cWw2Z2hfaFZiR1BLOW92R3hR?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
 }
