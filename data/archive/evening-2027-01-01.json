@@ -1,0 +1,683 @@
+{
+  "edition": "EVENING",
+  "generatedAt": "2026-12-31T15:12:46.606Z",
+  "generatedAtKST": "2027.01.01 00:12",
+  "sourceStatus": {
+    "market": "ok",
+    "news": "ok",
+    "summary": "ai-gemini",
+    "summaryModel": "gemini-3.5-flash"
+  },
+  "market": [
+    {
+      "key": "KOSPI",
+      "name": "코스피",
+      "group": "domestic",
+      "priceStr": "5,177.80",
+      "diffStr": "▼ -60.64",
+      "changePct": -1.16,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.30 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-31T15:10:22.330Z"
+    },
+    {
+      "key": "KOSDAQ",
+      "name": "코스닥",
+      "group": "domestic",
+      "priceStr": "779.11",
+      "diffStr": "▲ +17.31",
+      "changePct": 2.27,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.30 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-31T15:10:22.330Z"
+    },
+    {
+      "key": "SP500",
+      "name": "S&P 500",
+      "group": "global",
+      "priceStr": "7,299.12",
+      "diffStr": "▼ -32.32",
+      "changePct": -0.44,
+      "asOfLocal": "현지 12.31 16:00 마감",
+      "asOfKst": "한국 01.01 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-31T15:10:22.330Z"
+    },
+    {
+      "key": "NASDAQ",
+      "name": "나스닥",
+      "group": "global",
+      "priceStr": "24,591.12",
+      "diffStr": "▼ -138.70",
+      "changePct": -0.56,
+      "asOfLocal": "현지 12.31 16:00 마감",
+      "asOfKst": "한국 01.01 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-31T15:10:22.330Z"
+    },
+    {
+      "key": "SOX",
+      "name": "필라델피아 반도체",
+      "group": "global",
+      "priceStr": "9,435.43",
+      "diffStr": "▼ -55.92",
+      "changePct": -0.59,
+      "asOfLocal": "현지 12.31 16:00 마감",
+      "asOfKst": "한국 01.01 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-31T15:10:22.330Z"
+    },
+    {
+      "key": "USDKRW",
+      "name": "원/달러 환율",
+      "group": "fx",
+      "priceStr": "1,327.02",
+      "diffStr": "▼ -3.53",
+      "changePct": -0.27,
+      "asOfLocal": "집계 기준 확인 중",
+      "asOfKst": "집계 기준 확인 중",
+      "stale": false,
+      "updatedAt": "2026-12-31T15:10:22.330Z"
+    }
+  ],
+  "extraMarket": [
+    {
+      "key": "US10Y",
+      "name": "미 10년물 금리",
+      "unit": "%",
+      "priceStr": "5.17",
+      "changePct": 2.27,
+      "diff": 0.115,
+      "chgStr": "+11bp",
+      "stale": false
+    },
+    {
+      "key": "US5Y",
+      "name": "미 5년물 금리",
+      "unit": "%",
+      "priceStr": "4.99",
+      "changePct": 2.4,
+      "diff": 0.117,
+      "chgStr": "+12bp",
+      "stale": false
+    },
+    {
+      "key": "DXY",
+      "name": "달러인덱스",
+      "unit": "",
+      "priceStr": "107.20",
+      "changePct": 0.19,
+      "diff": 0.2,
+      "stale": false
+    },
+    {
+      "key": "USDJPY",
+      "name": "엔/달러",
+      "unit": "엔",
+      "priceStr": "162.78",
+      "changePct": 0.02,
+      "diff": 0.04,
+      "stale": false
+    },
+    {
+      "key": "BTC",
+      "name": "비트코인",
+      "unit": "달러",
+      "priceStr": "50,407",
+      "changePct": 0.94,
+      "diff": 468.8,
+      "stale": false
+    }
+  ],
+  "issues": [
+    {
+      "cat": "국내증시",
+      "tag": "코스피 5,177.80 · 코스닥 779.11",
+      "title": "코스피 연간 22.9% 상승으로 G20 1위 기록 속 12월 30일 장 마감",
+      "desc": "한국 증시 마지막 거래일인 12월 30일(수) 코스피는 전일 대비 1.16% 내린 5,177.80으로 마감했으나 연간 기준 22.9% 올라 G20 국가 중 상승률 1위를 차지했습니다. 반면 당일 코스닥 지수는 2.27% 오른 779.11로 장을 마쳤습니다. 지난해 소비자물가 상승률이 2.7%로 3년 만에 최고치를 기록하는 등 거시경제 불확실성은 이어지고 있습니다."
+    },
+    {
+      "cat": "부동산",
+      "tag": "재초환 부담금 2억1850만원 · 서울 5주째 하락",
+      "title": "강남권 재건축 최초 재초환 부과 및 서울 아파트값 하락세 지속",
+      "desc": "반포현대에 1인당 2억 1850만 원의 재건축 초과이익 환수제 부담금이 부과되며 강남권 재건축 단지 최초 부과 사례가 나왔습니다. 서울 아파트 매매가격은 5주 연속 하락세를 이어갔으며 전세가격 상승 행진도 99주 만에 종료됐습니다. 부동산 시장 내 수급 위축과 정비사업 부담금 이슈가 동시 작동하는 양상입니다."
+    },
+    {
+      "cat": "세제·정책",
+      "tag": "혼인신고 100만원 · 월세 공제 1400만원",
+      "title": "새해 세제 개편안 시행 및 민생·원자재 제도 변화",
+      "desc": "새해부터 혼인신고 부부 대상 100만 원 지원과 월세 세액공제 한도가 1400만 원으로 확대되는 등 자산·소득 관련 제도가 새로 적용됩니다. 10개월 동안 유지되던 석유 최고가격제가 해제되고 골프장 캐디피의 카드 및 간편결제가 허용됩니다. 작년 1~11월 국세 수입이 100조 원 늘어난 가운데 양극화 극복을 위한 정부 정책도 추진됩니다."
+    }
+  ],
+  "talkingPoint": "한국 증시 마지막 거래일인 12월 30일(수) 코스피는 60.64포인트 하락한 5,177.80으로 마감했으나 연간 기준 22.9% 올라 G20 국가 중 상승률 1위를 차지했습니다. 같은 날 코스닥은 17.31포인트 상승한 779.11로 마감했으며 원/달러 환율은 3.53원 내린 1,327.02원을 기록했습니다. 한편 12월 31일(목) 뉴욕증시는 S&P 500이 0.44% 하락한 7,299.12, 나스닥이 0.56% 내린 24,591.12, 필라델피아 반도체 지수가 0.59% 내린 9,435.43을 기록하며 거래를 마쳤습니다.\n\n12월 31일(목) 미국 증시의 약세에는 시중 금리 상승 압력이 주된 원인으로 작용했습니다. 미 10년물 국채 금리가 5.17%로 11bp 급등하고 5년물 금리도 4.99%로 12bp 오르는 등 국채 금리가 급등했으며 달러인덱스도 107.20으로 0.19% 상승했습니다. 엔/달러 환율 역시 162.78엔으로 오르며 달러 강세 기조가 지속되었습니다. 국내에서는 지난해 물가상승률이 2.7%로 3년 만에 최고치를 기록하고 반포현대에 1인당 2억 1850만 원의 재초환 부담금이 부과되는 등 매크로 및 부동산 시장의 경계감이 이어졌습니다.\n\n1월 1일(금) 오늘은 한국과 미국 증시가 모두 휴장한 가운데 시장의 시선은 다음 주 주요 일정에 집중되고 있습니다. 오는 1월 6일(수) KB금융의 기업설명회(IR)를 통해 금융권 실적과 주주환원 방향성을 확인할 수 있습니다. 아울러 1월 8일(금) 발표되는 미국의 비농업 고용 및 실업률 지표는 미 국채 금리와 글로벌 달러 흐름을 결정짓는 핵심 변수가 될 예정입니다.",
+  "topNews": [
+    {
+      "title": "코스피 22.9% 올라 G20 1위…코스닥 뚝",
+      "press": "전남일보|진일보",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000101782",
+      "timestamp": 1798705716000,
+      "date": "2026.12.31 17:28",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 11,
+      "scope": "국내",
+      "outlets": [
+        "전남일보|진일보",
+        "일간투데이",
+        "ISSUE ON (이슈온)",
+        "한국경제",
+        "자본시장뉴스",
+        "https://www.climatepol.com/"
+      ],
+      "rssDate": "2026.12.31 17:28",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5falo2RXAzdlBJNGZYSzN4SmhVdFp1ZTI3RGRYNGxnX2tLd1hYNHhSRTlhSC1Ba0IyR2xuNUJPcnozT25HZ1pXS2EyeThSOHI5NGx3b0Nwa0ZRZnM3RlZKTjRhU1RuUXAzUEdPNzYyUQ?oc=5",
+      "shortUrl": "https://is.gd/CvTfFh"
+    },
+    {
+      "title": "반포현대 재초환 부담금 1인당 2억1850만원 부과…강남권 재건축 단지 ‘최초’",
+      "press": "매일일보",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2037239",
+      "timestamp": 1798685523000,
+      "date": "2026.12.31 11:52",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 5,
+      "scope": "국내",
+      "outlets": [
+        "매일일보",
+        "대한데일리",
+        "한국경제",
+        "뉴스웍스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.31 11:52",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtRHUweGMxOGZ5SGU3Snk5MmlTY3ZpZWZLNXJJTHRfNXAyVmZ5Y2VSS0JQUEE3STR0MXh4VWdtZlZMSGN5OXVLUXhTc08yWXFjNFQ3QlFQcUI1ZmpubDBOOHFRYmY?oc=5",
+      "shortUrl": "https://is.gd/2x9IjO"
+    },
+    {
+      "title": "작년 물가 2.7%↑…3년래 최고",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123140781",
+      "timestamp": 1798675200000,
+      "date": "2026.12.31 09:00",
+      "tags": [
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 4,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "파이낸셜뉴스",
+        "매일경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.31 17:28",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/HBJslX"
+    },
+    {
+      "title": "혼인신고 부부에 100만원… 월세 세액공제 한도 1400만원 [새해 이렇게 달라집니다]",
+      "press": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612311710059176",
+      "timestamp": 1798704609000,
+      "date": "2026.12.31 17:10",
+      "tags": [
+        "TAX",
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 4,
+      "scope": "국내",
+      "outlets": [
+        "파이낸셜뉴스",
+        "한국경제",
+        "뉴스웍스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.31 17:10",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/N02Kbz"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231082051003",
+      "timestamp": 1798711273000,
+      "date": "2026.12.31 19:01",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "한국경제",
+        "매일일보"
+      ],
+      "rssDate": "2026.12.31 19:01",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/4g8eOH"
+    },
+    {
+      "title": "석유 최고가격제 10개월만에 해제",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123142151",
+      "timestamp": 1798675200000,
+      "date": "2026.12.31 09:00",
+      "tags": [
+        "매크로",
+        "원자재"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "연합뉴스",
+        "파이낸셜뉴스"
+      ],
+      "rssDate": "2026.12.31 18:48",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/bWpiVI"
+    },
+    {
+      "title": "작년 1~11월 국세 수입, 100兆 늘었다",
+      "press": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123140811",
+      "timestamp": 1798675200000,
+      "date": "2026.12.31 09:00",
+      "tags": [
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "한국경제",
+        "연합뉴스",
+        "파이낸셜뉴스"
+      ],
+      "rssDate": "2026.12.31 17:28",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/L1FY4t"
+    },
+    {
+      "title": "IPARK현대산업개발, 도시정비 6조8216억 수주…역대 최대",
+      "press": "뉴스웍스",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908627",
+      "timestamp": 1798611655000,
+      "date": "2026.12.30 15:20",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "뉴스웍스",
+        "매일경제",
+        "매일일보"
+      ],
+      "rssDate": "2026.12.30 15:20",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kOE02Wk5XbnRDcGxBSHB4NlRZUGRiS1FCOVppSWVPcXdtVjJIeTVPd24wVnZ4d25UVENEQ1pvMFZhLUlOVXZOTEhvMUZsdnBLS2pWb0RQLW5sekNCbkpCVTRpamdzbjdJTmphU1F2NNIBc0FVX3lxTE5OV3NoXzlPcVZfWG1RNjVHUFB3d2RBbV9STjBSVUZmclBoVzJ1eVlVVl9hTHNYWE9YNWxVa21ROGJqV1NtY0p3YUhZMUFXR2RoT3pNN3NVR1JqS0ZaZ3AwalV3WXR3eXVGS05pZV9HYjFPUDg?oc=5",
+      "shortUrl": "https://is.gd/mlogFx"
+    }
+  ],
+  "assetChecks": {
+    "framework": "assets",
+    "generatedAt": "2026-12-31T15:12:46.606Z",
+    "model": "gemini-3.5-flash",
+    "cards": [
+      {
+        "key": "kr_equity",
+        "name": "국내 주식",
+        "market": [
+          {
+            "key": "KOSPI",
+            "name": "코스피",
+            "priceStr": "5,177.80",
+            "changePct": -1.16,
+            "unit": ""
+          },
+          {
+            "key": "KOSDAQ",
+            "name": "코스닥",
+            "priceStr": "779.11",
+            "changePct": 2.27,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2027-01-01",
+            "kind": "kr_holiday",
+            "dday": 0,
+            "label": "국내 증시 휴장일",
+            "when": "1/1(금)"
+          },
+          {
+            "date": "2027-01-06",
+            "kind": "earnings_kr",
+            "dday": 5,
+            "label": "KB금융 기업설명회(IR)",
+            "when": "1/6(수)"
+          },
+          {
+            "date": "2027-01-14",
+            "kind": "bok",
+            "dday": 13,
+            "label": "한국은행 금통위 (통화정책방향 결정회의)",
+            "when": "1/14(목)"
+          }
+        ],
+        "news": [
+          {
+            "title": "코스피 22.9% 올라 G20 1위…코스닥 뚝",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5falo2RXAzdlBJNGZYSzN4SmhVdFp1ZTI3RGRYNGxnX2tLd1hYNHhSRTlhSC1Ba0IyR2xuNUJPcnozT25HZ1pXS2EyeThSOHI5NGx3b0Nwa0ZRZnM3RlZKTjRhU1RuUXAzUEdPNzYyUQ?oc=5",
+            "press": "전남일보|진일보",
+            "coverage": 11
+          },
+          {
+            "title": "김정남 신한은행장 취임 \"AI 네이티브 뱅크 전환\"",
+            "url": "https://www.mk.co.kr/news/economy/12247186",
+            "press": "매일경제",
+            "coverage": 2
+          },
+          {
+            "title": "김철주 생보협회장 “연금보험 활성화…본업 강화·신사업 확대할 것”",
+            "url": "https://www.mk.co.kr/news/economy/12246857",
+            "press": "매일경제",
+            "coverage": 2
+          },
+          {
+            "title": "이동철 여신협회장 “스테이블코인·AI 결제 새 성장동력으로”",
+            "url": "https://www.mk.co.kr/news/economy/12246815",
+            "press": "매일경제",
+            "coverage": 2
+          }
+        ],
+        "level": "변동 큼",
+        "headline": "코스피·코스닥 엇갈린 마감 속 금융권 신사업 발표",
+        "analysis": "12월 30일(수) 국내 증시는 코스피가 5,177.80으로 1.16% 하락한 반면 코스닥은 779.11로 2.27% 상승 마감했습니다. 코스피는 연간 기준 22.9% 올라 G20 국가 중 상승률 1위를 기록했습니다. 연휴 기간 신한은행, 생보협회, 여신협회 등 금융권에서는 AI 전환 및 스테이블코인 등 신사업과 성장동력 확보 방침을 발표했습니다.",
+        "watch": "1월 6일(수) KB금융 기업설명회(IR)와 1월 14일(목) 한국은행 금통위 통화정책방향 결정회의를 주시할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "us_equity",
+        "name": "해외 주식",
+        "market": [
+          {
+            "key": "SP500",
+            "name": "S&P 500",
+            "priceStr": "7,299.12",
+            "changePct": -0.44,
+            "unit": ""
+          },
+          {
+            "key": "NASDAQ",
+            "name": "나스닥",
+            "priceStr": "24,591.12",
+            "changePct": -0.56,
+            "unit": ""
+          },
+          {
+            "key": "SOX",
+            "name": "필라델피아 반도체",
+            "priceStr": "9,435.43",
+            "changePct": -0.59,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2027-01-01",
+            "kind": "us_holiday",
+            "dday": 0,
+            "label": "미국 증시 휴장일",
+            "when": "1/1(금)"
+          },
+          {
+            "date": "2027-01-08",
+            "kind": "jobs_us",
+            "dday": 7,
+            "label": "미국 고용보고서 (비농업 고용·실업률)",
+            "when": "1/8(금)"
+          },
+          {
+            "date": "2027-01-13",
+            "kind": "cpi_us",
+            "dday": 12,
+            "label": "미국 소비자물가지수(CPI) 발표",
+            "when": "1/13(수)"
+          }
+        ],
+        "news": [
+          {
+            "title": "중국서 밀린 테슬라, 한·일서 날았다…3년 만에 180만대 회복 전망",
+            "url": "https://www.hankyung.com/article/202612314393i",
+            "press": "한국경제",
+            "coverage": 2
+          }
+        ],
+        "level": "주목",
+        "headline": "뉴욕증시 주요 지수 약세 마감 및 테슬라 실적 주목",
+        "analysis": "12월 31일(목) 뉴욕증시는 S&P 500(-0.44%), 나스닥(-0.56%), 필라델피아 반도체 지수(-0.59%)가 일제히 하락 마감했습니다. 기업 측면에서는 테슬라가 중국 시장 부진에도 한국과 일본 내 판매 호조에 힘입어 3년 만에 180만 대 판매 회복을 전망하고 있습니다.",
+        "watch": "1월 8일(금) 미국 고용보고서 발표와 1월 13일(수) 미국 소비자물가지수(CPI) 지표를 주목할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "bonds",
+        "name": "채권·금리",
+        "market": [
+          {
+            "key": "US10Y",
+            "name": "미 10년물 금리",
+            "priceStr": "5.17",
+            "changePct": 2.27,
+            "unit": "%",
+            "chgStr": "+11bp"
+          },
+          {
+            "key": "US5Y",
+            "name": "미 5년물 금리",
+            "priceStr": "4.99",
+            "changePct": 2.4,
+            "unit": "%",
+            "chgStr": "+12bp"
+          }
+        ],
+        "events": [
+          {
+            "date": "2027-01-08",
+            "kind": "jobs_us",
+            "dday": 7,
+            "label": "미국 고용보고서 (비농업 고용·실업률)",
+            "when": "1/8(금)"
+          },
+          {
+            "date": "2027-01-13",
+            "kind": "cpi_us",
+            "dday": 12,
+            "label": "미국 소비자물가지수(CPI) 발표",
+            "when": "1/13(수)"
+          },
+          {
+            "date": "2027-01-14",
+            "kind": "bok",
+            "dday": 13,
+            "label": "한국은행 금통위 (통화정책방향 결정회의)",
+            "when": "1/14(목)"
+          }
+        ],
+        "news": [
+          {
+            "title": "작년 물가 2.7%↑…3년래 최고",
+            "url": "https://www.hankyung.com/article/2026123140781",
+            "press": "한국경제",
+            "coverage": 4
+          },
+          {
+            "title": "혼인신고 부부에 100만원… 월세 세액공제 한도 1400만원 [새해 이렇게 달라집니다]",
+            "url": "https://www.fnnews.com/news/202612311710059176",
+            "press": "파이낸셜뉴스",
+            "coverage": 4
+          },
+          {
+            "title": "석유 최고가격제 10개월만에 해제",
+            "url": "https://www.hankyung.com/article/2026123142151",
+            "press": "한국경제",
+            "coverage": 3
+          },
+          {
+            "title": "작년 1~11월 국세 수입, 100兆 늘었다",
+            "url": "https://www.hankyung.com/article/2026123140811",
+            "press": "한국경제",
+            "coverage": 3
+          }
+        ],
+        "level": "주목",
+        "headline": "미 국채 금리 상승 및 국내 물가 압력 지속",
+        "analysis": "12월 31일(목) 미국 10년물 국채 금리가 5.17%로 11bp 상승하고 5년물 금리는 4.99%로 12bp 오르며 금리 상방 압력이 확대되었습니다. 국내에서는 작년 물가상승률이 2.7%로 3년 만에 최고치를 기록하고 1~11월 국세 수입이 100조 원 늘어나는 등 재정 및 물가 변수 영향이 이어졌습니다.",
+        "watch": "1월 8일(금) 미국 고용보고서, 1월 13일(수) 미국 CPI, 1월 14일(목) 한국은행 금통위 결과를 주시할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "fx",
+        "name": "외환",
+        "market": [
+          {
+            "key": "USDKRW",
+            "name": "원/달러 환율",
+            "priceStr": "1,327.02",
+            "changePct": -0.27,
+            "unit": ""
+          },
+          {
+            "key": "DXY",
+            "name": "달러인덱스",
+            "priceStr": "107.20",
+            "changePct": 0.19,
+            "unit": ""
+          },
+          {
+            "key": "USDJPY",
+            "name": "엔/달러",
+            "priceStr": "162.78",
+            "changePct": 0.02,
+            "unit": "엔"
+          }
+        ],
+        "events": [
+          {
+            "date": "2027-01-14",
+            "kind": "bok",
+            "dday": 13,
+            "label": "한국은행 금통위 (통화정책방향 결정회의)",
+            "when": "1/14(목)"
+          }
+        ],
+        "news": [],
+        "level": "평이",
+        "headline": "달러인덱스 소폭 상승 속 원/달러 환율 하락",
+        "analysis": "12월 31일(목) 외환시장에서 달러인덱스는 107.20으로 0.19% 상승하고 엔/달러 환율은 162.78엔(+0.02%)을 기록한 반면, 원/달러 환율은 1,327.02원으로 0.27% 하락 마감했습니다. 미국 국채 금리 상승세 속에 주요 통화 대비 달러화가 소폭 강세를 나타냈습니다.",
+        "watch": "1월 14일(목) 예정된 한국은행 금통위 통화정책방향 결정회의 결과를 확인할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "commodities",
+        "name": "원자재",
+        "market": [],
+        "events": [],
+        "news": [
+          {
+            "title": "석유 최고가격제 10개월만에 해제",
+            "url": "https://www.hankyung.com/article/2026123142151",
+            "press": "한국경제",
+            "coverage": 3
+          },
+          {
+            "title": "산업장관, 알래스카 주지사 면담…LNG 사업성 제고방안 논의",
+            "url": "https://www.yna.co.kr/view/AKR20261231123000003",
+            "press": "연합뉴스",
+            "coverage": 2
+          }
+        ],
+        "level": "평이",
+        "headline": "석유 최고가격제 해제 및 알래스카 LNG 사업 논의",
+        "analysis": "연휴 기간 석유 최고가격제가 10개월 만에 해제되었으며, 산업통상자원부 장관이 알래스카 주지사와 면담을 갖고 LNG 사업성 제고 방안을 논의했습니다.",
+        "watch": "석유 최고가격제 해제에 따른 가격 변동성과 알래스카 LNG 사업 논의 진행 경과를 주시할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "alternatives",
+        "name": "부동산·대체투자",
+        "market": [
+          {
+            "key": "BTC",
+            "name": "비트코인",
+            "priceStr": "50,407",
+            "changePct": 0.94,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "반포현대 재초환 부담금 1인당 2억1850만원 부과…강남권 재건축 단지 ‘최초’",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtRHUweGMxOGZ5SGU3Snk5MmlTY3ZpZWZLNXJJTHRfNXAyVmZ5Y2VSS0JQUEE3STR0MXh4VWdtZlZMSGN5OXVLUXhTc08yWXFjNFQ3QlFQcUI1ZmpubDBOOHFRYmY?oc=5",
+            "press": "매일일보",
+            "coverage": 5
+          },
+          {
+            "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
+            "url": "https://www.yna.co.kr/view/AKR20261231082051003",
+            "press": "연합뉴스",
+            "coverage": 3
+          },
+          {
+            "title": "IPARK현대산업개발, 도시정비 6조8216억 수주…역대 최대",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kOE02Wk5XbnRDcGxBSHB4NlRZUGRiS1FCOVppSWVPcXdtVjJIeTVPd24wVnZ4d25UVENEQ1pvMFZhLUlOVXZOTEhvMUZsdnBLS2pWb0RQLW5sekNCbkpCVTRpamdzbjdJTmphU1F2NNIBc0FVX3lxTE5OV3NoXzlPcVZfWG1RNjVHUFB3d2RBbV9STjBSVUZmclBoVzJ1eVlVVl9hTHNYWE9YNWxVa21ROGJqV1NtY0p3YUhZMUFXR2RoT3pNN3NVR1JqS0ZaZ3AwalV3WXR3eXVGS05pZV9HYjFPUDg?oc=5",
+            "press": "뉴스웍스",
+            "coverage": 3
+          },
+          {
+            "title": "김성은 대한주택건설협회 회장 “주택산업 정상화와 재도약 추진”",
+            "url": "https://www.mk.co.kr/news/realestate/12247151",
+            "press": "매일경제",
+            "coverage": 2
+          }
+        ],
+        "level": "주목",
+        "headline": "비트코인 상승 및 서울 아파트 매매·전세 약세",
+        "analysis": "12월 31일(목) 비트코인은 50,407달러로 0.94% 상승 마감했습니다. 부동산 시장에서는 서울 아파트값이 5주째 하락하고 전세가격 상승세가 99주 만에 종료된 가운데, 반포현대에 강남권 최초로 1인당 2억 1,850만 원의 재건축 부담금이 부과되었습니다.",
+        "watch": "수도권 재건축 부담금 부과 여파와 서울 아파트 매매 및 전세 가격 추이를 지속해서 확인할 필요가 있습니다.",
+        "textBy": "ai"
+      }
+    ],
+    "taxNews": [
+      {
+        "title": "반포현대 재초환 부담금 1인당 2억1850만원 부과…강남권 재건축 단지 ‘최초’",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtRHUweGMxOGZ5SGU3Snk5MmlTY3ZpZWZLNXJJTHRfNXAyVmZ5Y2VSS0JQUEE3STR0MXh4VWdtZlZMSGN5OXVLUXhTc08yWXFjNFQ3QlFQcUI1ZmpubDBOOHFRYmY?oc=5",
+        "press": "매일일보",
+        "coverage": 5
+      },
+      {
+        "title": "혼인신고 부부에 100만원… 월세 세액공제 한도 1400만원 [새해 이렇게 달라집니다]",
+        "url": "https://www.fnnews.com/news/202612311710059176",
+        "press": "파이낸셜뉴스",
+        "coverage": 4
+      }
+    ]
+  }
+}
