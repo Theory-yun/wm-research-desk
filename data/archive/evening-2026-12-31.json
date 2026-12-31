@@ -1,0 +1,663 @@
+{
+  "edition": "EVENING",
+  "generatedAt": "2026-12-31T07:02:56.876Z",
+  "generatedAtKST": "2026.12.31 16:02",
+  "sourceStatus": {
+    "market": "ok",
+    "news": "ok",
+    "summary": "ai-gemini",
+    "summaryModel": "gemini-3.5-flash"
+  },
+  "market": [
+    {
+      "key": "KOSPI",
+      "name": "코스피",
+      "group": "domestic",
+      "priceStr": "5,177.80",
+      "diffStr": "▼ -60.64",
+      "changePct": -1.16,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.30 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-31T07:01:02.286Z"
+    },
+    {
+      "key": "KOSDAQ",
+      "name": "코스닥",
+      "group": "domestic",
+      "priceStr": "779.11",
+      "diffStr": "▲ +17.31",
+      "changePct": 2.27,
+      "asOfLocal": "국내 정규장 기준",
+      "asOfKst": "한국 정규장 12.30 15:30 마감",
+      "stale": false,
+      "updatedAt": "2026-12-31T07:01:02.286Z"
+    },
+    {
+      "key": "SP500",
+      "name": "S&P 500",
+      "group": "global",
+      "priceStr": "7,331.44",
+      "diffStr": "▼ -61.96",
+      "changePct": -0.84,
+      "asOfLocal": "현지 12.30 16:00 마감",
+      "asOfKst": "한국 12.31 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-31T07:01:02.286Z"
+    },
+    {
+      "key": "NASDAQ",
+      "name": "나스닥",
+      "group": "global",
+      "priceStr": "24,729.82",
+      "diffStr": "▼ -206.51",
+      "changePct": -0.83,
+      "asOfLocal": "현지 12.30 16:00 마감",
+      "asOfKst": "한국 12.31 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-31T07:01:02.286Z"
+    },
+    {
+      "key": "SOX",
+      "name": "필라델피아 반도체",
+      "group": "global",
+      "priceStr": "9,491.35",
+      "diffStr": "▼ -143.45",
+      "changePct": -1.49,
+      "asOfLocal": "현지 12.30 16:00 마감",
+      "asOfKst": "한국 12.31 06:00 마감",
+      "stale": false,
+      "updatedAt": "2026-12-31T07:01:02.286Z"
+    },
+    {
+      "key": "USDKRW",
+      "name": "원/달러 환율",
+      "group": "fx",
+      "priceStr": "1,328.31",
+      "diffStr": "▼ -2.24",
+      "changePct": -0.17,
+      "asOfLocal": "집계 기준 확인 중",
+      "asOfKst": "집계 기준 확인 중",
+      "stale": false,
+      "updatedAt": "2026-12-31T07:01:02.286Z"
+    }
+  ],
+  "extraMarket": [
+    {
+      "key": "US10Y",
+      "name": "미 10년물 금리",
+      "unit": "%",
+      "priceStr": "5.06",
+      "changePct": -0.16,
+      "diff": -0.008,
+      "chgStr": "-1bp",
+      "stale": false
+    },
+    {
+      "key": "US5Y",
+      "name": "미 5년물 금리",
+      "unit": "%",
+      "priceStr": "4.87",
+      "changePct": -0.53,
+      "diff": -0.026,
+      "chgStr": "-3bp",
+      "stale": false
+    },
+    {
+      "key": "DXY",
+      "name": "달러인덱스",
+      "unit": "",
+      "priceStr": "107.05",
+      "changePct": 0.04,
+      "diff": 0.045,
+      "stale": false
+    },
+    {
+      "key": "USDJPY",
+      "name": "엔/달러",
+      "unit": "엔",
+      "priceStr": "162.44",
+      "changePct": -0.18,
+      "diff": -0.295,
+      "stale": false
+    },
+    {
+      "key": "BTC",
+      "name": "비트코인",
+      "unit": "달러",
+      "priceStr": "50,865",
+      "changePct": 5.9,
+      "diff": 2831.8,
+      "stale": false
+    }
+  ],
+  "issues": [
+    {
+      "cat": "국내증시",
+      "tag": "코스피 -1.16% · 코스닥 +2.27%",
+      "title": "코스피 연말 거래일 하락 마감…연간 22.9% 상승",
+      "desc": "12월 30일(수) 국내 증시 마지막 거래일에서 코스피는 5,177.80으로 하락 마감했으나 연간 22.9% 상승을 기록했습니다. 같은 날 코스닥은 2.27% 오른 779.11로 장을 마쳤으며, 12월 30일(수) 뉴욕증시 S&P 500과 나스닥은 각각 0.84%, 0.83% 하락했습니다."
+    },
+    {
+      "cat": "거시경제",
+      "tag": "11월 국세 453.9조원 · 물가 2.7%↑",
+      "title": "11월 누적 국세 수입 453.9조원…연간 물가상승률 2.7%",
+      "desc": "올해 11월까지 걷힌 국세가 전년 동기 대비 100조 원 늘어난 453.9조 원으로 집계되었습니다. 올해 연간 소비자물가 상승률은 2.7%를 나타내며 3년 만에 최고 수준을 기록했습니다."
+    },
+    {
+      "cat": "부동산·세제",
+      "tag": "재초환 2억1850만원 · 마마론 60%",
+      "title": "반포현대 재초환 부담금 최초 부과 및 2030 차입 자금 증가",
+      "desc": "강남권 재건축 단지 최초로 반포현대에 조합원 1인당 2억 1,850만 원의 재건축초과이익환수 부담금이 부과되었습니다. 대출 규제 속에서 서울 2030 집주인의 60%가 가족 자금을 동원하는 현상도 확인되었습니다."
+    }
+  ],
+  "talkingPoint": "12월 30일(수) 한국 증시 마지막 거래일에서 코스피는 전 거래일 대비 60.64포인트 하락한 5,177.80으로 마감했으나 연간으로는 22.9% 상승을 나타냈고, 코스닥은 17.31포인트 오른 779.11로 장을 마쳤습니다. 12월 30일(수) 뉴욕증시는 S&P 500 지수가 61.96포인트 하락한 7,331.44, 나스닥 지수가 206.51포인트 하락한 24,729.82를 기록했으며 필라델피아 반도체 지수는 1.49% 내린 9,491.35로 집계되었습니다. 원/달러 환율은 1,328.31원으로 0.17% 하락하며 마감했습니다.\n\n미국 10년물 국채 금리가 5.06%로 1bp 내리고 5년물 금리는 4.87%로 3bp 하락한 가운데, 달러인덱스는 107.05로 0.04% 소폭 상승하며 기술주 중심의 뉴욕 증시에 조정을 유발했습니다. 국내 시장에서는 올해 11월까지 국세 수입이 전년보다 100조 원 늘어난 453.9조 원 걷혔으나, 연간 소비자물가가 2.7% 올라 3년 만에 최고치를 기록하는 등 거시경제적 압력이 상존했습니다. 한편 비트코인이 50,865달러로 5.9% 상승하고 강남권 재건축 초과이익환수 부담금이 부과되는 등 자산군별 셈법이 엇갈리는 흐름이 이어졌습니다.\n\n12월 31일(목)과 1월 1일(금)은 국내 증시 휴장일이며 미국 증시 또한 1월 1일(금) 휴장합니다. 새해에는 1월 6일(수) KB금융 기업설명회(IR)와 1월 8일(금) 미국 비농업 고용 및 실업률을 포함한 고용보고서 발표가 예정되어 있습니다. 연초 증시 개장 이후 금리 향방과 주요 기업들의 주주환원 공시, 미국 고용 지표가 자산 시장 전반에 미칠 파급효과를 관찰하는 것이 중요합니다.",
+  "topNews": [
+    {
+      "title": "코스피, 마지막 거래일 1.16% 하락…5천177.80 마감·연간 22.9% 상승",
+      "press": "공감신문",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=891058",
+      "timestamp": 1798627593000,
+      "date": "2026.12.30 19:46",
+      "tags": [
+        "증시"
+      ],
+      "tagSource": "ai",
+      "coverage": 19,
+      "scope": "국내",
+      "outlets": [
+        "공감신문",
+        "산경투데이",
+        "폴리뉴스 Polinews",
+        "자본시장뉴스",
+        "굿모닝경제",
+        "재경일보"
+      ],
+      "rssDate": "2026.12.30 19:46",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wem5kSktKdlNLaFhCZERWdGFfak8tZUkwLU52UFE4NGwwQTY2ZXprQ3NOakJIOW9Ta1g4ZG1IdHRCRU1OSlctMHZkVzJPQUtoNk1ZYnZPOUl4azlJRExTZUpCRjlLc2F2?oc=5",
+      "shortUrl": "https://is.gd/KCsPxw"
+    },
+    {
+      "title": "반포현대 재초환 부담금 1인당 2억1850만원 부과…강남권 재건축 단지 ‘최초’",
+      "press": "매일일보",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2037239",
+      "timestamp": 1798685523000,
+      "date": "2026.12.31 11:52",
+      "tags": [
+        "부동산",
+        "TAX"
+      ],
+      "tagSource": "ai",
+      "coverage": 5,
+      "scope": "국내",
+      "outlets": [
+        "매일일보",
+        "대한데일리",
+        "연합뉴스",
+        "뉴스웍스",
+        "매일경제"
+      ],
+      "rssDate": "2026.12.31 11:52",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtRHUweGMxOGZ5SGU3Snk5MmlTY3ZpZWZLNXJJTHRfNXAyVmZ5Y2VSS0JQUEE3STR0MXh4VWdtZlZMSGN5OXVLUXhTc08yWXFjNFQ3QlFQcUI1ZmpubDBOOHFRYmY?oc=5",
+      "shortUrl": "https://is.gd/2x9IjO"
+    },
+    {
+      "title": "IPARK현대산업개발, 도시정비 6조8216억 수주…역대 최대",
+      "press": "뉴스웍스",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908627",
+      "timestamp": 1798611655000,
+      "date": "2026.12.30 15:20",
+      "tags": [
+        "부동산"
+      ],
+      "tagSource": "ai",
+      "coverage": 5,
+      "scope": "국내",
+      "outlets": [
+        "뉴스웍스",
+        "매일경제",
+        "매일일보",
+        "여성소비자신문",
+        "시사오늘"
+      ],
+      "rssDate": "2026.12.30 15:20",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kOE02Wk5XbnRDcGxBSHB4NlRZUGRiS1FCOVppSWVPcXdtVjJIeTVPd24wVnZ4d25UVENEQ1pvMFZhLUlOVXZOTEhvMUZsdnBLS2pWb0RQLW5sekNCbkpCVTRpamdzbjdJTmphU1F2NNIBc0FVX3lxTE5OV3NoXzlPcVZfWG1RNjVHUFB3d2RBbV9STjBSVUZmclBoVzJ1eVlVVl9hTHNYWE9YNWxVa21ROGJqV1NtY0p3YUhZMUFXR2RoT3pNN3NVR1JqS0ZaZ3AwalV3WXR3eXVGS05pZV9HYjFPUDg?oc=5",
+      "shortUrl": "https://is.gd/mlogFx"
+    },
+    {
+      "title": "올해 11월까지 국세 453.9조원 걷혀…작년보다 100조원 늘어",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231040900002",
+      "timestamp": 1798682402000,
+      "date": "2026.12.31 11:00",
+      "tags": [
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 3,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "파이낸셜뉴스",
+        "이데일리"
+      ],
+      "rssDate": "2026.12.31 11:00",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/6oqgYs"
+    },
+    {
+      "title": "대출 조이자 ‘마마론’으로…서울 2030 집주인 60%, 가족 자금 동원",
+      "press": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12246767",
+      "timestamp": 1798681844000,
+      "date": "2026.12.31 10:50",
+      "tags": [
+        "부동산",
+        "채권·금리"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "매일경제",
+        "연합뉴스"
+      ],
+      "rssDate": "2026.12.31 10:50",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/YfFN10"
+    },
+    {
+      "title": "내년 오피스텔·상가 기준시가 2년째 동반 하락…서울만 상승",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231060500002",
+      "timestamp": 1798686001000,
+      "date": "2026.12.31 12:00",
+      "tags": [
+        "부동산",
+        "TAX"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "파이낸셜뉴스"
+      ],
+      "rssDate": "2026.12.31 12:00",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/mDirBF"
+    },
+    {
+      "title": "27 달라지는 세제] 가업상속공제 1000억원 혜택…마트·약국·택시업 등은 제외",
+      "press": "세정일보",
+      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61811",
+      "timestamp": 1798682883000,
+      "date": "2026.12.31 11:08",
+      "tags": [
+        "TAX"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "세정일보",
+        "뉴스1"
+      ],
+      "rssDate": "2026.12.31 11:08",
+      "timeSource": "meta",
+      "googleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRE9MNHg2UEVXWVlZdWo3Z3ZkeTdicl9uSkpvbkJaVk43NUVtVDFVaHk5cGs5dHVTc0tnQTgySFVCTFNlMDFGQkNrOEJIR3JZOG5hVHRqcnUySzNkX1NFTUhjWmtSczJqcmlwUA?oc=5",
+      "shortUrl": "https://is.gd/1DqsfR"
+    },
+    {
+      "title": "올해 물가 2.7%↑ 3년 만에 최고…석유최고가격제 없었다면 3.2%(종합2보)",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231017353002",
+      "timestamp": 1798678989000,
+      "date": "2026.12.31 10:03",
+      "tags": [
+        "매크로"
+      ],
+      "tagSource": "ai",
+      "coverage": 2,
+      "scope": "국내",
+      "outlets": [
+        "연합뉴스",
+        "파이낸셜뉴스"
+      ],
+      "rssDate": "2026.12.31 10:03",
+      "timeSource": "meta",
+      "shortUrl": "https://is.gd/gikEcX"
+    }
+  ],
+  "assetChecks": {
+    "framework": "assets",
+    "generatedAt": "2026-12-31T07:02:56.876Z",
+    "model": "gemini-3.5-flash",
+    "cards": [
+      {
+        "key": "kr_equity",
+        "name": "국내 주식",
+        "market": [
+          {
+            "key": "KOSPI",
+            "name": "코스피",
+            "priceStr": "5,177.80",
+            "changePct": -1.16,
+            "unit": ""
+          },
+          {
+            "key": "KOSDAQ",
+            "name": "코스닥",
+            "priceStr": "779.11",
+            "changePct": 2.27,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2027-01-01",
+            "kind": "kr_holiday",
+            "dday": 1,
+            "label": "국내 증시 휴장일",
+            "when": "1/1(금)"
+          },
+          {
+            "date": "2027-01-06",
+            "kind": "earnings_kr",
+            "dday": 6,
+            "label": "KB금융 기업설명회(IR)",
+            "when": "1/6(수)"
+          },
+          {
+            "date": "2027-01-14",
+            "kind": "bok",
+            "dday": 14,
+            "label": "한국은행 금통위 (통화정책방향 결정회의)",
+            "when": "1/14(목)"
+          }
+        ],
+        "news": [
+          {
+            "title": "코스피, 마지막 거래일 1.16% 하락…5천177.80 마감·연간 22.9% 상승",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wem5kSktKdlNLaFhCZERWdGFfak8tZUkwLU52UFE4NGwwQTY2ZXprQ3NOakJIOW9Ta1g4ZG1IdHRCRU1OSlctMHZkVzJPQUtoNk1ZYnZPOUl4azlJRExTZUpCRjlLc2F2?oc=5",
+            "press": "공감신문",
+            "coverage": 19
+          },
+          {
+            "title": "유진증권, 증여 목적 자산운용 '증여랩' 출시…세무 서비스도",
+            "url": "https://www.yna.co.kr/view/AKR20261231049100008",
+            "press": "연합뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "변동 큼",
+        "headline": "코스피 연간 22.9% 상승 마감 및 지수 혼조",
+        "analysis": "12월 30일(수) 마지막 거래일 코스피는 1.16% 하락한 5,177.80으로 마감했으나 연간 기준으로는 22.9% 상승했습니다. 반면 코스닥 지수는 2.27% 상승한 779.11로 마감하며 양 지수가 엇갈린 흐름을 보였습니다.",
+        "watch": "1월 1일(금) 휴장 이후 1월 6일(수) KB금융 기업설명회(IR)와 1월 14일(목) 한국은행 금통위 통화정책 결정이 주시됩니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "us_equity",
+        "name": "해외 주식",
+        "market": [
+          {
+            "key": "SP500",
+            "name": "S&P 500",
+            "priceStr": "7,331.44",
+            "changePct": -0.84,
+            "unit": ""
+          },
+          {
+            "key": "NASDAQ",
+            "name": "나스닥",
+            "priceStr": "24,729.82",
+            "changePct": -0.83,
+            "unit": ""
+          },
+          {
+            "key": "SOX",
+            "name": "필라델피아 반도체",
+            "priceStr": "9,491.35",
+            "changePct": -1.49,
+            "unit": ""
+          }
+        ],
+        "events": [
+          {
+            "date": "2027-01-01",
+            "kind": "us_holiday",
+            "dday": 1,
+            "label": "미국 증시 휴장일",
+            "when": "1/1(금)"
+          },
+          {
+            "date": "2027-01-08",
+            "kind": "jobs_us",
+            "dday": 8,
+            "label": "미국 고용보고서 (비농업 고용·실업률)",
+            "when": "1/8(금)"
+          },
+          {
+            "date": "2027-01-13",
+            "kind": "cpi_us",
+            "dday": 13,
+            "label": "미국 소비자물가지수(CPI) 발표",
+            "when": "1/13(수)"
+          }
+        ],
+        "news": [],
+        "level": "주목",
+        "headline": "반도체주 약세 속 3대 지수 하락 마감",
+        "analysis": "12월 30일(수) 뉴욕증시는 필라델피아 반도체 지수가 1.49% 하락한 영향으로 S&P 500(-0.84%, 7,331.44)과 나스닥(-0.83%, 24,729.82)이 일제히 내렸습니다. 연휴를 앞두고 주요 기술주 및 반도체 업종을 중심으로 매물 출회가 이어졌습니다.",
+        "watch": "1월 1일(금) 휴장 이후 1월 8일(금) 미국 고용보고서와 1월 13일(수) 소비자물가지수(CPI) 발표가 향후 지수 방향성의 핵심 변수입니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "bonds",
+        "name": "채권·금리",
+        "market": [
+          {
+            "key": "US10Y",
+            "name": "미 10년물 금리",
+            "priceStr": "5.06",
+            "changePct": -0.16,
+            "unit": "%",
+            "chgStr": "-1bp"
+          },
+          {
+            "key": "US5Y",
+            "name": "미 5년물 금리",
+            "priceStr": "4.87",
+            "changePct": -0.53,
+            "unit": "%",
+            "chgStr": "-3bp"
+          }
+        ],
+        "events": [
+          {
+            "date": "2027-01-08",
+            "kind": "jobs_us",
+            "dday": 8,
+            "label": "미국 고용보고서 (비농업 고용·실업률)",
+            "when": "1/8(금)"
+          },
+          {
+            "date": "2027-01-13",
+            "kind": "cpi_us",
+            "dday": 13,
+            "label": "미국 소비자물가지수(CPI) 발표",
+            "when": "1/13(수)"
+          },
+          {
+            "date": "2027-01-14",
+            "kind": "bok",
+            "dday": 14,
+            "label": "한국은행 금통위 (통화정책방향 결정회의)",
+            "when": "1/14(목)"
+          }
+        ],
+        "news": [
+          {
+            "title": "올해 11월까지 국세 453.9조원 걷혀…작년보다 100조원 늘어",
+            "url": "https://www.yna.co.kr/view/AKR20261231040900002",
+            "press": "연합뉴스",
+            "coverage": 3
+          },
+          {
+            "title": "대출 조이자 ‘마마론’으로…서울 2030 집주인 60%, 가족 자금 동원",
+            "url": "https://www.mk.co.kr/news/economy/12246767",
+            "press": "매일경제",
+            "coverage": 2
+          },
+          {
+            "title": "올해 물가 2.7%↑ 3년 만에 최고…석유최고가격제 없었다면 3.2%(종합2보)",
+            "url": "https://www.yna.co.kr/view/AKR20261231017353002",
+            "press": "연합뉴스",
+            "coverage": 2
+          },
+          {
+            "title": "김정관, 美 알래스카 신임 주지사 면담…LNG 사업성 제고 논의",
+            "url": "https://www.fnnews.com/news/202612311518164518",
+            "press": "파이낸셜뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "평이",
+        "headline": "미 국채 금리 소폭 하락 및 국내 세수·물가 발표",
+        "analysis": "12월 30일(수) 미 국채 10년물 금리는 5.06%(-1bp), 5년물 금리는 4.87%(-3bp)로 소폭 내렸습니다. 국내에서는 올해 11월까지 국세 수입이 전년 대비 100조 원 늘어난 453.9조 원 걷혔으며 연간 물가 상승률은 2.7%를 기록했습니다.",
+        "watch": "1월 8일(금) 미국 고용보고서, 1월 13일(수) 미국 CPI 및 1월 14일(목) 한국은행 금통위 금리 결정이 시장 변수로 작용할 전망입니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "fx",
+        "name": "외환",
+        "market": [
+          {
+            "key": "USDKRW",
+            "name": "원/달러 환율",
+            "priceStr": "1,328.31",
+            "changePct": -0.17,
+            "unit": ""
+          },
+          {
+            "key": "DXY",
+            "name": "달러인덱스",
+            "priceStr": "107.05",
+            "changePct": 0.04,
+            "unit": ""
+          },
+          {
+            "key": "USDJPY",
+            "name": "엔/달러",
+            "priceStr": "162.44",
+            "changePct": -0.18,
+            "unit": "엔"
+          }
+        ],
+        "events": [
+          {
+            "date": "2027-01-14",
+            "kind": "bok",
+            "dday": 14,
+            "label": "한국은행 금통위 (통화정책방향 결정회의)",
+            "when": "1/14(목)"
+          }
+        ],
+        "news": [
+          {
+            "title": "외국환시세(12월31일·15:30 기준가)",
+            "url": "https://www.yna.co.kr/view/AKR20261231118900002",
+            "press": "연합뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "평이",
+        "headline": "원/달러 환율 소폭 하락 및 달러인덱스 보합",
+        "analysis": "원/달러 환율은 1,328.31원으로 0.17% 하락했고 엔/달러 환율도 162.44엔으로 0.18% 내렸습니다. 달러인덱스는 107.05로 0.04% 소폭 상승하며 통화별 혼조세를 나타냈습니다.",
+        "watch": "1월 14일(목) 예정된 한국은행 금통위 통화정책 결과와 향후 달러화 흐름을 주시할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "commodities",
+        "name": "원자재",
+        "market": [],
+        "events": [],
+        "news": [
+          {
+            "title": "김정관, 美 알래스카 신임 주지사 면담…LNG 사업성 제고 논의",
+            "url": "https://www.fnnews.com/news/202612311518164518",
+            "press": "파이낸셜뉴스",
+            "coverage": 1
+          }
+        ],
+        "level": "평이",
+        "headline": "뚜렷한 신호 없음",
+        "analysis": "알래스카 LNG 사업성 제고 논의 외 원자재 시장 전반의 뚜렷한 시세 변동이나 주요 신호는 확인되지 않았습니다.",
+        "watch": "향후 에너지 가격 동향과 함께 알래스카 LNG 관련 사업 추진 경과를 점검할 필요가 있습니다.",
+        "textBy": "ai"
+      },
+      {
+        "key": "alternatives",
+        "name": "부동산·대체투자",
+        "market": [
+          {
+            "key": "BTC",
+            "name": "비트코인",
+            "priceStr": "50,865",
+            "changePct": 5.9,
+            "unit": "달러"
+          }
+        ],
+        "events": [],
+        "news": [
+          {
+            "title": "반포현대 재초환 부담금 1인당 2억1850만원 부과…강남권 재건축 단지 ‘최초’",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtRHUweGMxOGZ5SGU3Snk5MmlTY3ZpZWZLNXJJTHRfNXAyVmZ5Y2VSS0JQUEE3STR0MXh4VWdtZlZMSGN5OXVLUXhTc08yWXFjNFQ3QlFQcUI1ZmpubDBOOHFRYmY?oc=5",
+            "press": "매일일보",
+            "coverage": 5
+          },
+          {
+            "title": "IPARK현대산업개발, 도시정비 6조8216억 수주…역대 최대",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kOE02Wk5XbnRDcGxBSHB4NlRZUGRiS1FCOVppSWVPcXdtVjJIeTVPd24wVnZ4d25UVENEQ1pvMFZhLUlOVXZOTEhvMUZsdnBLS2pWb0RQLW5sekNCbkpCVTRpamdzbjdJTmphU1F2NNIBc0FVX3lxTE5OV3NoXzlPcVZfWG1RNjVHUFB3d2RBbV9STjBSVUZmclBoVzJ1eVlVVl9hTHNYWE9YNWxVa21ROGJqV1NtY0p3YUhZMUFXR2RoT3pNN3NVR1JqS0ZaZ3AwalV3WXR3eXVGS05pZV9HYjFPUDg?oc=5",
+            "press": "뉴스웍스",
+            "coverage": 5
+          },
+          {
+            "title": "내년 오피스텔·상가 기준시가 2년째 동반 하락…서울만 상승",
+            "url": "https://www.yna.co.kr/view/AKR20261231060500002",
+            "press": "연합뉴스",
+            "coverage": 2
+          },
+          {
+            "title": "현대건설, ‘힐스테이트 고덕엘리스트’ 분양",
+            "url": "https://www.mk.co.kr/news/realestate/12246944",
+            "press": "매일경제",
+            "coverage": 1
+          }
+        ],
+        "level": "변동 큼",
+        "headline": "비트코인 강세 및 부동산 시장 규제·지표 양극화",
+        "analysis": "비트코인은 50,865달러로 5.9% 상승세를 나타냈습니다. 부동산 시장에서는 반포현대에 강남권 최초로 1인당 2억 1,850만 원의 재건축 초과이익 환수금 부담금이 부과되었으며, 전국 오피스텔·상가 기준시가는 서울을 제외하고 하락세를 이어갔습니다.",
+        "watch": "재건축 부담금 부과가 정비사업 시장에 미칠 영향과 가상자산 시세 변동을 지속적으로 살필 필요가 있습니다.",
+        "textBy": "ai"
+      }
+    ],
+    "taxNews": [
+      {
+        "title": "반포현대 재초환 부담금 1인당 2억1850만원 부과…강남권 재건축 단지 ‘최초’",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtRHUweGMxOGZ5SGU3Snk5MmlTY3ZpZWZLNXJJTHRfNXAyVmZ5Y2VSS0JQUEE3STR0MXh4VWdtZlZMSGN5OXVLUXhTc08yWXFjNFQ3QlFQcUI1ZmpubDBOOHFRYmY?oc=5",
+        "press": "매일일보",
+        "coverage": 5
+      },
+      {
+        "title": "IPARK현대산업개발, 도시정비 6조8216억 수주…역대 최대",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kOE02Wk5XbnRDcGxBSHB4NlRZUGRiS1FCOVppSWVPcXdtVjJIeTVPd24wVnZ4d25UVENEQ1pvMFZhLUlOVXZOTEhvMUZsdnBLS2pWb0RQLW5sekNCbkpCVTRpamdzbjdJTmphU1F2NNIBc0FVX3lxTE5OV3NoXzlPcVZfWG1RNjVHUFB3d2RBbV9STjBSVUZmclBoVzJ1eVlVVl9hTHNYWE9YNWxVa21ROGJqV1NtY0p3YUhZMUFXR2RoT3pNN3NVR1JqS0ZaZ3AwalV3WXR3eXVGS05pZV9HYjFPUDg?oc=5",
+        "press": "뉴스웍스",
+        "coverage": 5
+      }
+    ]
+  }
+}
