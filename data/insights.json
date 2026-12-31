@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-30T16:28:46.338Z",
+  "updatedAt": "2026-12-31T02:29:27.502Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -120,6 +120,45 @@
       "curated": true
     },
     {
+      "stars": "★★★★★",
+      "category": "승계·세무·신탁",
+      "title": "가업승계 증여특례, 6월 30일까지 증여해야 지금 기준 적용된다",
+      "desc": "가업승계 증여특례 적용 시점과 기준 변경에 관한 세무 정보를 담고 있습니다.",
+      "org": "조세금융신문",
+      "date": "2026.12.31",
+      "ts": 1798681018000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RREdxZlBRLWVCeWJvRFZPTkhmQlQwNVZ5M3ljSzY0dWF0WTdrck1JeWswMnlQUGdnb0dFUEZKMnNEdExiQktod1gtNnQ2OXRqbEhIU0tXOWtPY19SZDhUNWZraw?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측]",
+      "desc": "연준의 금리 인상 시점과 내년 증시 향방에 대한 월가 전망을 다룹니다.",
+      "org": "매일경제",
+      "date": "2026.12.31",
+      "ts": 1798659000000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKQ3FiSzc1djV4U3ItX3ZOS2pBVS1oeDM3eUdkZU1BU1RSQzI0TDk4UTBxZkIzOWxLY0gxVGNNQmJMLXI2WllGTjB3Zi1mR3V4U1AxQg?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "세계 초부유층은 2027년에 어디에 투자할까요?",
+      "desc": "초부유층의 2027년 투자처에 대한 전망과 설문 결과를 담고 있습니다.",
+      "org": "Vietnam.vn",
+      "date": "2026.12.30",
+      "ts": 1798591592000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYVpZcUlYVnhwdUVhd09XaUljU2pMcjg2UWFkc2MwYTVTLUJNTjZGMlI2amthRFRaN3hMZGhyN1A1NXR5Vk1xYU1OeEpCczlNY2wtdWo5TjA5clNFSnJkeDZFYlMxamthSkwtSXh1LU5KZjBqbGJ2WjI5QW1YS2haN0JZSnlSRXB0dGc?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★☆",
       "category": "승계·세무·신탁",
       "title": "물가 85% 뛰었는데… 상속·증여세 공제한도 26년째 제자리",
@@ -142,6 +181,19 @@
       "ts": 1798522608000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LNEtfcXJjbG5TQnk4blQ2TlRzSDNfdW1VN21oWFR4T3JSOXhaSVBKQ2tmQkctZlhva0RNWGlOLTE0dHdjSG5uY3BiQjk0d05xZTBr0gFTQVVfeXFMTUs0S19xcmNsblNCeThuVDZOVHNIM191bVU3bWhYVHhPclI5eFpJUEpDa2ZCRy1mWG9rRE1YaU4tMTR0d2NIbm5jcGJCOTR3TnFlMGs?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "세계 최대 대체투자 운용사가 꼽은 내년 핵심 투자 테마는",
+      "desc": "대체투자 운용사가 제시한 내년 핵심 투자 테마 동향을 보여줍니다.",
+      "org": "아시아경제",
+      "date": "2026.12.29",
+      "ts": 1798520431000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wbjAzOGxXeExpd2hURmQxSjlqVi11YWU4TE9UTWxiNURMZEF0OEItNm1LdVNaM3BlRzQxRVpuQmxKV3pMVTh2cEJlM2VhU2I0UGdhS1FvVFJGYXVtUDdvSQ?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -263,6 +315,19 @@
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "한투증권, '2027년 증시 대전망' 특집방송…반도체·방산 투자전략 제시",
+      "desc": "2027년 증시 전망과 반도체·방산 부문 투자 전략을 제시합니다.",
+      "org": "뉴시안",
+      "date": "2026.12.26",
+      "ts": 1798254782000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oejlSUG5OM1BqcnMwTWxIQ0ZZUm9UdUJtUW13bjBNRlMya09jaGRGZFNHUzhjOEl2eXp5UmtmUDdNa3BfM25qdUtJaHA0alBKb3ZEU2IzZ09ESmhid0ZrTnFjcC1XakN5U2k5Sg?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
       "stars": "★★★★★",
       "category": "승계·세무·신탁",
       "title": "2027년부터 달라지는 부동산 세금…우리 집도 상속세 대상일까??",
@@ -285,32 +350,6 @@
       "ts": 1798149600000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YU9MWjc2Z0JuTWg0XzFITGxkU0ZJNTFTUlhnTlZRdGdaU0duU29BMGRjaFRpeVNMLUkyU24wVmU1bGNsUnhfVVVHOUxKWkRGQUpxNVJkb0ZNdnljdTJV?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "한국투자증권, 내년 증시 전망 제시…반도체·방산 투자전략 공개",
-      "desc": "증권사의 내년도 증시 전망 및 섹터별 투자 전략입니다.",
-      "org": "일요경제",
-      "date": "2026.12.24",
-      "ts": 1798090310000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWUjk0X05PYXhfOE5Hb3JoMGl2dkdVQVlwMXZNRTNVR05mNzBxY0d3SmQ0RHByeWlCVW9IenJqQThrYW5JMVF4SmJPb2p2TWptVVNwNkdTTm1FMklxaGdaUk1TZFdBd0hCeVFQYWFn?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "한투證, 대표 애널리스트 5인 총출동…코스피부터 반도체·방산까지 ‘2027 증시 대전망’",
-      "desc": "2027년 증시 대전망과 코스피, 반도체, 방산 투자 전략을 다룹니다.",
-      "org": "매일일보",
-      "date": "2026.12.24",
-      "ts": 1798089110000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EZTItVkQ5SFdtMTBGcHRGd1p0TEJucUhrcEY5V2FKTy03ZnpGNzdTaGI3eWplSGpKc205amFQVndwUmZ4c3RuSE1oN1A2Z3RFZDQzaGQ2QllOcms5SXp4SXl5Wlo?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -858,45 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xcFJJRE5ueDBhX2hzLUt1cXYzSnRfa256NnE2TEZCNnZwLWdPalczWEtSTXE2MUJhVk9NaHJodTdmTVhyRVlTa2UybWJybENlOG5FdA?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "대체투자·사모시장",
-      "title": "美생보사 사모신용, 닷컴버블 붕괴·2008 금융위기 재현할 수도",
-      "desc": "미국 생명보험사의 사모신용이 과거 위기를 재현할 수도 있다는 우려가 제기되었습니다.",
-      "org": "연합인포맥스",
-      "date": "2026.12.15",
-      "ts": 1797265156000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TdHZ4R1hCekVFNFdBbEV1ZGtuWjJSYk5UeUM0YTQzSDN4M0M5NUxFb3lBS1hoRl9XWERfSFRXbUpUcnh2Nk8zUnF0ZmFpOTVEalZpNldwMmNqUUk1R0FUUndOT0lmendRaGdPSG8zVzg?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★☆☆",
-      "category": "글로벌 F/O 동향",
-      "title": "부유한 가족들에게 '우연히 생긴 패밀리오피스'가 있는가?",
-      "desc": "초고액자산가 가문의 구조와 패밀리오피스 형성에 관한 글로벌 리서치 시각을 보여줍니다.",
-      "org": "WealthBriefing",
-      "date": "2026.12.14",
-      "ts": 1797246078000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObndyV25LM21WcWNua0luU0daYmVyUVdUWndRa1pRNTQyTVlhQ3pJNk5LVTRlR0J5Q1NBMG5HTXRrcWp5YVhQcFBtZTJCekpTejR3LWRQMjJEMUJqM3dFZG1wa2hLZUZ5V3VfODVMdjZNNW9ZOHY0MFRWR245Ni1VZ3cyVGFXTFI5NVdDejdZWTIzWGtUdmRxY014NDU0TXBqa2twLWt4SzJ1blU?oc=5",
-      "lang": "en",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "자산배분·시장 전망",
-      "title": "블랙록 2027 글로벌 전망: 희소성과 풍요 사이를 오가다 - 호황의 어두운 면",
-      "desc": "글로벌 거시경제의 희소성과 풍요를 주제로 한 블랙록의 2027년 시장 전망입니다.",
-      "org": "The Dark Side Of The Boom",
-      "date": "2026.12.14",
-      "ts": 1797244242000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOXJpQ0J2Ty1GWUFJWUYzNjBqUmE2NC1IM3RXNkFEUFFKaV9WOHBjMUtMdjJVTHJEeWZWemZGNkF3OElFUy13STVZOVJIRmQ4WFk1SXI1Z1ZSd2F0ZlA5VjZscjllSkhrOTFDX213NkFFOEdBeUtsRXk1eWpSYTRNVDgyYXhJcGl2NDh3?oc=5",
-      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
