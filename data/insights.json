@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-31T02:29:27.502Z",
+  "updatedAt": "2026-12-31T16:42:26.901Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -122,6 +122,19 @@
     {
       "stars": "★★★★★",
       "category": "승계·세무·신탁",
+      "title": "가업승계 목적 유언대용신탁의 의결권 15% 제한 예외 신설 논의",
+      "desc": "가업승계 및 신탁 제도와 관련된 법적·제도적 변화 동향입니다.",
+      "org": "법률신문",
+      "date": "2026.12.31",
+      "ts": 1798698234000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ua2J3VHZ6SWJFTkUtZFpqakVMdWZNdU03TW5yZzdkazJKbGJZNUlMX2JvME9acDJVbVJaY3hvclFZM2NkNFJ0clA2ajVoNFh5aldoOGV0MzRVWWx4WV9QWG5QT2I1VzVHNE9mSE9B0gFyQVVfeXFMTjJPcHhGVXFqVm9pX3p6S24yMVM2VjZvcGtHMFBJbDJVQ1MzR2JMTUhzTVE0RUdYNWx1MWdFdjItWlN2dGYweGFXbWE5VGptTEpXMTRKR3hFdjBLMzczQWJ3MVJXcFFlZ3VRVXB3WmVWUmZ3?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★★",
+      "category": "승계·세무·신탁",
       "title": "가업승계 증여특례, 6월 30일까지 증여해야 지금 기준 적용된다",
       "desc": "가업승계 증여특례 적용 시점과 기준 변경에 관한 세무 정보를 담고 있습니다.",
       "org": "조세금융신문",
@@ -155,6 +168,19 @@
       "ts": 1798591592000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYVpZcUlYVnhwdUVhd09XaUljU2pMcjg2UWFkc2MwYTVTLUJNTjZGMlI2amthRFRaN3hMZGhyN1A1NXR5Vk1xYU1OeEpCczlNY2wtdWo5TjA5clNFSnJkeDZFYlMxamthSkwtSXh1LU5KZjBqbGJ2WjI5QW1YS2haN0JZSnlSRXB0dGc?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "부의 세대교체 본격화, 글로벌 자산가들 홍콩으로 몰린다",
+      "desc": "글로벌 자산가들의 이동과 자산관리 중심지 변화 트렌드를 보여줍니다.",
+      "org": "Chosunbiz",
+      "date": "2026.12.30",
+      "ts": 1798578236000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmN4R2RoTUhPUE1DQ1Y1Q0lJTlVJUW4xN1lYLTNqTTBnZjN0X00wMVpYS1ZrdEZGdy1GR01DNXA0ejV4bHJhdUs5Mlk5TEFKaXY0WTRwUWNSZGkyTkhFbzNVSzVvNHRkSkZ4TUFhUjFMdG4yZ3JWZ0ZORFJVQjlFV0hlNTBSWExLVFdYNkh2UFBBWmtVYUtfZEF0MEFyQdIBsgFBVV95cUxPTmJheThLYmZvYTZSSV9hYUh1WG9ha09OUDFWUjNIallERlBiclZ0UHVUVW41VTJLRXpzMEV3RmRaSVZqbzRaemVvcXhnaTFLakczcDhaQXoxTjhyS0M4RmZzQk5yR1NITUFCZUxkQ2RldllQU2Z0UGtYQktsOGRQcTJqeWE4LVFuSDU0eURORTMwS0NvQWt2YzlZSVlTa2xDV2d6dF9LbnZweFAxQ0U3VTB3?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -870,32 +896,6 @@
       "ts": 1797288244000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hNV9wZURUY3VmYXVzRi1uQ0ZGdUlBYVFCX1pWcjNXV0RuakZjOEpEbkNWTW9iWUQ2OUd3TFZvWEwyQlpDdzJ0Rm85d29ZM2lUYjd5a2NFb3Ntak1mMVhCVDlkYUY?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "월마트 가문 22조 운용하니…슈퍼리치에 줄 선 글로벌 PE",
-      "desc": "월마트 가문의 대규모 운용 사례를 통해 글로벌 사모펀드들이 슈퍼리치 패밀리오피스를 주목하는 배경을 보여줍니다.",
-      "org": "아시아경제",
-      "date": "2026.12.15",
-      "ts": 1797286620000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZN2R1SUd2OXJ0M0F0Q194c2tKYzFTNTU5Szk3czNSWl9CNmFJSHI1NGxpREpUR19EcElvbTNlY2FqZGl4RWVMNFl5azAxZDFVQlJGMW9lV3lIOFl6N0MzYQ?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "[세무, 톡!] 멈춰 있는 상속·증여세, 부담은 계속된다",
-      "desc": "제도 변화가 멈춰 있는 상속 및 증여세로 인해 자산가들이 겪는 세부담 지속 문제를 다룬 세무 칼럼이다.",
-      "org": "이투데이",
-      "date": "2026.12.15",
-      "ts": 1797282000000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xcFJJRE5ueDBhX2hzLUt1cXYzSnRfa256NnE2TEZCNnZwLWdPalczWEtSTXE2MUJhVk9NaHJodTdmTVhyRVlTa2UybWJybENlOG5FdA?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
