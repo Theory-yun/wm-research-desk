@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2026-12-31T16:42:26.901Z",
+  "updatedAt": "2027-01-01T02:39:02.471Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -194,6 +194,19 @@
       "ts": 1798559220000,
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHRhdUF6SXVmZzhQMkx0dlIzSkVEMlFuSmtKMHdMTGhXMWFxdFNqdjFfZFN0M2RVZkhiX2RaaHE1Y1BZWGs5N2FvVXJKclV3UnBXdXZGNk85Z3pHUTBKWThNc0VyeFR3VDBMcmtZV0FrRlVvYVNTUGxZeC1odmhBQUoyMGpiMnF2Z1ZkS3V3?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "블랙스톤 “내년 빅테크 AI 투자 1조弗 돌파 예상”",
+      "desc": "빅테크 AI 투자의 향후 전망을 가늠해 볼 수 있습니다.",
+      "org": "매일경제",
+      "date": "2026.12.29",
+      "ts": 1798522849000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxcndWcEpsT0pHSDZaMUxyMkwzZDJDMnVkRzktajlOTFBYbTNkN0s0ZWE5RDAxbklpZTZQYmU2dTRsd2dfVlNWU2Rpbl9ndVp4ZWc?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
@@ -885,19 +898,6 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdXRUUUExRkRjdHU3b05nSzZMWkNiWFZtMV84ZF85OUItMi0ySzNrQVdCTGVfNGUwZGJTd21wSnpUbG5NUXFKNUJCMFZTcUYxbXBJRGZqTElaQm9jd3NXaHQ5M1dTZi02X2l1R2FoeFlWOWhMaWFLLUxvTHZxb3g3UFVFTUFneUNPX2dSUG44X0JBRmx5b1A1bw?oc=5",
       "lang": "en",
       "classifiedBy": "AI(gemini-flash-lite-latest)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "승계·세무·신탁",
-      "title": "非인가 외국은행 예금, \"상속세 금융재산공제 대상 아냐”",
-      "desc": "비인가 외국은행 예금이 상속세 금융재산공제 대상에서 제외된다는 세법 및 제도적 유의사항을 다룹니다.",
-      "org": "법치뉴스",
-      "date": "2026.12.15",
-      "ts": 1797288244000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hNV9wZURUY3VmYXVzRi1uQ0ZGdUlBYVFCX1pWcjNXV0RuakZjOEpEbkNWTW9iWUQ2OUd3TFZvWEwyQlpDdzJ0Rm85d29ZM2lUYjd5a2NFb3Ntak1mMVhCVDlkYUY?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
 }
