@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2027-01-01T16:54:14.885Z",
+  "updatedAt": "2027-01-02T02:37:33.485Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -118,6 +118,19 @@
       "btnText": "🔗 원문 자료실",
       "url": "https://www2.deloitte.com/global/en/pages/deloitte-private/articles/family-office-insights-series.html",
       "curated": true
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "대체투자·사모시장",
+      "title": "글로벌 M&A 열기 2027년에도 지속 전망…AI 전환이 주도",
+      "desc": "AI 전환이 주도하는 글로벌 M&A 시장의 향후 전망을 다룹니다.",
+      "org": "넘버스",
+      "date": "2027.01.01",
+      "ts": 1798781520000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mMk9EV3dmSXR0N3lPaS1fSU4zZFQ5a2ZXZEJPS0djVGVtZ2ZLWTc0S210UmhqVTB6T3lleW44dDFiQXozdnlJazRKcDNLZ3dkYTRqbkFQajNvZUR2THBieklPQ0tJZmpjVTc4?oc=5",
+      "lang": "ko",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -680,6 +693,19 @@
     },
     {
       "stars": "★★★★☆",
+      "category": "글로벌 F/O 동향",
+      "title": "일련의 충격 이후, 패밀리오피스가 2027년 계획을 다시 작성하다",
+      "desc": "대외적 충격 요인에 대응하여 패밀리오피스가 수립하는 향후 투자 전략 변화를 보여줍니다.",
+      "org": "Pensions & Investments",
+      "date": "2026.12.18",
+      "ts": 1797580800000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHVVRUFlR2VoZjlUaWt0OEZaeVFlR2hkNXdBWmc4Q0FXOWVTZjdOWnRfMEVmR21qUzR3SXlhOGF2cHRCclJ3eXhNWlprYk5MeV90VkVHLWoyTC1BZzVWemxjN1NxY3NOVXE0NWZ3ZjNTU25pQlh3RzhuRE5BZXFYNlozajF6MnY1R3l3MzlIcHdZWVp3RGpjSzViUjk0R1RmNENCSg?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
+    },
+    {
+      "stars": "★★★★☆",
       "category": "자산배분·시장 전망",
       "title": "베어링자산운용 \"크레딧 투자, 인컴 중심 투자 전략 중요\"",
       "desc": "크레딧 시장에서 인컴 중심의 투자 전략이 중요하다는 운용사의 전망입니다.",
@@ -871,32 +897,6 @@
       "btnText": "🔗 원문 보기",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RSVNTc3dxVUkySzlXWUVRMEJqQm1qOUJuUTcyXzExT2FXRE4taWdrekhLcFR1UEtyQ3BxX1RIOXZuNkE0RUVFUDZDR3gxaE9oZ3RWUHBhRkxadw?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "자산배분·시장 전망",
-      "title": "주식·채권 6대4 공식 흔들려…아문디가 제시한 투자 공식은?",
-      "desc": "주식과 채권 6대4 투자 공식이 흔들리는 가운데 아문디가 새로운 투자 공식을 제시했습니다.",
-      "org": "연합뉴스",
-      "date": "2026.12.16",
-      "ts": 1797385228000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SNHE0Z0hqT3FJUXVXQnBoRVE3U2xaRjgtc1lRUHJrVVgwTk1pMWZSSmhGN3FnYU9FOWFhNG9LOVNRZ0VZVWxRZ3JWYlQyTjk1NkpoZTd4akZnM1XSAWBBVV95cUxQSExHajVoMGhwSTE5YW9ERFNkX0ZkVkVMQmNPaXgzNzhMVVJhalhibjdEcS0ya0ZHMVZqWE9waF9uVjh1YzdOSDNwZ2RkU1Q5YnB5TFUwY05RSGM2c01xZzU?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
-    },
-    {
-      "stars": "★★★★☆",
-      "category": "글로벌 F/O 동향",
-      "title": "패밀리 오피스는 차입 여력을 예비로 유지하고 있다",
-      "desc": "도이치은행 PB 연구 결과 패밀리 오피스들이 차입 여력을 예비로 유지하고 있는 것으로 나타났습니다.",
-      "org": "WealthBriefing",
-      "date": "2026.12.16",
-      "ts": 1797356604000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEF0WG5JZ25Xdy1LNm9mTk1ZNko1Q0ZrZldZM3pxc1FnMVR4LW9GMUQ2WTRwS1B5ZG5JcWxKaHJ4eXBKdXh4VDNUUjZtYnByRDlFVmt3cndOVXlrUlE4dnhxUTIwcG82cUxzUmNtQTZ4UnY1b0JVZ3ZCUTR4XzR6WW9hSlJoZDZubWFoUGg4UUgyWTlPczRha0pHUFYwTjRBRnc5dDdvdXZnRURzTGc?oc=5",
-      "lang": "en",
       "classifiedBy": "AI(gemini-3.5-flash-lite)"
     }
   ]
