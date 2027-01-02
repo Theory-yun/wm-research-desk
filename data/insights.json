@@ -1,6 +1,6 @@
 {
   "note": "curated=true 는 PB가 고른 연례 핵심 리포트(고정), 나머지는 scripts/build-insights.mjs가 매일 자동 수집합니다.",
-  "updatedAt": "2027-01-02T02:37:33.485Z",
+  "updatedAt": "2027-01-02T15:45:09.573Z",
   "categories": [
     "글로벌 F/O 동향",
     "국내 부자·웰스 리포트",
@@ -149,14 +149,14 @@
       "stars": "★★★★★",
       "category": "승계·세무·신탁",
       "title": "2027년 가업승계 세법 개편, 상반기 6개월의 골든타임을 잡아라",
-      "desc": "가업승계 세법 개편에 맞춰 상반기 동안 사전 대비가 필요한 시점임을 강조합니다.",
+      "desc": "2027년 가업승계 세법 개편에 따른 상반기 대응의 중요성을 강조합니다.",
       "org": "파이낸스투데이",
       "date": "2027.01.01",
       "ts": 1798777935000,
       "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zcDI5TUNoRWw4RXRET2RFLUVFX2pFWWpzbHpka09SZ2lTOUtTYU9pYTB2TF9wekhtMG15VmpRdTV4alRJbmZUMHcxaWZqcVVXZW1BT1pOYVI4dS1FZUR1TzBZNW1LaHh4TnFmQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9STHp5TTFfNEhaNjBaME56RXIzV2dlQzZWVHVaU1pQUlA1cGZpcU9VR1RFWElqZ0IwZjB3SGZwOU1JY2lpR3dTbEJrZDQ0YnE5VlA4OWdNUjNpZ3ZQOVFsSFloVGI2RnM?oc=5",
       "lang": "ko",
-      "classifiedBy": "AI(gemini-flash-lite-latest)"
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★★",
@@ -365,6 +365,19 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdVQxMEhZYW9hTW9VRUFoU1FRcmp5WXRGeUtEcU45OU9FaDlnOXQ3Z3dlcGNJRVJsQ185YWpkOV9iZWxzQ2F6bEhUZ1JITEczYkM3ZTJuYjVHTjU0alcyN0toZ1VIdC1YR2Z2aUF5LVZnY1lnbzN0UmF3cEJ3SDhyWTRPZ2ZVcjJKazN3V2lRbEI0Q0V1YmRzc1FJVWxnNkdoczVHN3pTZHYtVXZnamRROWQ2YkxSdEg5cWdUWkpVZi1ac3pONTR4SVZ5S1BKajFsbWc?oc=5",
       "lang": "en",
       "classifiedBy": "AI(gemini-flash-lite-latest)"
+    },
+    {
+      "stars": "★★★★☆",
+      "category": "자산배분·시장 전망",
+      "title": "2027년 투자처: 주요 자산운용사들의 전망",
+      "desc": "글로벌 주요 자산운용사들이 제시하는 2027년 주요 투자처 전망입니다.",
+      "org": "RankiaPro",
+      "date": "2026.12.28",
+      "ts": 1798458191000,
+      "btnText": "🔗 원문 보기",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcVBOOFhJX3VlUjZ3c1Y0eEdRUG93SkVHcmoxRjhWSlVmWnU1anB4eHlYbmctbjBIbFFrY2dYMDF5Y01ISmxqMFd5TXRwbzM5YmcxaXFIOWZ2R0xXTzMzY3N2Um1xUzNkV2p2ZkdYSFc1U2V3Z0dVajBybGVWa1Mya21FbllGTWlPX1JTNE92VzJ5NTVMdFFMMUtMMVlXT3BQWW5sdVdXbjJPUkNt?oc=5",
+      "lang": "en",
+      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
@@ -846,19 +859,6 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12ZEZYZTJqNW1kU2V0RGRCeEpkb2l5WVVPclp0RTdwcWk0RHZ4UGZQaXJPblMyNXVDaG11Qjl5Zzh1cWFPaG1hOUx6RW1SUVM2bFBac0VGNzN3SXYxU0d1X3JVSQ?oc=5",
       "lang": "ko",
       "classifiedBy": "AI(gemini-flash-lite-latest)"
-    },
-    {
-      "stars": "★★★★★",
-      "category": "자산배분·시장 전망",
-      "title": "미래에셋자산운용, 2027년 투자전략 제시…AI 성장주·인컴 자산에 주목",
-      "desc": "미래에셋자산운용이 AI 성장주와 인컴 자산을 주목할 핵심 투자처로 제시한 2027년 자산배분 전망이다.",
-      "org": "Korea IT Times",
-      "date": "2026.12.17",
-      "ts": 1797476286000,
-      "btnText": "🔗 원문 보기",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDaDgzbHZTQWJrOURQX0tLcGVMN3NrdFU2U3hxR29CVGtkWmlJS19rcXB4cnFwWXpieFFQRHFaeUswQkFQQjkzRzB2dVNEbTdqeFA3aVJLZDVEdUVuVnhvNVl4R2ZxaVE0cEpJRWVzUnM?oc=5",
-      "lang": "ko",
-      "classifiedBy": "AI(gemini-3.5-flash-lite)"
     },
     {
       "stars": "★★★★☆",
